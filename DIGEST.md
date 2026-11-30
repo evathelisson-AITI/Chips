@@ -1,89 +1,81 @@
-# Observatory watch digest - 2026-11-23
-18 new stories, 1 follow-up(s), 5 stress signal(s) (34 article(s)). Window: 14 days.
+# Observatory watch digest - 2026-11-30
+11 new stories, 3 follow-up(s), 2 stress signal(s) (67 article(s)). Window: 14 days.
 
 ## Stress signals (defaults, seizures, downgrades, impairments)
 
-- **2026-11-20** [Lenders aim to bar SpaceX from launching $40bn of chips into orbit - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOXdESDhWTHF3Y0Z1ZVo2dzgtTEM2QnI1cm5pdk1nQ21zbjhpVDJONzdmcGhBU0NQUEtTSEtkVTFuUVhqRHdBa2tucUZqa1pvLXZvVkxUNUY4R1hxVFZVTEk2TWJJMHZIZ2tlbklJcXVxTzlxMFZKXzR5UTVfX0tYNGFsME0?oc=5) - Financial Times (+2 more: BigGo Finance, Dealroom)
-- **2026-11-20** [Junk bond stress builds at the bottom as CCC spreads widen and CoreWeave debt trades at distressed levels - CEO Economy](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uNl9ud1Y1cGViNDJ1M0lvem04X3RxSm0yNjdVa1F6d0RJRllhZHg1VUQxaTRGVnZCcHFGM3o5c3RzM3BUR2FJbHJFaFB3dy1LR0VxM3lydnpKZEQ1UTZVN2NfdnBiMWlyNnF0TlBKV1BJOEhIYW9SSWdISHF5UQ?oc=5) - CEO Economy
-- **2026-11-21** [Behind the GPU Rent Spike Lies a Financing Squeeze: Loan-to-Value Ratios Cut to 50%, Spot Market Inflated by Forced Demand - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZYVJDWlhFcHBiS1J3WTY5dzh2a3c4V2hSbjhMVUlwVVdBVUJ1MnBjWHhsQ2hNQjFEV3VHMmhkOUN5LXhCcU0zeGJJNDR4ZmliOGF1M2lEQkxUVlBTYlRIeGVCTlZ2Z2l4VEF2a0dSd1ZEaHp1Tnc?oc=5) - BigGo Finance
-- **2026-11-22** [Lenders back SpaceX's $43 billion Nvidia GPU deal but worry the collateral could end up in orbit, making them impossible to reclaim if Musk defaults — five-year 'hell-or-high-water](https://news.google.com/rss/articles/CBMijgNBVV95cUxQbzd2d0p5cWMyX3ZMd19ZV0ZnYWhLSlZSMlpIbUVtM0c2UmVHS2JUNW9EeHcya3NzUEJMaVdHNkQ3VmNxeWlET3diWjBYV3Y1c1JHUkJTWjZkbVZ0ZldpSDJNYlZqVXIxSXF3c0hhb0lQOVRvWWkwSEJNWlhDODQ2R2NwTE96eHJ4dGdXd21qNHRPcjh1eXJyRTk3b2tBay1ILWlrNnFvWTdWOHV0RTNOOUpkY0ZGTHJBVXVkYUlNdGw2a1B2alNjZFZ4VWQxWk5CcWFxaXpHQU41dldOb052QTNGanhPLXVHUENXX0g1RWJLR2JFM29GV1dia2x1MDF3b213SUZzeVgzQklzZWtyUlhiRVlmeFJxV3NZbm9LQlhpVkZTN2R5dlVuT09WTjc5UUtJUFNNUk1icjU0QUZYc3Fqbmtha2VxVzNma2JBN3lxNlVpOTRFU0ZOSVhhcFVrNXFqazZ2OVJreU5CSXdWNVJHTTdJd2lnM2RsZHBvcDdkVkNrQlBVZmVZbTgtdw?oc=5) - Tom's Hardware (+2 more: Wisevoter, Yahoo Finance)
-- **2026-11-23** [Bad News for CoreWeave and IREN: GPU Lenders Now Want “50 to 60 Percent” Loan-to-Value, Down From 80% - TIKR.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdFZKWllaX3pZekZJV3phazNTU0UyM2VSZ1ZhdVdBRl9nMjYtTk1rajhtNmFRRE4wVUlqSHVXVVMxc3dMTE5xSjhhUXNTMDB0ZGZ1QkNadkktZ05HLVZlck1JSWNwWXQyNENoMEszM2lUOFhZY2c5T3hUbkg1RHAzaS1ycHozbFRUMF9fNW1rQzVuS3VVcFA4ZGlXSXE0d2cxTlBid2hqZ1Z0YWpwdUZLWFJTVERYd29sZ3hIN0JmbWw?oc=5) - TIKR.com
+- **2026-11-25** [CoreWeave’s Bankers Reportedly Ready $4.5B GPU-Backed Loan Tied To Meta Deal - Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxQcTJVdVhsSU95T3RqUkhQeVBzV0FRUXJTYUJlNjJGSkxRWGljQlp0YTd6R2tjYUlOMjVETVNyU1VueGF0d3BPa0JidXUzZWk2WXVNZ01PVjBkR1IyRHFfM3B0LXN3RF9zbzlVMFJpYzRXVDM0Q0lMYngxbTVKeDg3ZVlPR2MtNHZERWNCTUVuV3pReERCc0VUeXRLMGJJMFNrZ1E?oc=5) - Yahoo Finance (+7 more: GuruFocus, Yahoo Finance, Briefs Finance, KuCoin, 24/7 Wall St., Simply Wall St …)
+- **2026-11-25** [AI Debt Insurance Costs Hit Records as Oracle, CoreWeave Default Fears Mount - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBBZ3pFSlB4UjFqU3RQMWtMY29NdzUtSnNqRjlSY3lsVFR4Y1BMQXROeGdiaUwtOFdDYnBIQll6dnhYU3IwVFZJcXNJU0luOGtPeWRCZVB5ckI3TmQ1ZFJRbXRJd3B0bG92NWRrd25HLTNrUUtVMEE?oc=5) - BigGo Finance (+1 more: TradingView)
 
 ## Tier 1 - primary sources
 
-- **2026-11-16** [SharonAI Holdings Inc. - 10-Q \(periodic report: check the debt note\) - full text matches "GPU" "collateral" + "GPU-backed"](https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/0001493152-26-052382-index.htm) - sec.gov
-- **2026-11-20** [Apollo and Goldman Sachs Announce Pricing of $44 Billion SpaceX GPU Financing - GlobeNewswire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZTAzRlZiUS1WTTlLQTQ5MlpLa3VUWi1BQmFsWGV5TFdLQUl6MXpPTVREc3BQRlhoMmU1MThsUTZ4NmtUX3o2ZHYxWFZlZVhPeFc4WTRFRnpPXzZSYWo1N1AxY2Vic29YWW0xYjRDMjR1S3NYcnFvN0lyblRHQUVnb3o4UlM2RUZ0VzY0eDBEU0RnWXAzZ0N6QnUwbVdXU1pwZDI1NnNGRXM5Zk9WdTE5TkM1dTRsS1JHWnRlaVh5cG5EUnNTUmF2WDQwUjN0SnprU1hJY1hHdUc5bFhpUllNY1Vn?oc=5) - GlobeNewswire (+1 more: BigGo Finance)
+- **2026-11-24** [Applied Digital Corp. - 8-K \(1.01 material agreement\)](https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/0001493152-26-054002-index.htm) - sec.gov
+- **2026-11-24** [SharonAI Holdings Inc. - 8-K \(1.01 material agreement\)](https://www.sec.gov/Archives/edgar/data/2068385/000149315226054065/0001493152-26-054065-index.htm) - sec.gov
+- **2026-11-30** [Core Scientific, Inc./tx - 8-K \(1.01 material agreement, 2.03 new financial obligation\)](https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/0001839341-26-000033-index.htm) - sec.gov
 
 ### EDGAR full-text search (filings the per-company scan did not list)
 
-- **2026-11-16** [DUOS TECHNOLOGIES GROUP, INC. \(DUOT\) \(CIK 0001396536\) - 10-Q matching "GPU" "collateral" + "GPU financing"](https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/0001079973-26-001535-index.htm) - sec.gov
-- **2026-11-16** [SharonAI Holdings Inc. \(SHAZ, SHAZW\) \(CIK 0002068385\) - 8-K matching "GPU-backed"](https://www.sec.gov/Archives/edgar/data/2068385/000149315226052409/0001493152-26-052409-index.htm) - sec.gov
-- **2026-11-17** [AXE COMPUTE INC. \(AGPU\) \(CIK 0001446159\) - 10-Q matching "GPU" "collateral"](https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/0001171843-26-007507-index.htm) - sec.gov
-- **2026-11-17** [DUOS TECHNOLOGIES GROUP, INC. \(DUOT\) \(CIK 0001396536\) - 8-K matching "GPU financing"](https://www.sec.gov/Archives/edgar/data/1396536/000107997326001549/0001079973-26-001549-index.htm) - sec.gov
-- **2026-11-18** [ChronoScale Holdings Corp \(CHRN\) \(CIK 0001549084\) - 8-K/A matching "GPU" "collateral"](https://www.sec.gov/Archives/edgar/data/1549084/000149315226053103/0001493152-26-053103-index.htm) - sec.gov
-- **2026-11-18** [ChronoScale Holdings Corp \(CHRN\) \(CIK 0001549084\) - 8-K matching "GPU" "collateral"](https://www.sec.gov/Archives/edgar/data/1549084/000149315226052998/0001493152-26-052998-index.htm) - sec.gov
-- **2026-11-23** [KIDZ AI Inc. \(KIDZ, KIDZW\) \(CIK 0002022308\) - 8-K matching "GPU financing"](https://www.sec.gov/Archives/edgar/data/2022308/000147793226007222/0001477932-26-007222-index.htm) - sec.gov
+- **2026-11-23** [Vertical Data Inc. \(VDTA\) \(CIK 0002033264\) - 8-K matching "GPU financing"](https://www.sec.gov/Archives/edgar/data/2033264/000149315226053832/0001493152-26-053832-index.htm) - sec.gov
 
 ## Tier 2 - quality press
 
-- **2026-11-19** [Why This Top Floating-Rate Fund Is Playing Footsie With CoreWeave Debt - Barron's](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNEdBOHdYNG85NERVYkp0NDh4MHd5M1A0eWRzUGFVT3RYYVVJdGtuMmE5al9PeVNHZThrR2dSSXlkRWRSWUpyY3d6a1ZfOGdvNW50WnFNd0NSTGpsdVZXZ3NhMk1JblN6T2RfT1FaaXZCWG0wV0NmZ1ZxYXJ3a0IxUzg3MnI1UQ?oc=5) - Barron's
-- **2026-11-19** [CoreWeave's McBee Favors Compute Investments Over Buying Back Costly Debt - Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxQemdwMS0xN1M2OUdxemN4dVp0ZHkwaXpDemhCVk5TV3lWRGtpUFRhQjdTak52bjNTbVZ6LW5sUlhyS1IwVWVnU2R3RVNHLUkwbVdobVp6YWtLVEdZSmdYenpyTzA4WXVzSG5UZmFsMmJwbU1teGQyaWlNWlNUQ1YzRC1iclpiMlNZUTVYOGoyYjQyQQ?oc=5) - Briefs Finance
-- **2026-11-19** [A CoreWeave co-founder just made an unconventional $30 million wager on its battered bonds - MarketWatch](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTTJ3VE0zNTdpNjgwZU1ZdnczOFlVZFBlSC0ycGdrTTc3V3piU2wxTU0tWmxmZ1J1UTlNbmVmMERHbTU1cDRNRXZ4TTdVNGFrN1czdFNiSHRNeXRPZlQ4WmlIN2ZnaVJ6SlB2V1g3SGVRUEViekRBTmlwTUpMWXNDZGFzUjVYY0pXUEUzbWRmSHNaUDRsNmlGaE1MTkFoZlNxQ09LNjE4djhuWlVIbDFDSjdGUlFId1R0WVR6OG1TX2o2V3BYNjhPajdWcVQ?oc=5) - MarketWatch (+3 more: TradingView, Quartz, KuCoin)
-- **2026-11-20** [CoreWeave Briefly Trades Below $40 IPO Price Amid Financing Worries - BeInCrypto](https://news.google.com/rss/articles/CBMiZkFVX3lxTE90aXpVTFNlMGdST0Qybm9IQjhEMFYtSHUxTDFkQlhqampvTm1halZJM0RqMEhaalhnS2FsbGc3YThsZldVYUhiX0tlZ3VpU05OLVp0eUZoWlROaEtxWEh3RTYxckM4UQ?oc=5) - BeInCrypto (+1 more: TradingView)
-- **2026-11-20** [Elon Musk’s Lenders Have One Request: Please Don’t Launch Our AI Chips Into Space - Gizmodo](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUldVYV9kVUtEVWdfODJwTnRxNURyNGdTbVNYRGRPbDNqVVVudExyRXBsYXJtdzJNYVhaNXlzLUhrSzZUSmJfYzRLLTFaMnd6TTVXczFUNGVacHdyblBWX3BHclcwWWFGMGdTbHJOWi1xdEdJNFN2dk5mQkpBRkREM0ZoYU4teVNnTGt4djNZQmRTd1pfOXUxQjU0M29LVnRPeDFMcVRLbkdWNUdqU0E?oc=5) - Gizmodo
-- **2026-11-20** [CoreWeave Gains $350 Million Computing Commitment as Debt Concerns Persist - TradingView](https://news.google.com/rss/articles/CBMizgFBVV95cUxQeWdBc252Z0tlYVlSWEVZZ1ZCQnFVY080dW1aenloSjFIN3d0ZVYwWG5zaS1ZcGFxbExfdVhlN2FTNkhJQ0VwWUJoR2l5dmgwTzZJVVRYVFlqcTY2RFdFN19vRVZTWjhuUkpQa054aFhUMXNDdHdwdEQ0YXNDRnJMOGNuTGF3M1ZHNEFZSzAzUmo5WERodmlzQ0FZVkFkVTVKRVlVSmVHNUdkMy1LamVDbFNEeXBlMFh1UHdPcXk0dGxTUWFzV2Jqakh6R1U0dw?oc=5) - TradingView
-- **2026-11-21** [CoreWeave Borrowed at Under 6% Against Its GPUs. SpaceX Just Paid Above 8% for Chip-Backed Debt - TIKR.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdWVNMFBUVE45QThPTFZVbkt0S01jS2U0ZWhuYlQxQ3ZkUDY2SjhxeHF2dTFYWTZicldLSG1uOWptZWRvTjJZT1h4bU5aa2ExVTR6bHJQREVuS2JDZGszNFhfU2Jxb1JQQ0JoX0x5NEFVU0w1MW9Oam1NdXRoZ1pickFZZklJa0VkcXlpQWdEUklNRl9XZlVqODBKN3REUXZEMjBDRkFBbk1HMUdsVmxKUDRoakV4aE02bDVN?oc=5) - TIKR.com
-- **2026-11-21** [Lenders Fear SpaceX Could “Shoot the Valuable Chips” Into Space. SpaceX Sinks After Its $32 Billion Debt Sale - TIKR.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxQR2ZuNWh6OGsyUXlSVUI2NHd5S3dEdFJxblUzR0J6MzY3NHMzQS1YQjFTV002cFN3ajEzVkxKWUNQZWZLNVM4ZDdaU0RmR0paQXdtQXlscFRGc001Q1h1bk00a1VMTmlzZkFudDVNSlZ5OXJlRGU2VUZtajJ0elBmd3plOWJWVkxkWXVOQ3RfM1pQVmc3NWRqZkJlUmdkYkpWb3lFSnJ2VnNZWmpPemZUVUg5N2lVUzNXVkN1bDFJYjFsSkQxTHV0NVQwYw?oc=5) - TIKR.com
-- **2026-11-22** [SpaceX Lenders Want Nvidia Chips Kept on Earth: $1.5B Risk - shattered.io](https://news.google.com/rss/articles/CBMijAFBVV95cUxONUdzNzRjOE5DLXBxTjBPNXFpV0IxWnNhSzFBMm5yaHlFNXpTaGdlQ3QxSllGcFNkWEswd0stVi15TGhZMjNXTmVWSjhmelE5cVdVdmM4Z3pERl9WTElBdEVoNllWemxuN2xTVGVPanVxLUkzb2RqbGhUaklmVHQ2LVBuY1E0cmRKMUFzRg?oc=5) - shattered.io
+- **2026-11-20** [SpaceX $44B GPU Financing Priced Nov 20 \(Vera Rubin\) - explainx.ai](https://news.google.com/rss/articles/CBMipgFBVV95cUxOeDNnclNNMDFfaklVeTV1WWtlNVZxbXNTVnJxeGcyS2FQTzYyRVNlamtiQlZLQ0RCMzBOZ2xfbkpaNmFlaTlERjJBNHRuWkk5YmdiRXAycHg0Z2xzWUVfUUhCWXU2MzZMWDlMUm9UV2FLd3hUdUxQbTJSNllKR1VHaUtld2lMTTJESDFoaHQ1Tk1QT1h3dURXZmpJZjBiSE5hLXJKbnRR?oc=5) - explainx.ai (+2 more: Digg, MLQ.ai)
+- **2026-11-20** [SpaceX Falls 5%, Breaks Below IPO Price as Lenders Reportedly Balk at Musk's Orbital AI Chip Plans; Rocket Lab Drops 3%, AST SpaceMobile Dips - 24/7 Wall St.](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQdjlSLTRQc25FWVFXa3g5Y3pkSlR4N0JOM2ZXd1VfaHVKQkZSZ2h0bk5Gb1N2c2ZoOFdlZU10TVJBdmJHQ0tTSVEzd3ZxbklLZHBSZHdaSjZKdXlQeURzZzZsS1g3MnBHU1NjZ2RjOVVRdy02UG0wTFpITUdMVDE1VU5Obm5QU0FsX0dmRmZlZ2dOSk91VllCUTl5Qmt0V1U1RFVPaThIMUZKM0xfUHlHYk5OT1NadGI2d2VpTnQyU0tIU2pET2t3MTdPUUs1OEFmemRQd3BLbTRuNlppcGNxVXZtcXpVcHlmcXJxdUtCckJHQVVyQTBpQ1UyOWF4RzBLc0ZQNHQtaEhiRk0?oc=5) - 24/7 Wall St.
+- **2026-11-25** [CoreWeave’s Banks to Sell $4.5 Billion Meta-Tied Loan Next Week - Bloomberg](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVTE2Qkx1bFd4MU1Nb3V6eFF5d25nUWptVmRibEtzZmZ0aFY3UmZreXphYldydGdRYmZrWU00VmpmeFdRa2lJOFdEeXoyZjlBQmNEUkNmdC1KNktRUVN3TEVJVkdnZkpJRno2MEloemppM0FMX0UtVlNHUEhzTHQzSlg1VEZ0VFJuMENhdy1iTVViYThJTGEzNWVpdzM5WTFVUm9NMUQ0elBtY0pDbl9XTGQySQ?oc=5) - Bloomberg (+38 more: The Defiant, Quartz, TradingView, marketscreener.com, TradingView, TradingView …)
+- **2026-11-25** [A junk-rated borrower with an AA-rated customer: CoreWeave's next loan leans on Meta - investingLive](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXptTTBRT0VFNGRWNGh0NkxPdEg0azFQdzFIVTJwT015UGh3MmZTRzNkeGRJdTBxeU04VlVFRUdLNDUxaFNIWk5qM0ViT21SX3RCS2o5WUJRNFZiTmZQeExqM21HZHdvb1RmNVpQX1M0X1h4QmM4V1RHR3VodW80Yk90aVZvSERFSzBXLWpSR2xhejdsSVN0SFhSUVoxS1hCSDJTT29mUmlobzZ1enpvUDFWY2R6MDhP?oc=5) - investingLive
+- **2026-11-26** [GPU-Backed Loan Cuts Slow Data Center Builds - Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWU1JR1BscUcyamtUSUh2ZnROVWFmeHFPZmJDS05sc3JDR0xaZlZLc2s5SW9DLUlNRThOU2d6WXFkeXl2QUNldy1zc25xQjhIeFVHXzFBM0lBamhBaHFEZktCeGxfbjY1UjJqM2Z0djFTa3Z1SmJlTXZOMTcwa2pUb2hSaVdZS0hub1pjMkZn?oc=5) - Wisevoter
+- **2026-11-26** [CoreWeave Can Now Borrow at 7% With Meta’s Name on the Loan - Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxQeXB4Y3IxdXpOVTltWmVmSEtQUEFOQmw5azhvalBLemg4NFgwYzk0aWRLTGxZQV9LT0lEVUVvVk9TeDlvTE42ZF8zcEtVcFA4aVgwaGFrX0g2dmx0NG5WWFNjMXJYTGw1T05Xa3UtajVFODl1TEVSaFJzVklzY2tmTWJablc4NWlMTVlOcHdHaDh6Y3lwVjVz?oc=5) - Yahoo Finance (+1 more: 24/7 Wall St.)
+- **2026-11-28** [KB Securities arranges $300 million in SpaceX GPU financing bonds - Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUViWUY1eE5kRG9GREpmZ1pzSHJFMFlCZE1zMnNaTEowd0ZxUGRHdkoxemk3aEVtQ3dZTTdJSzI0b3ZoYjlGQ0ZsS05hV2QtU0tmc29kRTNVdnlBV1JPLTM0RDRNczZIdDlNU29MY0R2ZlhHajBPcTNkWkFSTml3adIBlAFBVV95cUxPWW04d1RNVHdHNzFJVVpiR0s1RmZYOHhPZV9tOExnTk1YcWhCZDJhVkloVmNLY2JsZ3NTVDFKeVVpREExajRRSlB5Q0FtWnhnNGZiSFUzY2E2dFY2dlEtY2o0blN3UExHeWpCSEdYei0wb3BoUzVIWDNKVS16c1IwSlFYZkdPV2ZWN2NZZjRFOUZxNTlt?oc=5) - Chosunbiz
 
 
 ## Follow-ups to stories from earlier runs
 
-- **2026-11-12** [CoreWeave's $4 billion debt plan faces an Nvidia-sized risk - TradingView](https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUNXcHppWFNWczFIVnVOSWxYX0tLWXg1U1UxTHM0TlhqMi1IWnV6Q2k0TXFVa0hoTnNYbU50c3NOUnlhV2VmcGgxX29HRGpKbXJicjBsaVdqcWk3R1hpRm1ienlNa0RuSGhBejBZZTVodmJPQlhoWWJzMW5vb1BLbkdXQjVOc3JrOXk3V2xFVWhFdnpaUndyTFRGVG9TQ3VIZzdsQnJtaU5sdW51djdUWnBjM1BLbHNTTEE?oc=5) - TradingView (+1 more: Yahoo Finance) - continues: CoreWeave Launches $4 Billion Investment-Grade Syndicated Loan After Raising Full-Year Rev
+- **2026-11-18** [CoreWeave's McBee says GPUs beat buying back its 15% yield debt - Startup Fortune](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaE9xcGY1Tk1GRXFlUjNhV1JXMzJ3QjIweEdXVUhGLVhCcGdWdkppVlRrcFhsakpXTXIyT3R5aWV4dmt0a2NBLTZ0NEl1OXR4QUU2TVdGTjFDOWVycVVjYXFpQ3FPeUVkYndDWjhaQlU3QVlNY1ZIRDFXeE5oSl9EY3dJYWhveWJFWmVpWHVseS0tdGM?oc=5) - Startup Fortune - continues: CoreWeave's McBee Favors Compute Investments Over Buying Back Costly Debt - Briefs Finance
+- **2026-11-20** [SpaceX Sells $32 Billion of AI Chip Debt at Yields Topping 8% - Bloomberg](https://news.google.com/rss/articles/CBMisgFBVV95cUxONVcyODRRd3dtZnhoUVlCTGhjdjZjamw4Wll5Z1BhZ01iUFZFX2N0dUNXYlQ5Sk5uU2lVQnJJNERaTnc5TER1aGRvV3ZKWk41a1Ywbm5fTVU5LVVpcjNpaHZFQWw1ZG9aUE95TkRSSkV0Qnd0YVhXUmtpSFhJWEFrUmwwRWxMb2NDdE8zdXR4YjZhM3E4eTc3TVpoUWNkelNUM0lEUEVCcDg3UU00UTNoZVNB?oc=5) - Bloomberg (+2 more: Taipei Times, astig.ph) - continues: Lenders Fear SpaceX Could “Shoot the Valuable Chips” Into Space. SpaceX Sinks After Its $3
+- **2026-11-22** [CoreWeave Borrowed at Under 6% Against Its GPUs. SpaceX Just Paid Above 8% for Chip-Backed Debt - TIKR.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxNczBTX3NCOWJpaFBOQVNadGpOQnBTMkFTUEhBdmlsVXNmN0FhOU1Fay1pYVJPTXpPUU1lQmtNaHdha1cwZGpqTW4yOUlNN0xMQ2kwVW1BMzIxVTM4bC1NTWdGMUtYcXBfdFd1THMtblA3bnFQNUZ2VjdhUEVPQzEzSk4tYkVkOEk2aWlFbl9mX0pJc1RuV3paRVIyVWotSzVtU2pwLTBrajJ6S0Q3enJvd1ZHemlPc2UtaUE?oc=5) - TIKR.com - continues: CoreWeave Borrowed at Under 6% Against Its GPUs. SpaceX Just Paid Above 8% for Chip-Backed
 
 ## Source health (fetched / new / note)
-- EDGAR filings: CoreWeave: 1 / 0
-- EDGAR filings: Nebius: 2 / 0
+- EDGAR filings: CoreWeave: 0 / 0
+- EDGAR filings: Nebius: 0 / 0
 - EDGAR filings: IREN: 0 / 0
-- EDGAR filings: Applied Digital: 0 / 0
+- EDGAR filings: Applied Digital: 1 / 1
 - EDGAR filings: TeraWulf: 0 / 0
 - EDGAR filings: Cipher: 0 / 0
-- EDGAR filings: Core Scientific: 0 / 0
+- EDGAR filings: Core Scientific: 1 / 1
 - EDGAR filings: Hut 8: 0 / 0
-- EDGAR filings: Galaxy Digital: 1 / 0
-- EDGAR filings: WhiteFiber: 2 / 0
-- EDGAR filings: Bit Digital: 1 / 0
-- EDGAR filings: Sharon AI: 1 / 1
+- EDGAR filings: Galaxy Digital: 0 / 0
+- EDGAR filings: WhiteFiber: 0 / 0
+- EDGAR filings: Bit Digital: 0 / 0
+- EDGAR filings: Sharon AI: 2 / 1
 - EDGAR filings: Nvidia: 0 / 0
-- EDGAR filings: Nscale: 1 / 0
+- EDGAR filings: Nscale: 0 / 0
 - EDGAR filings: SpaceX: 0 / 0
-- EDGAR: "GPU" "collateral": 71 / -
-- EDGAR: "GPU-backed": 3 / -
-- EDGAR: "GPU financing": 5 / -
-- EDGAR: "GPU loan": 1 / -
+- EDGAR: "GPU" "collateral": 0 / - / 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/sea
+- EDGAR: "GPU-backed": 7 / -
+- EDGAR: "GPU financing": 4 / -
+- EDGAR: "GPU loan": 0 / -
 - EDGAR: "GPU equipment financing": 0 / -
-- EDGAR: "delayed draw term loan" "GPU": 5 / -
-- EDGAR filings \(after form filter, one per filing\): 44 / 7
-- EDGAR nearby-words check \(checked / kept\): 32 / 6 / 26 dropped, 0 kept unchecked
+- EDGAR: "delayed draw term loan" "GPU": 4 / -
+- EDGAR filings \(after form filter, one per filing\): 7 / 1
+- EDGAR nearby-words check \(checked / kept\): 1 / 0 / 1 dropped, 0 kept unchecked
 - https://nvidianews.nvidia.com/releases.xml: 20 / 0
-- https://news.google.com/rss/search?q=GPU+financing+site%3Aprnewswire.com+OR+site%3Abusines: 60 / 1
-- https://news.google.com/rss/search?q=GPU-backed+OR+%22secured+by+GPUs%22+site%3Aprnewswire: 28 / 0
+- https://news.google.com/rss/search?q=GPU+financing+site%3Aprnewswire.com+OR+site%3Abusines: 60 / 0
+- https://news.google.com/rss/search?q=GPU-backed+OR+%22secured+by+GPUs%22+site%3Aprnewswire: 25 / 0
 - https://news.google.com/rss/search?q=GPU+OR+%22AI+infrastructure%22+OR+%22data+center%22+r: 60 / 0
 - https://www.ft.com/markets?format=rss: 25 / 0
 - https://www.ft.com/technology?format=rss: 25 / 0
-- https://news.google.com/rss/search?q=%22GPU-backed%22+loan+OR+securitization&hl=en-US&gl=U: 37 / 0
-- https://news.google.com/rss/search?q=%22chip-backed%22+debt+OR+lease&hl=en-US&gl=US&ceid=U: 23 / 3
-- https://news.google.com/rss/search?q=Nvidia+SPV+lease+financing&hl=en-US&gl=US&ceid=US%3Ae: 13 / 1
-- https://news.google.com/rss/search?q=GPU+collateral+lending&hl=en-US&gl=US&ceid=US%3Aen: 42 / 4
-- https://news.google.com/rss/search?q=neocloud+debt+GPU&hl=en-US&gl=US&ceid=US%3Aen: 30 / 0
-- https://news.google.com/rss/search?q=CoreWeave+OR+Lambda+OR+Crusoe+OR+Fluidstack+OR+Nscale: 60 / 9
-- https://news.google.com/rss/search?q=GPU+lender+default+OR+seized+OR+restructuring&hl=en-U: 33 / 4
+- https://news.google.com/rss/search?q=%22GPU-backed%22+loan+OR+securitization&hl=en-US&gl=U: 41 / 8
+- https://news.google.com/rss/search?q=%22chip-backed%22+debt+OR+lease&hl=en-US&gl=US&ceid=U: 21 / 2
+- https://news.google.com/rss/search?q=Nvidia+SPV+lease+financing&hl=en-US&gl=US&ceid=US%3Ae: 49 / 2
+- https://news.google.com/rss/search?q=GPU+collateral+lending&hl=en-US&gl=US&ceid=US%3Aen: 60 / 1
+- https://news.google.com/rss/search?q=neocloud+debt+GPU&hl=en-US&gl=US&ceid=US%3Aen: 60 / 0
+- https://news.google.com/rss/search?q=CoreWeave+OR+Lambda+OR+Crusoe+OR+Fluidstack+OR+Nscale: 60 / 37
+- https://news.google.com/rss/search?q=GPU+lender+default+OR+seized+OR+restructuring&hl=en-U: 60 / 2
 - https://news.google.com/rss/search?q=%22delayed+draw+term+loan%22+GPU+OR+%22AI+infrastruct: 28 / 0
-- https://news.google.com/rss/search?q=%22GPU-backed%22+loan+OR+securitization&hl=en-IN&gl=I: 36 / 0
-- https://news.google.com/rss/search?q=%22chip-backed%22+debt+OR+lease&hl=en-IN&gl=IN&ceid=I: 20 / 0
-- https://news.google.com/rss/search?q=Nvidia+SPV+lease+financing&hl=en-IN&gl=IN&ceid=IN%3Ae: 13 / 0
-- https://news.google.com/rss/search?q=GPU+collateral+lending&hl=en-IN&gl=IN&ceid=IN%3Aen: 40 / 0
-- https://news.google.com/rss/search?q=neocloud+debt+GPU&hl=en-IN&gl=IN&ceid=IN%3Aen: 29 / 0
-- https://news.google.com/rss/search?q=CoreWeave+OR+Lambda+OR+Crusoe+OR+Fluidstack+OR+Nscale: 60 / 4
-- https://news.google.com/rss/search?q=GPU+lender+default+OR+seized+OR+restructuring&hl=en-I: 33 / 0
-- https://news.google.com/rss/search?q=%22delayed+draw+term+loan%22+GPU+OR+%22AI+infrastruct: 26 / 0
+- https://news.google.com/rss/search?q=%22GPU-backed%22+loan+OR+securitization&hl=en-IN&gl=I: 52 / 0
+- https://news.google.com/rss/search?q=%22chip-backed%22+debt+OR+lease&hl=en-IN&gl=IN&ceid=I: 47 / 4
+- https://news.google.com/rss/search?q=Nvidia+SPV+lease+financing&hl=en-IN&gl=IN&ceid=IN%3Ae: 10 / 0
+- https://news.google.com/rss/search?q=GPU+collateral+lending&hl=en-IN&gl=IN&ceid=IN%3Aen: 39 / 0
+- https://news.google.com/rss/search?q=neocloud+debt+GPU&hl=en-IN&gl=IN&ceid=IN%3Aen: 60 / 0
+- https://news.google.com/rss/search?q=CoreWeave+OR+Lambda+OR+Crusoe+OR+Fluidstack+OR+Nscale: 60 / 7
+- https://news.google.com/rss/search?q=GPU+lender+default+OR+seized+OR+restructuring&hl=en-I: 60 / 0
+- https://news.google.com/rss/search?q=%22delayed+draw+term+loan%22+GPU+OR+%22AI+infrastruct: 52 / 0
