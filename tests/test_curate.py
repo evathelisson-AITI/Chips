@@ -14,6 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import curate  # noqa: E402
 import update_seed  # noqa: E402
+from fixtures import with_pending  # noqa: E402
 
 FORM = {"date": "2026-09", "name": "Test deal", "type": "GPU-backed loan", "amount": "100 M",
         "terms": "Lender X, SOFR+5%", "status": "Closed", "src": "Issuer press release, 09/2026",
@@ -25,6 +26,10 @@ class Curate(unittest.TestCase):
         self.dir = tempfile.mkdtemp()
         for f in ("observatory-data.json", "candidates.json", "prevalidation.json", "app.js"):
             shutil.copy(os.path.join(ROOT, f), self.dir)
+        with open(self.path(curate.DATA), encoding="utf-8") as f:
+            data = with_pending(f.read())
+        with open(self.path(curate.DATA), "w", encoding="utf-8") as f:
+            f.write(data)
         self.saved = curate.STORE
         curate.STORE = curate.DiskStore(self.dir)
 

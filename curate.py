@@ -166,8 +166,7 @@ def save(store, db, reviewed, label):
 
 
 # ------------------------------------------------------------ leads
-def lead_key(c):
-    return hashlib.sha1((c.get("url") or c.get("name", "")).encode()).hexdigest()[:16]
+lead_key = stories.lead_key
 
 
 def suggestions(store):

@@ -20,7 +20,7 @@ Live site: https://chips-sigma.vercel.app/
 **On the website (no install):** open https://chips-sigma.vercel.app/curator/ and log in with the curator password. It is the same page as the local tool below, but every button saves straight to `main` as one commit (`Curator: …`), and the site updates about a minute later. Undo reverts the last save as long as nothing was committed after it. One-time setup: see `CURATOR_SETUP.md`.
 
 **Locally (fallback):**
-1. Pull the latest `main` (the watch run commits new leads to `candidates.json`).
+1. Pull the latest `main` (the watch run commits new leads to `candidates.json`). Leads you have not approved or rejected stay in the file for up to 60 days, marked `_carried`, so nothing is lost if you skip a week; the review issue counts only the new ones.
 2. Run `python3 curate.py`. It opens a review page at http://127.0.0.1:8765 that lists the new leads and the `PENDING REVIEW` rows, with the `prevalidate.py` suggestions and links to look for a primary source.
 3. For each lead, open the source. Prefer the primary source (filing or issuer press release). Then:
    - **Approve…** opens a form that is already filled in (`autofill.py`): name, type, amount, terms, status, source and link, plus the structured details (collateral, lenders, rate, rating, GPUs, dates) where the headlines or `primary_hints.json` show them. Guessed fields are highlighted. Open the source, correct what differs, and choose `VERIFIED` (you read the primary source) or `REPORTED` (press only); the flag is never prefilled. **Publish to site** writes the deal into `observatory-data.json`. To make the guesses better, add known lenders to `known_lenders` in `config.json` and known primary sources to `primary_hints.json`.

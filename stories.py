@@ -135,6 +135,11 @@ def story_key(d):
     return (e, round(a)) if e and a else None
 
 
+def lead_key(c):
+    """Stable id of a watch lead, as stored in state/reviewed.json."""
+    return hashlib.sha1((c.get("url") or c.get("name", "")).encode()).hexdigest()[:16]
+
+
 def _date(s):
     m = re.match(r"(\d{4})-(\d{2})(?:-(\d{2}))?", s or "")
     if not m:

@@ -287,6 +287,25 @@ class FeedProcessing(unittest.TestCase):
         self.assertTrue(deals[0]["id"])
 
 
+class CarryOver(unittest.TestCase):
+    def lead(self, n, date="2026-11-20"):
+        return {"date": date, "name": f"Lead {n} - Wire", "url": f"https://example.com/{n}", "_tier": 2}
+
+    def test_unreviewed_leads_survive_the_next_run(self):
+        today = datetime.date(2026, 11, 30)
+        old = [self.lead(1), self.lead(2), self.lead(3), self.lead(4), self.lead(5, "2026-09-01"), "junk"]
+        new = [self.lead(3)]
+        reviewed = [stories.lead_key(old[0])]
+        deals = [{"id": "d1", "url": "https://example.com/x",
+                  "sources": [{"url": "https://example.com/4"}]}]
+        kept = watch.carry_over(new, old, reviewed, deals, today=today)
+        # 1 reviewed, 3 found again this run, 4 already on the site, 5 too old
+        self.assertEqual([c["name"] for c in kept], ["Lead 2 - Wire"])
+        self.assertTrue(kept[0]["_carried"])
+        self.assertNotIn("_carried", old[1], "the input is not modified")
+        self.assertEqual(watch.carry_over([], kept + kept, [], [], today=today), kept, "no duplicates")
+
+
 class MergePending(unittest.TestCase):
     def test_merge(self):
         curated = {"date": "2026-01", "name": "Curated deal $1B", "type": "Loan", "amount": "1,000 M",

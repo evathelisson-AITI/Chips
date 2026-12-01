@@ -17,6 +17,7 @@ sys.path.insert(0, ROOT)
 import curate  # noqa: E402
 import curator_web  # noqa: E402
 import update_seed  # noqa: E402
+from fixtures import with_pending  # noqa: E402
 
 FORM = {"date": "2026-09", "name": "Test deal", "type": "GPU-backed loan", "amount": "100 M",
         "terms": "Lender X, SOFR+5%", "status": "Closed", "src": "Issuer press release, 09/2026",
@@ -90,6 +91,7 @@ def repo_files():
     for rel in (curate.DATA, curate.CANDIDATES, curate.PREVALIDATION, curate.HINTS, curate.CONFIG, curate.APP):
         with open(os.path.join(ROOT, rel), encoding="utf-8") as f:
             out[rel] = f.read()
+    out[curate.DATA] = with_pending(out[curate.DATA])
     out[curate.REVIEWED] = "[]\n"
     return out
 

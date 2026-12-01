@@ -666,6 +666,37 @@ def publish_direct(candidates, path, tiers):
     return published
 
 
+LEAD_KEEP_DAYS = 60  # unreviewed leads stay in candidates.json this long (same as story memory)
+
+
+def carry_over(new, old, reviewed, deals, today=TODAY, keep_days=LEAD_KEEP_DAYS):
+    """Leads from earlier runs that the curator has not handled yet.
+
+    candidates.json is rewritten every run, so without this a lead that was not
+    reviewed before the next run would vanish from the curator page. A lead is
+    dropped once it is in state/reviewed.json, already in the site data (by link),
+    found again this run, or older than keep_days. Kept leads are marked _carried
+    so the digest and the issue count only this run's finds.
+    """
+    done = set(reviewed)
+    known = {d.get("url") for d in deals if isinstance(d, dict)}
+    known |= {s.get("url") for d in deals if isinstance(d, dict)
+              for s in d.get("sources") or [] if isinstance(s, dict)}
+    known.discard(None)
+    fresh = {stories.lead_key(c) for c in new}
+    out = []
+    for c in old:
+        if not isinstance(c, dict):
+            continue
+        k = stories.lead_key(c)
+        d = stories._date(c.get("date"))
+        if k in done or k in fresh or c.get("url") in known or not d or (today - d).days > keep_days:
+            continue
+        fresh.add(k)
+        out.append({**c, "_carried": True})
+    return out
+
+
 def _load(path, default):
     try:
         with open(path, encoding="utf-8") as f:
@@ -685,10 +716,16 @@ def main():
         json.dump(sorted(w.seen), f, indent=0)
     with open("state/stories.json", "w", encoding="utf-8") as f:
         json.dump(memory, f, indent=1, ensure_ascii=False)
+    db = _load(CONFIG.get("observatory_json_path", "observatory-data.json"), {})
+    carried = carry_over(candidates, _load("candidates.json", []), _load("state/reviewed.json", []),
+                         db.get("deals", []) if isinstance(db, dict) else [])
     with open("candidates.json", "w", encoding="utf-8") as f:
-        json.dump(candidates, f, indent=2, ensure_ascii=False)
+        json.dump(candidates + carried, f, indent=2, ensure_ascii=False)
 
     lines = digest_lines(candidates)
+    if carried:
+        lines += ["", f"_{len(carried)} lead(s) from earlier runs are still awaiting review "
+                      f"(kept in candidates.json for up to {LEAD_KEEP_DAYS} days)._"]
     mode = CONFIG.get("auto_publish_mode", "off")
     if mode not in ("off", "direct"):
         print(f"[warn] auto_publish_mode={mode!r} is not supported; treating it as 'off'", file=sys.stderr)
