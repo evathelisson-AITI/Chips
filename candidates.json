@@ -561,5 +561,180 @@
     "src": "\"Nvidia SPV lease financing\" - Google News, 2026-11-28",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUViWUY1eE5kRG9GREpmZ1pzSHJFMFlCZE1zMnNaTEowd0ZxUGRHdkoxemk3aEVtQ3dZTTdJSzI0b3ZoYjlGQ0ZsS05hV2QtU0tmc29kRTNVdnlBV1JPLTM0RDRNczZIdDlNU29MY0R2ZlhHajBPcTNkWkFSTml3adIBlAFBVV95cUxPWW04d1RNVHdHNzFJVVpiR0s1RmZYOHhPZV9tOExnTk1YcWhCZDJhVkloVmNLY2JsZ3NTVDFKeVVpREExajRRSlB5Q0FtWnhnNGZiSFUzY2E2dFY2dlEtY2o0blN3UExHeWpCSEdYei0wb3BoUzVIWDNKVS16c1IwSlFYZkdPV2ZWN2NZZjRFOUZxNTlt?oc=5",
     "outlet": "Chosunbiz"
+  },
+  {
+    "_tier": 1,
+    "_summary": "EDGAR filing list",
+    "date": "2026-11-16",
+    "name": "SharonAI Holdings Inc. - 10-Q (periodic report: check the debt note) - full text matches \"GPU\" \"collateral\" + \"GPU-backed\"",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "SEC EDGAR, 2026-11-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/0001493152-26-052382-index.htm",
+    "outlet": "sec.gov",
+    "_edgar": "issuer",
+    "_carried": true
+  },
+  {
+    "_tier": 1,
+    "_summary": "EDGAR full-text match",
+    "date": "2026-11-16",
+    "name": "DUOS TECHNOLOGIES GROUP, INC. (DUOT) (CIK 0001396536) - 10-Q matching \"GPU\" \"collateral\" + \"GPU financing\"",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "SEC EDGAR, 2026-11-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/0001079973-26-001535-index.htm",
+    "outlet": "sec.gov",
+    "_edgar": "fulltext",
+    "_carried": true
+  },
+  {
+    "_tier": 1,
+    "_summary": "Nearby: Loan Parties hold full legal and beneficial right, title and interest in GPU Assets free and clear of all Liens (other than Permitted Liens). (c) To the knowledge of the Borrower, the",
+    "date": "2026-11-18",
+    "name": "ChronoScale Holdings Corp (CHRN) (CIK 0001549084) - 8-K/A matching \"GPU\" \"collateral\"",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "SEC EDGAR, 2026-11-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226053103/0001493152-26-053103-index.htm",
+    "outlet": "sec.gov",
+    "_edgar": "fulltext",
+    "_carried": true
+  },
+  {
+    "_tier": 1,
+    "_summary": "Apollo and Goldman Sachs Announce Pricing of $44 Billion SpaceX GPU Financing GlobeNewswire",
+    "date": "2026-11-20",
+    "name": "Apollo and Goldman Sachs Announce Pricing of $44 Billion SpaceX GPU Financing - GlobeNewswire",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"GPU financing site:prnewswire.com OR site:businesswire.com OR site:globenewswire.com\" - Google News, 2026-11-20",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZTAzRlZiUS1WTTlLQTQ5MlpLa3VUWi1BQmFsWGV5TFdLQUl6MXpPTVREc3BQRlhoMmU1MThsUTZ4NmtUX3o2ZHYxWFZlZVhPeFc4WTRFRnpPXzZSYWo1N1AxY2Vic29YWW0xYjRDMjR1S3NYcnFvN0lyblRHQUVnb3o4UlM2RUZ0VzY0eDBEU0RnWXAzZ0N6QnUwbVdXU1pwZDI1NnNGRXM5Zk9WdTE5TkM1dTRsS1JHWnRlaVh5cG5EUnNTUmF2WDQwUjN0SnprU1hJY1hHdUc5bFhpUllNY1Vn?oc=5",
+    "outlet": "GlobeNewswire",
+    "sources": [
+      {
+        "outlet": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LQnA0TWhDdElJOXQxNHh3eEZKN0wwWXV0QVliY3JTLWhZaE9wRDV0ZmtRUDFwamdqNDBXZk0zZ3VoYkdfc00xSGdHSktWSnQ3b25CQ1ZZSElWV3VKRmphTm5Qb2dELUxHMHZsSXZZbmpYZWFENFE?oc=5",
+        "date": "2026-11-20",
+        "title": "Apollo, Goldman Price $44 Billion Chip-Backed Bond Deal for SpaceX"
+      }
+    ],
+    "_carried": true
+  },
+  {
+    "_tier": 2,
+    "_summary": "CoreWeave's $4 billion debt plan faces an Nvidia-sized risk TradingView",
+    "date": "2026-11-12",
+    "name": "CoreWeave's $4 billion debt plan faces an Nvidia-sized risk - TradingView",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-11-12",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUNXcHppWFNWczFIVnVOSWxYX0tLWXg1U1UxTHM0TlhqMi1IWnV6Q2k0TXFVa0hoTnNYbU50c3NOUnlhV2VmcGgxX29HRGpKbXJicjBsaVdqcWk3R1hpRm1ienlNa0RuSGhBejBZZTVodmJPQlhoWWJzMW5vb1BLbkdXQjVOc3JrOXk3V2xFVWhFdnpaUndyTFRGVG9TQ3VIZzdsQnJtaU5sdW51djdUWnBjM1BLbHNTTEE?oc=5",
+    "outlet": "TradingView",
+    "sources": [
+      {
+        "outlet": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWs1VEw3clFyakZPYXFXeUV5Ukw2ejdaM3Q5My1zMzNpMmpfcGR4bU96d1FWekEyVUNjc1pvYTQwRjVPM2tuaUV6MjFxbGJVTTNZc25sckN6YUNaYzBXRWx1empkdjJvNjBsb2FZdV9sZDJZNm42QUoybFUyMHFwbEZCLVdNZEFHWlVCU3VJT3p4a3d6bjc5QmVn?oc=5",
+        "date": "2026-11-12",
+        "title": "CoreWeave's $4 Billion Loan Plan Comes With a Catch"
+      }
+    ],
+    "_followup_of": {
+      "date": "2026-11-11",
+      "name": "CoreWeave Launches $4 Billion Investment-Grade Syndicated Loan After Raising Full-Year Revenue Guidance - BigGo Finance",
+      "id": "dafa22f2d21"
+    },
+    "_carried": true
+  },
+  {
+    "_tier": 2,
+    "_summary": "Lenders aim to bar SpaceX from launching $40bn of chips into orbit Financial Times",
+    "date": "2026-11-20",
+    "name": "Lenders aim to bar SpaceX from launching $40bn of chips into orbit - Financial Times",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"GPU lender default OR seized OR restructuring\" - Google News, 2026-11-20",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOXdESDhWTHF3Y0Z1ZVo2dzgtTEM2QnI1cm5pdk1nQ21zbjhpVDJONzdmcGhBU0NQUEtTSEtkVTFuUVhqRHdBa2tucUZqa1pvLXZvVkxUNUY4R1hxVFZVTEk2TWJJMHZIZ2tlbklJcXVxTzlxMFZKXzR5UTVfX0tYNGFsME0?oc=5",
+    "outlet": "Financial Times",
+    "sources": [
+      {
+        "outlet": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uV0FyY1IzLTVwNVhpa1BLSGZvclVkT3lDWVNkSGdSdExvX1E0OUlKR1ZJNG1xSklPeDhmb0RnX0g0U0s0Slc0VllybDlTNjQwY0IxdEh3aHRwUWpHRzFfUW85d09ydmcxeDdXTVMxdVFaQXRObnc?oc=5",
+        "date": "2026-11-18",
+        "title": "SpaceX's $40 Billion Off-Balance-Sheet Nvidia Chip Lease Financing Hits Market This Week, Sparking Default Concerns"
+      },
+      {
+        "outlet": "Dealroom",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeFpHTjdTaTlRdnZvOVRjR0x1LWxnaGpkWjVPLUNpNlp5LUI5RE5tQy1Vay0ydEx2bnZuX0hqZWRvbk9iRU53aVB4ZjJCVzB4Q2pWMGZvUEV2aG9MYkRhU0ZnOFpQVGpabjNkb29QektMeDBSZi0teC1zV2Mwb0JIXy14Zzkxa05WQ3c3dHdkakFKVm9iNnd5OE1nc3JDRkhVak9fUGlIZ0xxSWNNREoycVB6MjhNSHp6V2ZNNTcwM2oxNlNVRXFFQ3hRcTR1YzVpTkxYWjhkYnhPckMyVktpd012ZkhfQ0pSTXlB?oc=5",
+        "date": "2026-11-20",
+        "title": "You can't repossess a GPU in orbit: SpaceX's lenders sought to bar $40bn of collateral chips from being launched into space"
+      }
+    ],
+    "_signal": "stress",
+    "_carried": true
+  },
+  {
+    "_tier": 2,
+    "_summary": "Lenders back SpaceX's $43 billion Nvidia GPU deal but worry the collateral could end up in orbit, making them impossible to reclaim if Musk defaults — five-year 'hell-or-high-water' lease may lack a written Earth-only guarantee Tom's Hardware",
+    "date": "2026-11-22",
+    "name": "Lenders back SpaceX's $43 billion Nvidia GPU deal but worry the collateral could end up in orbit, making them impossible to reclaim if Musk defaults — five-year 'hell-or-high-water",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"GPU collateral lending\" - Google News, 2026-11-22",
+    "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQbzd2d0p5cWMyX3ZMd19ZV0ZnYWhLSlZSMlpIbUVtM0c2UmVHS2JUNW9EeHcya3NzUEJMaVdHNkQ3VmNxeWlET3diWjBYV3Y1c1JHUkJTWjZkbVZ0ZldpSDJNYlZqVXIxSXF3c0hhb0lQOVRvWWkwSEJNWlhDODQ2R2NwTE96eHJ4dGdXd21qNHRPcjh1eXJyRTk3b2tBay1ILWlrNnFvWTdWOHV0RTNOOUpkY0ZGTHJBVXVkYUlNdGw2a1B2alNjZFZ4VWQxWk5CcWFxaXpHQU41dldOb052QTNGanhPLXVHUENXX0g1RWJLR2JFM29GV1dia2x1MDF3b213SUZzeVgzQklzZWtyUlhiRVlmeFJxV3NZbm9LQlhpVkZTN2R5dlVuT09WTjc5UUtJUFNNUk1icjU0QUZYc3Fqbmtha2VxVzNma2JBN3lxNlVpOTRFU0ZOSVhhcFVrNXFqazZ2OVJreU5CSXdWNVJHTTdJd2lnM2RsZHBvcDdkVkNrQlBVZmVZbTgtdw?oc=5",
+    "outlet": "Tom's Hardware",
+    "_signal": "stress",
+    "sources": [
+      {
+        "outlet": "Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMFBaN29iWWxQYlRicWFKcTNSNHNNVy13ZjZWMUZxVUhvczhnQ1hjbFBxd3NCTnVabm4wTFJkZzVYSEtScEFjbloxX2g4d1ZWbWpVcEt6bndsdFlMYV9Rc1FNNWxwOG1CS0x1NGl3RXBXN1FBMmRKZ3pEOW5RUG9VUDVB?oc=5",
+        "date": "2026-11-22",
+        "title": "SpaceX Borrows $43 Billion Using Nvidia Chips as Collateral"
+      },
+      {
+        "outlet": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXlVbGc3bkFTMUotbXd5UGtkUk0zc1B2blR0SHo4VVRLb0NGd3g3OXRMSEN4MWhBOVFrOFNFSkdWUGlLQWhwaHJ6UlRrNTBmTkU2WXBnUU1SZWFmdklucVg4eWRIb19MeXBUU0lVOXlHVUU0ZlVTWjFWTXgzZi1YWW9McEU0a1FFRXhPN01OZzNwM2oyMEN6SV9TOA?oc=5",
+        "date": "2026-11-22",
+        "title": "Lenders back SpaceX's $43 billion Nvidia GPU deal but worry the collateral could end up in orbit, making them impossible to reclaim if Musk defaults — five-year 'hell-or-high-water"
+      }
+    ],
+    "_carried": true
+  },
+  {
+    "_tier": 2,
+    "_summary": "Bad News for CoreWeave and IREN: GPU Lenders Now Want “50 to 60 Percent” Loan-to-Value, Down From 80% TIKR.com",
+    "date": "2026-11-23",
+    "name": "Bad News for CoreWeave and IREN: GPU Lenders Now Want “50 to 60 Percent” Loan-to-Value, Down From 80% - TIKR.com",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-11-23",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdFZKWllaX3pZekZJV3phazNTU0UyM2VSZ1ZhdVdBRl9nMjYtTk1rajhtNmFRRE4wVUlqSHVXVVMxc3dMTE5xSjhhUXNTMDB0ZGZ1QkNadkktZ05HLVZlck1JSWNwWXQyNENoMEszM2lUOFhZY2c5T3hUbkg1RHAzaS1ycHozbFRUMF9fNW1rQzVuS3VVcFA4ZGlXSXE0d2cxTlBid2hqZ1Z0YWpwdUZLWFJTVERYd29sZ3hIN0JmbWw?oc=5",
+    "outlet": "TIKR.com",
+    "_signal": "stress",
+    "_carried": true
   }
 ]
