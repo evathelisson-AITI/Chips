@@ -1,139 +1,31 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "note": "suggestions only; ver is never modified",
   "clusters": [
     {
-      "entity": "Broadcom",
-      "amount_musd": 60000,
-      "members": 2,
-      "best_tier": "other",
-      "suggestion": "NEEDS-PRIMARY-SOURCE (press/aggregator tier only)",
-      "tags": [],
-      "possible_duplicate_of": [],
-      "known_primary": [],
-      "member_ids": [
-        "d2adcb4b686b"
-      ],
-      "find_primary": [
-        "https://www.sec.gov/edgar/search/#/q=%22Broadcom%22",
-        "https://www.google.com/search?q=Broadcom%2060%20billion%20GPU%20financing+site:prnewswire.com+OR+site:businesswire.com"
-      ],
-      "outlets": [
-        "StartupHub.ai"
-      ]
-    },
-    {
       "entity": "Bullish/USD.AI",
-      "amount_musd": 100,
-      "members": 12,
-      "best_tier": "other",
-      "suggestion": "NEEDS-PRIMARY-SOURCE (press/aggregator tier only)",
+      "amount_musd": 225000,
+      "members": 1,
+      "best_tier": "primary",
+      "suggestion": "COMMENTARY-ONLY (no deal evidence; attach as context)",
       "tags": [
         "crypto-funded"
       ],
       "possible_duplicate_of": [],
       "known_primary": [],
       "member_ids": [
-        "3c159ed291b2"
+        "f4d941f1d288"
       ],
       "find_primary": [
         "https://www.sec.gov/edgar/search/#/q=%22Bullish/USD.AI%22",
-        "https://www.google.com/search?q=Bullish%20USD.AI%20100%20million%20GPU%20financing+site:prnewswire.com+OR+site:businesswire.com"
+        "https://www.google.com/search?q=Bullish%20USD.AI%20225%20billion%20GPU%20financing+site:prnewswire.com+OR+site:businesswire.com"
       ],
       "outlets": [
-        "The Defiant"
+        "PR Newswire"
       ]
     },
     {
       "entity": "CoreWeave",
-      "amount_musd": 4500,
-      "members": 47,
-      "best_tier": "press1",
-      "suggestion": "REPORTED-candidate (Reuters/Bloomberg/FT)",
-      "tags": [],
-      "possible_duplicate_of": [],
-      "known_primary": [],
-      "member_ids": [
-        "5aa0a20f5d50",
-        "9a0467f57439"
-      ],
-      "find_primary": [
-        "https://www.sec.gov/edgar/search/#/q=%22CoreWeave%22",
-        "https://www.google.com/search?q=CoreWeave%204.5%20billion%20GPU%20financing+site:prnewswire.com+OR+site:businesswire.com"
-      ],
-      "outlets": [
-        "Bloomberg",
-        "Yahoo Finance"
-      ]
-    },
-    {
-      "entity": "Goldman/GSAM",
-      "amount_musd": 6600,
-      "members": 1,
-      "best_tier": "press2",
-      "suggestion": "NEEDS-PRIMARY-SOURCE (press/aggregator tier only)",
-      "tags": [],
-      "possible_duplicate_of": [],
-      "known_primary": [
-        "https://www.9fin.com/insights/gsam-eyes-gpu-backed"
-      ],
-      "member_ids": [
-        "96ca8ebb2b23"
-      ],
-      "find_primary": [
-        "https://www.sec.gov/edgar/search/#/q=%22Goldman/GSAM%22",
-        "https://www.google.com/search?q=Goldman%20GSAM%206.6%20billion%20GPU%20financing+site:prnewswire.com+OR+site:businesswire.com"
-      ],
-      "outlets": [
-        "9fin"
-      ]
-    },
-    {
-      "entity": "IREN",
-      "amount_musd": 2400,
-      "members": 1,
-      "best_tier": "primary",
-      "suggestion": "VERIFIED-candidate (curator confirms issuer/filing in the source)",
-      "tags": [],
-      "possible_duplicate_of": [],
-      "known_primary": [
-        "https://www.prnewswire.com/news-releases/blue-owl-managed-funds-lead-2-4-billion-ai-factory-financing-for-iren-302863057.html"
-      ],
-      "member_ids": [
-        "17b578bcaeee"
-      ],
-      "find_primary": [
-        "https://www.sec.gov/edgar/search/#/q=%22IREN%22",
-        "https://www.google.com/search?q=IREN%202.4%20billion%20GPU%20financing+site:prnewswire.com+OR+site:businesswire.com"
-      ],
-      "outlets": [
-        "24/7 Wall St."
-      ]
-    },
-    {
-      "entity": "Lambda",
-      "amount_musd": 1000,
-      "members": 7,
-      "best_tier": "press1",
-      "suggestion": "REPORTED-candidate (Reuters/Bloomberg/FT)",
-      "tags": [],
-      "possible_duplicate_of": [],
-      "known_primary": [
-        "https://finance.yahoo.com/technology/ai/articles/nvidia-backed-lambda-inks-1-163700160.html"
-      ],
-      "member_ids": [
-        "17cf891b7382"
-      ],
-      "find_primary": [
-        "https://www.sec.gov/edgar/search/#/q=%22Lambda%22",
-        "https://www.google.com/search?q=Lambda%201%20billion%20GPU%20financing+site:prnewswire.com+OR+site:businesswire.com"
-      ],
-      "outlets": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "entity": "Nebius",
       "amount_musd": 5000,
       "members": 1,
       "best_tier": "other",
@@ -142,291 +34,274 @@
       "possible_duplicate_of": [],
       "known_primary": [],
       "member_ids": [
-        "97c6bede7ce8"
+        "3eddc78233dc"
       ],
       "find_primary": [
-        "https://www.sec.gov/edgar/search/#/q=%22Nebius%22",
-        "https://www.google.com/search?q=Nebius%205%20billion%20GPU%20financing+site:prnewswire.com+OR+site:businesswire.com"
+        "https://www.sec.gov/edgar/search/#/q=%22CoreWeave%22",
+        "https://www.google.com/search?q=CoreWeave%205%20billion%20GPU%20financing+site:prnewswire.com+OR+site:businesswire.com"
       ],
       "outlets": [
-        "TradingView"
+        "TheEnergyMag"
+      ]
+    },
+    {
+      "entity": "CoreWeave",
+      "amount_musd": 8000,
+      "members": 29,
+      "best_tier": "press1",
+      "suggestion": "COMMENTARY-ONLY (no deal evidence; attach as context)",
+      "tags": [],
+      "possible_duplicate_of": [],
+      "known_primary": [],
+      "member_ids": [
+        "5531e5aeb911"
+      ],
+      "find_primary": [
+        "https://www.sec.gov/edgar/search/#/q=%22CoreWeave%22",
+        "https://www.google.com/search?q=CoreWeave%208%20billion%20GPU%20financing+site:prnewswire.com+OR+site:businesswire.com"
+      ],
+      "outlets": [
+        "Bloomberg"
+      ]
+    },
+    {
+      "entity": "CoreWeave",
+      "amount_musd": 9500,
+      "members": 2,
+      "best_tier": "other",
+      "suggestion": "COMMENTARY-ONLY (no deal evidence; attach as context)",
+      "tags": [],
+      "possible_duplicate_of": [],
+      "known_primary": [],
+      "member_ids": [
+        "e853bc50ab47"
+      ],
+      "find_primary": [
+        "https://www.sec.gov/edgar/search/#/q=%22CoreWeave%22",
+        "https://www.google.com/search?q=CoreWeave%209.5%20billion%20GPU%20financing+site:prnewswire.com+OR+site:businesswire.com"
+      ],
+      "outlets": [
+        "Investing.com"
+      ]
+    },
+    {
+      "entity": "Nvidia",
+      "amount_musd": 44000,
+      "members": 1,
+      "best_tier": "other",
+      "suggestion": "NEEDS-PRIMARY-SOURCE (press/aggregator tier only)",
+      "tags": [],
+      "possible_duplicate_of": [],
+      "known_primary": [],
+      "member_ids": [
+        "c9e2d3f06514"
+      ],
+      "find_primary": [
+        "https://www.sec.gov/edgar/search/#/q=%22Nvidia%22",
+        "https://www.google.com/search?q=Nvidia%2044%20billion%20GPU%20financing+site:prnewswire.com+OR+site:businesswire.com"
+      ],
+      "outlets": [
+        "UA.NEWS"
       ]
     }
   ],
   "items": {
-    "97c6bede7ce8": {
-      "id": "97c6bede7ce8",
-      "date": "2026-08-20",
-      "name": "Nebius Increases Debt Raise Plan To $5B: Neocloud Operator Reportedly Bids For Decart AI Buyout Eyed by Anthropic - TradingView",
-      "outlet": "TradingView",
+    "d4baa39d150c": {
+      "id": "d4baa39d150c",
+      "date": "2026-11-25",
+      "name": "SharonAI Holdings Inc. (SHAZ, SHAZW) (CIK 0002068385) - 424B3 matching \"GPU\" \"collateral\" + \"GPU-backed\"",
+      "outlet": "sec.gov",
+      "tier": "primary",
+      "entity": null,
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "9bbf3be73208": {
+      "id": "9bbf3be73208",
+      "date": "2026-11-30",
+      "name": "Vertical Data Inc. (VDTA) (CIK 0002033264) - 8-K/A matching \"GPU financing\"",
+      "outlet": "sec.gov",
+      "tier": "primary",
+      "entity": null,
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "8f41613d15ac": {
+      "id": "8f41613d15ac",
+      "date": "2026-12-01",
+      "name": "Hut 8 Corp. - 8-K (1.01 material agreement)",
+      "outlet": "sec.gov",
+      "tier": "primary",
+      "entity": "Hut 8",
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "15ce93d951c6": {
+      "id": "15ce93d951c6",
+      "date": "2026-12-01",
+      "name": "Fitch Expects to Rate CoreWeave Financing DDTL IV-V, LLC's Senior Secured Term Loan at 'A-(EXP)' - Fitch Ratings",
+      "outlet": "Fitch Ratings",
+      "tier": "rating",
+      "entity": "CoreWeave",
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "8bc24e2dcba3": {
+      "id": "8bc24e2dcba3",
+      "date": "2026-12-02",
+      "name": "Vertical Data Inc. (VDTA) (CIK 0002033264) - S-1 matching \"GPU\" \"collateral\" + \"GPU-backed\"",
+      "outlet": "sec.gov",
+      "tier": "primary",
+      "entity": null,
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "13ae454150be": {
+      "id": "13ae454150be",
+      "date": "2026-12-04",
+      "name": "SPACE EXPLORATION TECHNOLOGIES CORP - 8-K (2.03 new financial obligation)",
+      "outlet": "sec.gov",
+      "tier": "primary",
+      "entity": null,
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "f4d941f1d288": {
+      "id": "f4d941f1d288",
+      "date": "2026-12-07",
+      "name": "USD.AI Sizes The \"Compute Middle Market\": A $225 Billion AI Credit Market Lenders Are Underserving - PR Newswire",
+      "outlet": "PR Newswire",
+      "tier": "primary",
+      "entity": "Bullish/USD.AI",
+      "amount_musd": 225000.0,
+      "kind": "other",
+      "suggestion": "SEE-CLUSTER"
+    },
+    "f65359c9bd61": {
+      "id": "f65359c9bd61",
+      "date": "2026-12-01",
+      "name": "SpaceX, CoreWeave Pioneer Chip-Backed Loans as AI Financing Evolves - The Tech Buzz",
+      "outlet": "The Tech Buzz",
       "tier": "other",
-      "entity": "Nebius",
+      "entity": "CoreWeave",
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "372dddd1d51a": {
+      "id": "372dddd1d51a",
+      "date": "2026-12-01",
+      "name": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds - CNBC",
+      "outlet": "CNBC",
+      "tier": "press2",
+      "entity": "CoreWeave",
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "c9e2d3f06514": {
+      "id": "c9e2d3f06514",
+      "date": "2026-12-01",
+      "name": "Space company SpaceX raises $44 billion for Nvidia chips through SPV — CNBC - UA.NEWS",
+      "outlet": "UA.NEWS",
+      "tier": "other",
+      "entity": "Nvidia",
+      "amount_musd": 44000.0,
+      "kind": "deal-signal",
+      "suggestion": "SEE-CLUSTER"
+    },
+    "5531e5aeb911": {
+      "id": "5531e5aeb911",
+      "date": "2026-12-02",
+      "name": "CoreWeave Speeds $4.3 Billion Loan Sale as Orders Top $8 Billion - Bloomberg",
+      "outlet": "Bloomberg",
+      "tier": "press1",
+      "entity": "CoreWeave",
+      "amount_musd": 8000.0,
+      "kind": "other",
+      "suggestion": "SEE-CLUSTER"
+    },
+    "afa616da533f": {
+      "id": "afa616da533f",
+      "date": "2026-12-02",
+      "name": "SpaceX raises $40.2 billion using GPUs as collateral : Finance : JKN - 재경일보",
+      "outlet": "재경일보",
+      "tier": "other",
+      "entity": null,
+      "amount_musd": 40200.0,
+      "kind": "deal-signal",
+      "suggestion": "REVIEW-manually"
+    },
+    "df30bd036755": {
+      "id": "df30bd036755",
+      "date": "2026-12-02",
+      "name": "India's loan boom outruns deposits, squeezing bank funding - IntelliNews Lambda - Intellinews",
+      "outlet": "Intellinews",
+      "tier": "other",
+      "entity": "Lambda",
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "6b191e10c3b5": {
+      "id": "6b191e10c3b5",
+      "date": "2026-12-05",
+      "name": "CoreWeave downgraded to Neutral as financing costs and debt repayments mount - PrimeXBT",
+      "outlet": "PrimeXBT",
+      "tier": "other",
+      "entity": "CoreWeave",
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "3eddc78233dc": {
+      "id": "3eddc78233dc",
+      "date": "2026-12-07",
+      "name": "CoreWeave Markets New Loan Facility, Estimates Under $5B in Capital Needs - TheEnergyMag",
+      "outlet": "TheEnergyMag",
+      "tier": "other",
+      "entity": "CoreWeave",
       "amount_musd": 5000.0,
       "kind": "other",
       "suggestion": "SEE-CLUSTER"
     },
-    "d2adcb4b686b": {
-      "id": "d2adcb4b686b",
-      "date": "2026-08-21",
-      "name": "Broadcom's $60B AI Debt Deal, Nvidia's Ecosystem Play - StartupHub.ai",
-      "outlet": "StartupHub.ai",
-      "tier": "other",
-      "entity": "Broadcom",
-      "amount_musd": 60000.0,
-      "kind": "deal-signal",
-      "suggestion": "SEE-CLUSTER"
-    },
-    "96ca8ebb2b23": {
-      "id": "96ca8ebb2b23",
-      "date": "2026-08-25",
-      "name": "GSAM eyes $6.6bn GPU-backed private financing for OpenAI - 9fin",
-      "outlet": "9fin",
-      "tier": "press2",
-      "entity": "Goldman/GSAM",
-      "amount_musd": 6600.0,
-      "kind": "deal-signal",
-      "suggestion": "SEE-CLUSTER"
-    },
-    "3c159ed291b2": {
-      "id": "3c159ed291b2",
-      "date": "2026-08-28",
-      "name": "Bullish Provides USD.AI $100 Million Facility for GPU-Backed Loans - The Defiant",
-      "outlet": "The Defiant",
-      "tier": "other",
-      "entity": "Bullish/USD.AI",
-      "amount_musd": 100.0,
-      "kind": "deal-signal",
-      "suggestion": "SEE-CLUSTER"
-    },
-    "17cf891b7382": {
-      "id": "17cf891b7382",
-      "date": "2026-08-28",
-      "name": "Neocloud Lambda secures $1B in debt to buy more chips - TechCrunch",
-      "outlet": "TechCrunch",
-      "tier": "press2",
-      "entity": "Lambda",
-      "amount_musd": 1000.0,
-      "kind": "deal-signal",
-      "suggestion": "SEE-CLUSTER"
-    },
-    "17b578bcaeee": {
-      "id": "17b578bcaeee",
-      "date": "2026-09-04",
-      "name": "IREN Climbs 4% on $2.4B Blue Owl-Led GPU Financing; Cipher Digital Gains 2% - 24/7 Wall St.",
-      "outlet": "24/7 Wall St.",
-      "tier": "other",
-      "entity": "IREN",
-      "amount_musd": 2400.0,
-      "kind": "deal-signal",
-      "suggestion": "SEE-CLUSTER"
-    },
-    "9a66b85fb5ec": {
-      "id": "9a66b85fb5ec",
-      "date": "2026-09-29",
-      "name": "Nvidia Reportedly Turns To Insurers To De-Risk AI Chip Loans As Jensen Huang Pushes Beyond Big Tech — Could This Unlock Billions For Smaller Cloud Players? - TradingView",
+    "f7df3f59b4cc": {
+      "id": "f7df3f59b4cc",
+      "date": "2026-12-07",
+      "name": "Weekly Recap: Bridge loan secured and 590 MW leased to CoreWeave - TradingView",
       "outlet": "TradingView",
       "tier": "other",
-      "entity": "Nvidia",
-      "amount_musd": null,
-      "kind": "other",
-      "suggestion": "REVIEW-manually"
-    },
-    "aa12b6d5ceb1": {
-      "id": "aa12b6d5ceb1",
-      "date": "2026-10-01",
-      "name": "Tencent leases 100,000 chips from Oracle to accelerate AI push",
-      "outlet": "Financial Times",
-      "tier": "press1",
-      "entity": "Tencent/Oracle",
-      "amount_musd": null,
-      "kind": "other",
-      "suggestion": "REVIEW-manually"
-    },
-    "df1606204791": {
-      "id": "df1606204791",
-      "date": "2026-10-01",
-      "name": "Sharon AI Enters Into GPU-Backed Debt Facility, Expanding Funding Flexibility for AI Factory Deployments - The Malaysian Reserve",
-      "outlet": "The Malaysian Reserve",
-      "tier": "other",
-      "entity": "Sharon AI",
-      "amount_musd": null,
-      "kind": "other",
-      "suggestion": "REVIEW-manually"
-    },
-    "a4b8dc0c8f86": {
-      "id": "a4b8dc0c8f86",
-      "date": "2026-11-23",
-      "name": "Vertical Data Inc. (VDTA) (CIK 0002033264) - 8-K matching \"GPU financing\"",
-      "outlet": "sec.gov",
-      "tier": "primary",
-      "entity": null,
-      "amount_musd": null,
-      "kind": "other",
-      "suggestion": "REVIEW-manually"
-    },
-    "0eec062c62ac": {
-      "id": "0eec062c62ac",
-      "date": "2026-11-24",
-      "name": "Applied Digital Corp. - 8-K (1.01 material agreement)",
-      "outlet": "sec.gov",
-      "tier": "primary",
-      "entity": "Applied Digital",
-      "amount_musd": null,
-      "kind": "other",
-      "suggestion": "REVIEW-manually"
-    },
-    "7927a42aafa1": {
-      "id": "7927a42aafa1",
-      "date": "2026-11-24",
-      "name": "SharonAI Holdings Inc. - 8-K (1.01 material agreement)",
-      "outlet": "sec.gov",
-      "tier": "primary",
-      "entity": null,
-      "amount_musd": null,
-      "kind": "other",
-      "suggestion": "REVIEW-manually"
-    },
-    "d73a5b184c16": {
-      "id": "d73a5b184c16",
-      "date": "2026-11-30",
-      "name": "Core Scientific, Inc./tx - 8-K (1.01 material agreement, 2.03 new financial obligation)",
-      "outlet": "sec.gov",
-      "tier": "primary",
-      "entity": null,
-      "amount_musd": null,
-      "kind": "other",
-      "suggestion": "REVIEW-manually"
-    },
-    "c38e09992a18": {
-      "id": "c38e09992a18",
-      "date": "2026-11-18",
-      "name": "CoreWeave's McBee says GPUs beat buying back its 15% yield debt - Startup Fortune",
-      "outlet": "Startup Fortune",
-      "tier": "other",
       "entity": "CoreWeave",
       "amount_musd": null,
       "kind": "other",
       "suggestion": "REVIEW-manually"
     },
-    "fb2e6c34ce07": {
-      "id": "fb2e6c34ce07",
-      "date": "2026-11-20",
-      "name": "SpaceX $44B GPU Financing Priced Nov 20 (Vera Rubin) - explainx.ai",
-      "outlet": "explainx.ai",
-      "tier": "other",
-      "entity": null,
-      "amount_musd": 44000.0,
-      "kind": "deal-signal",
-      "suggestion": "REVIEW-manually"
-    },
-    "1803050c9a06": {
-      "id": "1803050c9a06",
-      "date": "2026-11-20",
-      "name": "SpaceX Sells $32 Billion of AI Chip Debt at Yields Topping 8% - Bloomberg",
-      "outlet": "Bloomberg",
-      "tier": "press1",
-      "entity": null,
-      "amount_musd": 32000.0,
-      "kind": "deal-signal",
-      "suggestion": "REVIEW-manually"
-    },
-    "d473a9bdf344": {
-      "id": "d473a9bdf344",
-      "date": "2026-11-20",
-      "name": "SpaceX Falls 5%, Breaks Below IPO Price as Lenders Reportedly Balk at Musk's Orbital AI Chip Plans; Rocket Lab Drops 3%, AST SpaceMobile Dips - 24/7 Wall St.",
-      "outlet": "24/7 Wall St.",
-      "tier": "other",
-      "entity": null,
-      "amount_musd": null,
-      "kind": "other",
-      "suggestion": "REVIEW-manually"
-    },
-    "3481ea7352d2": {
-      "id": "3481ea7352d2",
-      "date": "2026-11-22",
-      "name": "CoreWeave Borrowed at Under 6% Against Its GPUs. SpaceX Just Paid Above 8% for Chip-Backed Debt - TIKR.com",
-      "outlet": "TIKR.com",
+    "e853bc50ab47": {
+      "id": "e853bc50ab47",
+      "date": "2026-12-07",
+      "name": "CoreWeave raises $9.5B+ via equity offering and term loan - Investing.com",
+      "outlet": "Investing.com",
       "tier": "other",
       "entity": "CoreWeave",
-      "amount_musd": null,
-      "kind": "other",
-      "suggestion": "REVIEW-manually"
-    },
-    "5aa0a20f5d50": {
-      "id": "5aa0a20f5d50",
-      "date": "2026-11-25",
-      "name": "CoreWeave’s Banks to Sell $4.5 Billion Meta-Tied Loan Next Week - Bloomberg",
-      "outlet": "Bloomberg",
-      "tier": "press1",
-      "entity": "CoreWeave",
-      "amount_musd": 4500.0,
+      "amount_musd": 9500.0,
       "kind": "other",
       "suggestion": "SEE-CLUSTER"
     },
-    "9a0467f57439": {
-      "id": "9a0467f57439",
-      "date": "2026-11-25",
-      "name": "CoreWeave’s Bankers Reportedly Ready $4.5B GPU-Backed Loan Tied To Meta Deal - Yahoo Finance",
-      "outlet": "Yahoo Finance",
-      "tier": "other",
-      "entity": "CoreWeave",
-      "amount_musd": 4500.0,
-      "kind": "deal-signal",
-      "suggestion": "SEE-CLUSTER"
-    },
-    "09cb8dc0ec68": {
-      "id": "09cb8dc0ec68",
-      "date": "2026-11-25",
-      "name": "A junk-rated borrower with an AA-rated customer: CoreWeave's next loan leans on Meta - investingLive",
-      "outlet": "investingLive",
-      "tier": "other",
+    "74b33905783f": {
+      "id": "74b33905783f",
+      "date": "2026-12-07",
+      "name": "CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027 - Business Wire",
+      "outlet": "Business Wire",
+      "tier": "primary",
       "entity": "CoreWeave",
       "amount_musd": null,
       "kind": "other",
-      "suggestion": "REVIEW-manually"
-    },
-    "70f99ecc5d62": {
-      "id": "70f99ecc5d62",
-      "date": "2026-11-25",
-      "name": "AI Debt Insurance Costs Hit Records as Oracle, CoreWeave Default Fears Mount - BigGo Finance",
-      "outlet": "BigGo Finance",
-      "tier": "other",
-      "entity": "CoreWeave",
-      "amount_musd": null,
-      "kind": "other",
-      "suggestion": "REVIEW-manually"
-    },
-    "ec60a6da6fd0": {
-      "id": "ec60a6da6fd0",
-      "date": "2026-11-26",
-      "name": "GPU-Backed Loan Cuts Slow Data Center Builds - Wisevoter",
-      "outlet": "Wisevoter",
-      "tier": "other",
-      "entity": null,
-      "amount_musd": null,
-      "kind": "other",
-      "suggestion": "REVIEW-manually"
-    },
-    "36353a706e91": {
-      "id": "36353a706e91",
-      "date": "2026-11-26",
-      "name": "CoreWeave Can Now Borrow at 7% With Meta’s Name on the Loan - Yahoo Finance",
-      "outlet": "Yahoo Finance",
-      "tier": "other",
-      "entity": "CoreWeave",
-      "amount_musd": null,
-      "kind": "other",
-      "suggestion": "REVIEW-manually"
-    },
-    "0cea9efcdf4d": {
-      "id": "0cea9efcdf4d",
-      "date": "2026-11-28",
-      "name": "KB Securities arranges $300 million in SpaceX GPU financing bonds - Chosunbiz",
-      "outlet": "Chosunbiz",
-      "tier": "other",
-      "entity": null,
-      "amount_musd": 300.0,
-      "kind": "deal-signal",
       "suggestion": "REVIEW-manually"
     }
   }

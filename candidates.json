@@ -2,739 +2,500 @@
   {
     "_tier": 1,
     "_summary": "EDGAR full-text match",
-    "date": "2026-11-23",
-    "name": "Vertical Data Inc. (VDTA) (CIK 0002033264) - 8-K matching \"GPU financing\"",
+    "date": "2026-11-25",
+    "name": "SharonAI Holdings Inc. (SHAZ, SHAZW) (CIK 0002068385) - 424B3 matching \"GPU\" \"collateral\" + \"GPU-backed\"",
     "type": "To classify",
     "amount": "-",
     "terms": "Auto-detected; details to be completed after reading the source",
     "status": "Auto-added - awaiting human verification",
     "ver": "PENDING REVIEW",
-    "src": "SEC EDGAR, 2026-11-23",
-    "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226053832/0001493152-26-053832-index.htm",
+    "src": "SEC EDGAR, 2026-11-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054222/0001493152-26-054222-index.htm",
     "outlet": "sec.gov",
     "_edgar": "fulltext"
   },
   {
     "_tier": 1,
-    "_summary": "EDGAR filing list",
-    "date": "2026-11-24",
-    "name": "Applied Digital Corp. - 8-K (1.01 material agreement)",
+    "_summary": "EDGAR full-text match",
+    "date": "2026-11-25",
+    "name": "SharonAI Holdings Inc. (SHAZ, SHAZW) (CIK 0002068385) - 424B3 matching \"GPU\" \"collateral\" + \"GPU-backed\"",
     "type": "To classify",
     "amount": "-",
     "terms": "Auto-detected; details to be completed after reading the source",
     "status": "Auto-added - awaiting human verification",
     "ver": "PENDING REVIEW",
-    "src": "SEC EDGAR, 2026-11-24",
-    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/0001493152-26-054002-index.htm",
+    "src": "SEC EDGAR, 2026-11-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054223/0001493152-26-054223-index.htm",
     "outlet": "sec.gov",
-    "_edgar": "issuer"
+    "_edgar": "fulltext"
   },
   {
     "_tier": 1,
-    "_summary": "EDGAR filing list",
-    "date": "2026-11-24",
-    "name": "SharonAI Holdings Inc. - 8-K (1.01 material agreement)",
+    "_summary": "EDGAR full-text match",
+    "date": "2026-11-25",
+    "name": "SharonAI Holdings Inc. (SHAZ, SHAZW) (CIK 0002068385) - 424B3 matching \"GPU\" \"collateral\" + \"GPU-backed\"",
     "type": "To classify",
     "amount": "-",
     "terms": "Auto-detected; details to be completed after reading the source",
     "status": "Auto-added - awaiting human verification",
     "ver": "PENDING REVIEW",
-    "src": "SEC EDGAR, 2026-11-24",
-    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054065/0001493152-26-054065-index.htm",
+    "src": "SEC EDGAR, 2026-11-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054225/0001493152-26-054225-index.htm",
     "outlet": "sec.gov",
-    "_edgar": "issuer"
+    "_edgar": "fulltext"
   },
   {
     "_tier": 1,
-    "_summary": "EDGAR filing list",
+    "_summary": "EDGAR full-text match",
+    "date": "2026-11-25",
+    "name": "SharonAI Holdings Inc. (SHAZ, SHAZW) (CIK 0002068385) - 424B3 matching \"GPU\" \"collateral\" + \"GPU-backed\"",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "SEC EDGAR, 2026-11-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054224/0001493152-26-054224-index.htm",
+    "outlet": "sec.gov",
+    "_edgar": "fulltext"
+  },
+  {
+    "_tier": 1,
+    "_summary": "EDGAR full-text match",
     "date": "2026-11-30",
-    "name": "Core Scientific, Inc./tx - 8-K (1.01 material agreement, 2.03 new financial obligation)",
+    "name": "Vertical Data Inc. (VDTA) (CIK 0002033264) - 8-K/A matching \"GPU financing\"",
     "type": "To classify",
     "amount": "-",
     "terms": "Auto-detected; details to be completed after reading the source",
     "status": "Auto-added - awaiting human verification",
     "ver": "PENDING REVIEW",
     "src": "SEC EDGAR, 2026-11-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/0001839341-26-000033-index.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054657/0001493152-26-054657-index.htm",
     "outlet": "sec.gov",
-    "_edgar": "issuer"
-  },
-  {
-    "_tier": 2,
-    "_summary": "CoreWeave's McBee says GPUs beat buying back its 15% yield debt Startup Fortune",
-    "date": "2026-11-18",
-    "name": "CoreWeave's McBee says GPUs beat buying back its 15% yield debt - Startup Fortune",
-    "type": "To classify",
-    "amount": "-",
-    "terms": "Auto-detected; details to be completed after reading the source",
-    "status": "Auto-added - awaiting human verification",
-    "ver": "PENDING REVIEW",
-    "src": "\"GPU lender default OR seized OR restructuring\" - Google News, 2026-11-18",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaE9xcGY1Tk1GRXFlUjNhV1JXMzJ3QjIweEdXVUhGLVhCcGdWdkppVlRrcFhsakpXTXIyT3R5aWV4dmt0a2NBLTZ0NEl1OXR4QUU2TVdGTjFDOWVycVVjYXFpQ3FPeUVkYndDWjhaQlU3QVlNY1ZIRDFXeE5oSl9EY3dJYWhveWJFWmVpWHVseS0tdGM?oc=5",
-    "outlet": "Startup Fortune",
-    "_followup_of": {
-      "date": "2026-11-19",
-      "name": "CoreWeave's McBee Favors Compute Investments Over Buying Back Costly Debt - Briefs Finance",
-      "id": "d56a635b770"
-    }
-  },
-  {
-    "_tier": 2,
-    "_summary": "SpaceX $44B GPU Financing Priced Nov 20 (Vera Rubin) explainx.ai",
-    "date": "2026-11-20",
-    "name": "SpaceX $44B GPU Financing Priced Nov 20 (Vera Rubin) - explainx.ai",
-    "type": "To classify",
-    "amount": "-",
-    "terms": "Auto-detected; details to be completed after reading the source",
-    "status": "Auto-added - awaiting human verification",
-    "ver": "PENDING REVIEW",
-    "src": "\"Nvidia SPV lease financing\" - Google News, 2026-11-20",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeDNnclNNMDFfaklVeTV1WWtlNVZxbXNTVnJxeGcyS2FQTzYyRVNlamtiQlZLQ0RCMzBOZ2xfbkpaNmFlaTlERjJBNHRuWkk5YmdiRXAycHg0Z2xzWUVfUUhCWXU2MzZMWDlMUm9UV2FLd3hUdUxQbTJSNllKR1VHaUtld2lMTTJESDFoaHQ1Tk1QT1h3dURXZmpJZjBiSE5hLXJKbnRR?oc=5",
-    "outlet": "explainx.ai",
-    "sources": [
-      {
-        "outlet": "Digg",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyOUVWUWl6Z1BCMmh3OVhsWXlLMkU2clpibS05Vjk1bVNDRnQ4VGVvOVFtM1ZoVFVYNEtmSE1UeElmMzNrcTQtZm9ZMDBPaU1hX2c?oc=5",
-        "date": "2026-11-21",
-        "title": "FT: SpaceX lenders sought to keep $40 billion in chip collateral out of orbit"
-      },
-      {
-        "outlet": "MLQ.ai",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRnkwdmlmbUk1bkpDcVlCWXBCdFZ0QkRVNG9RUXVac2pLNFhlcGpudUFYS0Vra3JmVG14ZEpwUE5pMFkxMExGZDFXRmVBV2FfWl93eUJWalpVLWpfeC00MmR6eE40X1NubXRaeTdfUENFM3AtT1lIRFVrT05vS3UwRC1sWlM0LVVJRjNhZllOT19WejVwYUxJWnYzMC0zOHFZUEdTZG50QklRNlN5bDlua0hFRV9LVDZPSjRudHRJY2U?oc=5",
-        "date": "2026-11-23",
-        "title": "SpaceX's $44 billion Nvidia chip financing prices, but lenders worry the collateral could end up in orbit"
-      }
-    ]
-  },
-  {
-    "_tier": 2,
-    "_summary": "SpaceX Sells $32 Billion of AI Chip Debt at Yields Topping 8% Bloomberg",
-    "date": "2026-11-20",
-    "name": "SpaceX Sells $32 Billion of AI Chip Debt at Yields Topping 8% - Bloomberg",
-    "type": "To classify",
-    "amount": "-",
-    "terms": "Auto-detected; details to be completed after reading the source",
-    "status": "Auto-added - awaiting human verification",
-    "ver": "PENDING REVIEW",
-    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-11-20",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONVcyODRRd3dtZnhoUVlCTGhjdjZjamw4Wll5Z1BhZ01iUFZFX2N0dUNXYlQ5Sk5uU2lVQnJJNERaTnc5TER1aGRvV3ZKWk41a1Ywbm5fTVU5LVVpcjNpaHZFQWw1ZG9aUE95TkRSSkV0Qnd0YVhXUmtpSFhJWEFrUmwwRWxMb2NDdE8zdXR4YjZhM3E4eTc3TVpoUWNkelNUM0lEUEVCcDg3UU00UTNoZVNB?oc=5",
-    "outlet": "Bloomberg",
-    "sources": [
-      {
-        "outlet": "Taipei Times",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zR0dOY3IzREpwcjZlVG90TXRpTHlMUXlERVZoX2JrNXJ2ZVg2WHZmdzgwMmFueW1hUzBVWVNhZGhqLVJ3QmpGOEZSUldUQlF6bEZmbGhNdEltWkE2MmpKQ09IN0l5dm92c2ZuSWRwNEF6T1NVbFE?oc=5",
-        "date": "2026-11-20",
-        "title": "SpaceX wraps up AI chip debt worth US$32 billion"
-      },
-      {
-        "outlet": "astig.ph",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGMUwyQUhRYTRTYS1kVHJoYWo1UVdJUjNTaUd5elhQclNnYzJrWmlmX2djX1o5R0xPeGRiMS1CVWtseWJ3U2FXckZSSG42S2tqTUJXRzAwOXlrREhTRmdHM3l6cGZhN1QxbEZwV2w4M3Z1eThZ?oc=5",
-        "date": "2026-11-20",
-        "title": "SpaceX sold $32 billion in AI chip debt at 8.26%, and lenders want the chips kept on Earth"
-      }
-    ],
-    "_followup_of": {
-      "date": "2026-11-21",
-      "name": "Lenders Fear SpaceX Could “Shoot the Valuable Chips” Into Space. SpaceX Sinks After Its $32 Billion Debt Sale - TIKR.com",
-      "id": "d548c73ab90"
-    }
-  },
-  {
-    "_tier": 2,
-    "_summary": "SpaceX Falls 5%, Breaks Below IPO Price as Lenders Reportedly Balk at Musk's Orbital AI Chip Plans; Rocket Lab Drops 3%, AST SpaceMobile Dips 24/7 Wall St.",
-    "date": "2026-11-20",
-    "name": "SpaceX Falls 5%, Breaks Below IPO Price as Lenders Reportedly Balk at Musk's Orbital AI Chip Plans; Rocket Lab Drops 3%, AST SpaceMobile Dips - 24/7 Wall St.",
-    "type": "To classify",
-    "amount": "-",
-    "terms": "Auto-detected; details to be completed after reading the source",
-    "status": "Auto-added - awaiting human verification",
-    "ver": "PENDING REVIEW",
-    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-11-20",
-    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQdjlSLTRQc25FWVFXa3g5Y3pkSlR4N0JOM2ZXd1VfaHVKQkZSZ2h0bk5Gb1N2c2ZoOFdlZU10TVJBdmJHQ0tTSVEzd3ZxbklLZHBSZHdaSjZKdXlQeURzZzZsS1g3MnBHU1NjZ2RjOVVRdy02UG0wTFpITUdMVDE1VU5Obm5QU0FsX0dmRmZlZ2dOSk91VllCUTl5Qmt0V1U1RFVPaThIMUZKM0xfUHlHYk5OT1NadGI2d2VpTnQyU0tIU2pET2t3MTdPUUs1OEFmemRQd3BLbTRuNlppcGNxVXZtcXpVcHlmcXJxdUtCckJHQVVyQTBpQ1UyOWF4RzBLc0ZQNHQtaEhiRk0?oc=5",
-    "outlet": "24/7 Wall St."
-  },
-  {
-    "_tier": 2,
-    "_summary": "CoreWeave Borrowed at Under 6% Against Its GPUs. SpaceX Just Paid Above 8% for Chip-Backed Debt TIKR.com",
-    "date": "2026-11-22",
-    "name": "CoreWeave Borrowed at Under 6% Against Its GPUs. SpaceX Just Paid Above 8% for Chip-Backed Debt - TIKR.com",
-    "type": "To classify",
-    "amount": "-",
-    "terms": "Auto-detected; details to be completed after reading the source",
-    "status": "Auto-added - awaiting human verification",
-    "ver": "PENDING REVIEW",
-    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-11-22",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNczBTX3NCOWJpaFBOQVNadGpOQnBTMkFTUEhBdmlsVXNmN0FhOU1Fay1pYVJPTXpPUU1lQmtNaHdha1cwZGpqTW4yOUlNN0xMQ2kwVW1BMzIxVTM4bC1NTWdGMUtYcXBfdFd1THMtblA3bnFQNUZ2VjdhUEVPQzEzSk4tYkVkOEk2aWlFbl9mX0pJc1RuV3paRVIyVWotSzVtU2pwLTBrajJ6S0Q3enJvd1ZHemlPc2UtaUE?oc=5",
-    "outlet": "TIKR.com",
-    "_followup_of": {
-      "date": "2026-11-21",
-      "name": "CoreWeave Borrowed at Under 6% Against Its GPUs. SpaceX Just Paid Above 8% for Chip-Backed Debt - TIKR.com",
-      "id": "d99f3091f58"
-    }
-  },
-  {
-    "_tier": 2,
-    "_summary": "CoreWeave’s Banks to Sell $4.5 Billion Meta-Tied Loan Next Week Bloomberg",
-    "date": "2026-11-25",
-    "name": "CoreWeave’s Banks to Sell $4.5 Billion Meta-Tied Loan Next Week - Bloomberg",
-    "type": "To classify",
-    "amount": "-",
-    "terms": "Auto-detected; details to be completed after reading the source",
-    "status": "Auto-added - awaiting human verification",
-    "ver": "PENDING REVIEW",
-    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-11-25",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVTE2Qkx1bFd4MU1Nb3V6eFF5d25nUWptVmRibEtzZmZ0aFY3UmZreXphYldydGdRYmZrWU00VmpmeFdRa2lJOFdEeXoyZjlBQmNEUkNmdC1KNktRUVN3TEVJVkdnZkpJRno2MEloemppM0FMX0UtVlNHUEhzTHQzSlg1VEZ0VFJuMENhdy1iTVViYThJTGEzNWVpdzM5WTFVUm9NMUQ0elBtY0pDbl9XTGQySQ?oc=5",
-    "outlet": "Bloomberg",
-    "sources": [
-      {
-        "outlet": "The Defiant",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ29nLTliMEszVTRuU1JiWkpMa3dUc0RiNXhvbHRncTJqb1ZjWHJKSjBoVzRIbDhVTFhybFZ5Y2M3R3k3enRjRjB2a0ZldmFyV2NoVjYyUE4wanVCb3BMeHlmTVRkNTdhV19PNnJrdnRIelB5RUlBN3hfYkhVU0NCSFo4Y1ZTZ2FnV2l6emwzdFpIOUdlU3c?oc=5",
-        "date": "2026-11-25",
-        "title": "CoreWeave Banks Plan $4.5 Billion Meta-Tied Loan Sale"
-      },
-      {
-        "outlet": "Quartz",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lVWRtcmNHNHFwUnNZUGFVYlFRTDVtRGhzRVR2QUtYTlIzVHRja3ZqUUx1WnVNS1d3bElaSFhrNk1XQm5Da016T1dvNUhsbTJLQ0NEYXRDUHVBRVBoR1V0NEN3bzh5eXdFMlZF?oc=5",
-        "date": "2026-11-25",
-        "title": "CoreWeave's banks are preparing to sell a $4.5 billion Meta-backed loan"
-      },
-      {
-        "outlet": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHZ0MU1SM2gxUXg1MFJrZnJxMV8wOWQ3akR5dnFiUEh6aGFLVWtqeVpGNE5XMTNSZkZSYnhSemdLMmxHcXFOQ1N6VnY4bWJ0anNBN1B2OTg0bDluV1JVMVBfMTBPSzlkLS1BeDNwUkRfMjBhc3dEZWljOW9rNnM2b1BOQk1yX2MwTGVvX0tBV3BsNjRZVXY1clRJTmhLY0JkYXpjTEtSME9DUmhoWDlycW5DV0ZoSGVzT2FiZFAzUQ?oc=5",
-        "date": "2026-11-25",
-        "title": "CoreWeave taps Meta chip deal to back $4.5B loan sale: report"
-      },
-      {
-        "outlet": "marketscreener.com",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMjRXQ0RmUzdsTDgtVFRHRU5oRUhZcHZNYmkzeVNfdW1NSmhhZVR1dlloWHF3OWFLZE1KanJGTFdaLXNFMmFyZmxrU3Y0NXdERlF2ZkEwT0JCWDhWbV9sR2FlU1ZfTjNqVGtkQkdLNDJhakZxQnlNOHc2Z3NXLWpXdWs0TTV6YjRCOERHU2F0RDR1Q0NyRm8yM1RUc0EyZFRUTm1YOTNFX2RTcUszcS1weWRIRTlOZzlsek16cW0tVUctVkNsdG80enB3?oc=5",
-        "date": "2026-11-25",
-        "title": "CoreWeave's Banks to Sell $4.5 Billion Loan Next Week Secured by GPUs for Meta"
-      },
-      {
-        "outlet": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbTVZd3RKTHBTTjY2cEdveHVHY1AwUFBybDJOZnI0emNNbGNiOXZZUjRUUHZWd3hYZDF6ZFUyWEdpMXFtczlXUzNlLVFzbER1czFwSS0zOVR3RG9QdU1tckZWVHJmT1FLTmF1dWdtejBUT0V5Y0V4X25kZ3cxb3ZCLVY2R2lNZ3dNVHlmTzJJTW03WEZwLUt6RXBvUzk0VGRGYVZ3LXpLV3YwWDh5RzU3Wld1MTM0QmNoUjQ4VXBkbTlXaEpkMFhhYlotMVFRRExJVHc?oc=5",
-        "date": "2026-11-25",
-        "title": "CoreWeave’s Bankers Reportedly Ready $4.5B GPU-Backed Loan Tied To Meta Deal"
-      },
-      {
-        "outlet": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNFV1bVZoLXBXTGw1NDhjdy1hRUVHUUlEdHhSUnBfSDhxMHFhbDF3Qk1jcXJlWEswQnhmemVzUFBqRDlESUFQMGhzOHhpdllzQVI4MUtWYVRwV1JoQ2pTWTFrMEdiQ2dqMFR3YXgxenJvOUZyZjQxZk5weDB3UExBSEdtWE5ab2J4MHZlQ3loSzhsMkJoTTZPazJJTlZyeWpMenYxRVZsdFczck5kNkFBNkRoNlBZNjQxVWJnWk14QWlGMGJCZkxVd0N0Zm1oNWdmdkNJSU5LNzJrNEpiRk1iRw?oc=5",
-        "date": "2026-11-25",
-        "title": "Coreweave’s Banks To Sell $4.5 Billion Meta-Tied Loan Next Week - Bloomberg News"
-      },
-      {
-        "outlet": "Crypto News",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUzFWa2kwX1pjakRlVFp1SElNdkxNdkJ0N0lob2ZBcVNlTjhxajNjWmhyb0FQVlRHa003dG5Wd0RMdzVLcDRyZFRicWN1UmkxN2pyZEo1N3FCc0ZFQjFoc0xudWxvcGViak8yTE16LW9iSlpOSDVVZ05ESFhNWHd0aWhUc3hxVDRvNnhjdHhUaXpwWHZBOE5z?oc=5",
-        "date": "2026-11-26",
-        "title": "Morgan Stanley and MUFG prepare $4.5 billion CoreWeave loan tied to Meta"
-      },
-      {
-        "outlet": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ3lwZGdoVTB6WnBtTjh6ZUJUZTZ1UkljTWcxNGxVVUJPU0ZhdU9YekVVQlR5dVAtLThxc3VQY1VWMWZpNlI1V1VrTUFVLUpFVFFTa1Q4SUNEbld1R3ZOSWRSb3I4Uk56N0NYanRZUDA1WVN0TlloSEs0U1ZxdXhhUFVSQ3hFcHc1OHB3RGVQdnZFREFPV1BJVlpRSVVZYXBNRVRyTkNRVWpfTm51SVBPRVNxNFdFZkxJcEM2MTE2WTBRWU9I?oc=5",
-        "date": "2026-11-26",
-        "title": "CoreWeave Seeks $4.5 Billion Meta-Backed Loan as Bond Yields Hit 18%"
-      },
-      {
-        "outlet": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdzEzZUlsVno5Sl92RVdzZHJfSjg0RWJlTHVHdEQwRWM3SmJXRHFvNGt0Z05EYnZlbncwNWw0OG1IX0RDeF9YOWQxM3JaMEE5d0EwQkU0elVCNEpkTGN3OHRNa21JazB2RWRJNDdTcFppclREQ0R5SF9xTG1pbnctdFhoaXZ1a3F4Z1FtTTlNdjBQMzkwVVhnZlNTY2lKbTEwR2xZMDBxTTR4UkQyUEJBMnp5cXk5OEtRdmo1TEh3RQ?oc=5",
-        "date": "2026-11-26",
-        "title": "Morgan Stanley and MUFG Plan $4.5 Billion Loan for CoreWeave"
-      },
-      {
-        "outlet": "PrimeXBT",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOXzVINTB3TDRFREw2cmNVUU05cDZldlJuemJFRDFYZmx1dEZ2QXBYeGNPSTZoeE5zSXlQM2F6elE1TXphZ0RBMVgyUGNjbGtQeHFfOEpnVVVwc29wMHdsRU9UZDFrQUFiS1hyamxwR3NUUkFHdU82LWJwcmxMTEZQN3JIUFYwd25nY1A0aHhpb0JTd0VFU2xGbXI4M1R6bFU?oc=5",
-        "date": "2026-11-26",
-        "title": "Morgan Stanley and MUFG prepare $4.5 billion CoreWeave loan tied to Meta"
-      },
-      {
-        "outlet": "NeoTeo",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcVN1R2p6RVc1bFpWTllJTjNPcjAzS01aaTBIWTMzWTNVUFFSZlJvNld3REd2d01qb3FlenBmV0FmRHdnSFMwNVhDWjlJSUlyY3JrQUxRT1FVWC1sTjE4cDRycGNyMkU1aVpuZGdLNzZ1LUlUc3pLRnNIMThwcEJFSm1POFE?oc=5",
-        "date": "2026-11-28",
-        "title": "CoreWeave’s reported $4.5 billion Meta-linked loan plan"
-      },
-      {
-        "outlet": "Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTUtqQUNmUHVQTjV1VXMweE5WYlM2Si1FOURjdzQzN3ZSWTJFdGYzNlVqOUFmZmZGQTZfb00xUUF2RTdEOTlKTjM3WHhhTDVHeVBSUjBEbnV6Z2tlcU5ielU1bDgyNnNGRC1vSGtSY0Z4SHlxVS0xUkJLSVVRVXctMFhSUFlUY1dxU0NnSk9KcTFXSVVYM0JGNXJOUE9XNndCMnNiVDF3N0t1MTdad3JvcVV4SQ?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta"
-      },
-      {
-        "outlet": "Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMGQ2TmRta0N5Q2hjYk1KaFNIejJaUTBMbnYzVkF0US1QbkdxUGVGMTRSY0dhMmRDSGhhdFk1cF83NnlvUXFjcWJhaXhYWEd6cWhqVmVydm8xY2U3SzVqSDBYSUxBcTgzdDVQMGZkUzNiRWlMNWlHWmRqLUNVVWlpQlRhNlhFVkp2dWhUanJCZWRxUy04RzlsbUV3dEVINWp1dE1ldk1tbE5SMnJuUlVR?oc=5",
-        "date": "2026-11-30",
-        "title": "Watch CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta"
-      },
-      {
-        "outlet": "Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTBJZERkZm9iT19Gbk9aSDUtYXFpN2ZJMFV4MlJIZmxlLVFQZzJTaVJQVENSbXNhRUtFZElJWC1KU29pdXhXT3dZbFZuYXhLSHROYWxfRVRzMVJucU9MSlBQRS1yc0R1NnpDVDliN3BIY0IzU3c0UFdGTlBfX19FVTI2SHk2T2NTUElXY3Jjb0xWUXB3RTl2dXc5OGRDTTVnbGpLUzVwaw?oc=5",
-        "date": "2026-11-30",
-        "title": "Watch CoreWeave Launches $4.3 Billion Chip Loan for Meta"
-      },
-      {
-        "outlet": "Dealroom",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbVpyUlZwZjYwVU5FdXhIZHhsRDVKMGU4XzVETE5zTmp0RXdRbGREeXVoOHhZdG1xU0J6RGpKT3ZPcmhaNUoyUnU2aDZ0eFYzbldDM0FCUGF2NHk4X3h5dzI2a0dqcFAzLTl2ZWtZSVpvU0JKaW1QeTFrbXcySUQwZGNYYl8wVlFQMkEzdzJBUC1PUi1iQkE?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave launches $4.3B GPU-backed loan for Meta buildout"
-      },
-      {
-        "outlet": "Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wMTRhYS1zTjkwN1NGYzRQaDhWdU1kclBtTlNzRVVoYklBQ3YtcjdOWUt1ZzBQTGN3RlJqQzNWd2h3SnpULUZkUWNHSV9EWlBTZVlGUEVMMnA2X0tDVDRBR2o4TXB6MThjLVBYdk1B?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave launches $4.3B GPU-backed loan ahead of Nov. 30 investor call"
-      },
-      {
-        "outlet": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOFhmOFZvVmNiWmJnQzZBaW1wV1BhUUNhZTdyd2R0d2xwajlNNXFlMXRFRnA4ZHhNNC04U1d6SEJiSW1sWnZySG5LMUdyS2JLb3FGWGZDRS1vb1ZxdHBTTllxLUtyNHk5MFllOHdYUmlDSjQ2TS05cndGdV9zSVYtQURUTUI1aS00WlUxTG55dkJmZVVueTItLTBUb2dCQVlURy1tQklRSEgwcV9SQkFN?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave seeks $4.3 billion loan tied to Meta contract"
-      },
-      {
-        "outlet": "Proactive financial news",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeW80VnRsQ2xSSUVUaGE0QURMR1dYd2JURjdxZlA3QnAwbnBleDZDTjN1MEhzN3RZcnlHVDhzNnpzZW0tckVoRFROcWpDMGJIelNvcjdiNmh6eGFheU0xZ01td0NHbHhZMWs5a2xQcFp5Uk5lOXRaR2FrUENwVVdDREpZQ2I1eFl5VWIxNkZfcGVsSnZmWVhzdHBDVGhTLUZyNlJ4UTFMWGFteEdob096TUFpUjJRSEpBLU5MM0NJV294SmdIRkZ5cDh2VVNOdXRPd1RPNGxNbExwUDhVVlBVX3dxLVNIdVZxODlBMg?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave launches $4.3 billion Meta-backed loan with investment-grade rating expected"
-      },
-      {
-        "outlet": "Moomoo",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdmoyN1FQVVFmRnMySnpqN3N1ODlHQjZsRW4xNW82TElNYUpCX2FqeHlVZlhncjRUNGFwb0FuTnRaem9mUzZKMXU4WmNzZFMzUXM1R0Q3U182MHo3VFlyOTFRMkprOHRhOUNGbnVMODdvV0dkaTJYV3BwOTN5OXZGaHNSeWo0UjZSQWhNR0xuUTlBWWMtMThxaDM3MA?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave Secures $4.3 Billion Loan Backed by Meta’s Long-Term Compute Agreement; Facility Expected to Receive Investment-Grade Rating"
-      },
-      {
-        "outlet": "Quartz",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fYWw4bURJcWJkclR2eW1mZDEweDNmVUdoWGRmMVBiMndMcDZvU0lxQzJtam5La3I1cFpGb0hTTFdxZE0zSTZpeHdudTdHVnQyRmhFXzNOVHJWcWx2a1VWcUk0UkNSbFdISTlHVi13?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave is selling a $4.3 billion AI chip loan tied to Meta contract"
-      },
-      {
-        "outlet": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS1F3c1NOQkJIWmtXQnh1RXJBSHVLWXJsY19ab2J3eDVNRXNPdXhuM1dUSEd6ZDVzZ3dpUFBveTE4MVhaYmVPNTl6X0RJZzFoaWxvbHB1c3NiUlFXaUVITHVzUF83QUN1TTdibzBweVRIOUV5ZHNQMEl0YXlFT3Z6eVp6MmhBRFdXZnVkWWliSEFJOWtuLTJNazZ1ZjdNbGZLWllYWmRma2ZLMHB3Y2o5Q1hURTRyNjZPdUluNWpFLVpjcS1WRDlZ?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave Reportedly Launches $4.3B Loan Sale To Finance Nvidia GPUs"
-      },
-      {
-        "outlet": "Investing.com",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQUQ0V2NoNmNnbFRscWFJaDJOWHoxS3Nnaldnenp1WmlleUo2aXNnbkVLc282RVo3dFF4X2RQOThVZXhZeUlCYmZtLUJHdzc3NjliSEEwU0l0Nnl2SWFFdHRUMzNOV3JGZXNSTWRteWZiM1R2UHlRNFdQYmN3aC14eDhOZEFNOFNuaFpjUFFkMVhYUTJaUGlNakYzMVp5ZC1lWEk0N2p2ZGR5QTFTa0ZGeHJlY0xkZ2xPYUVLUkh2ZDk5dzEySXV4Y1RYa3JkVlV4U2c?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave seeks $4.3 billion loan to finance GPU infrastructure for Meta contract"
-      },
-      {
-        "outlet": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVU11NXA0NUNmWWlXdWg1am83ckw5S3hfZEY5UXVRLXBUMEpvbF9xbGtxazdrX01YUmFQWkNiWTFONW9lQkM2RzVFT2JhVEowdks3Skl0UjZNUGw5eHZONkZ1Q25mWWNPNVQ2bHF4UHNUZ2xsUFIxb1czZ1R3R2hEaVVYS0VsX0VBRE1EWDJmT2hTVldHWi1uTjE1WTBhN3R1dUdHMEhfSkwzdExF?oc=5",
-        "date": "2026-11-30",
-        "title": "Morgan Stanley, Mitsubishi UFJ begin syndicating $4.3B loan for CoreWeave (MS:NYSE)"
-      },
-      {
-        "outlet": "Superpower Daily",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR09UVmU3dHhlMUw5OTRPLVl2eEJzVDJNMS1VdEo2dlIydjN1U3plYVBrcURhLXJwdTdIVGNSMFNhcUVueWVXRTNia05yWXlOUkNtVHdGcThzTnJvSE5STV92NmMwY0JsdHY1R19IZnBEQkVUQjYyOWtNUnh3cHNUQXNiNXUyTmJEZkJyc3RjZS1qWjZtQTBkUW01NVdIS3c2MFRwTFEwN2ZXUE1Y?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave seeks $4.3 billion loan to fund computing infrastructure for Meta"
-      },
-      {
-        "outlet": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MeHlFOG1rVG5QVXBCWGNPcElrR0JnQUxndnJoNmR1cXRDWUppMmNmcm1LTzRsVzVJLXI2OU0xVXBVZlJvSTAtX2dlWURiaGpWbWNNbWxsWnhHb1V5MGVmNTlWTm42bGlNUmd2Y0pLRktUNTZlOFE?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave Packages GPUs Into Standalone Entity as $4.3 Billion Syndicated Loan Aims for Investment-Grade Status on Meta Contract"
-      },
-      {
-        "outlet": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOODZQZk1aQ2E3dDNBSzUwV2p1cEpzZjdIZUtuNXJiVHpMQUc5c0ItbmxiNVZPY3FSRkZCRldzR1F1Z19rVU5rMkFOYlV1VENHQU94SGJSMlZwVFZtbEZQa1MwMHlHQy1MNXZSSUM4Q3ZHeGtXaGQzb09nbTRVTGNYT19rUFNRNGpZc0FTN0JOTTl1LWl5NlE?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave Seeks $4.3 Billion Loan to Finance AI Infrastructure Supporting Meta Computing Contract"
-      },
-      {
-        "outlet": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbERGRmR2LVFUNkhiT0I0ZUo5ZUxrbEJJU0VBTTQ1UnFLTXRlY25Bck84dTBYMXoyWU1zREp3ZW82bkNMQmVPZW1EWE9DOU5RVm9TNV84MXhkbmRKYTI0WEhaTDBneEZXMUV4cEtvcWpyRkpXRmFmRUZna3N4TWE1SlRLM0RZMk8xT2RGYWNYMmtYb2ttYUtMM1EyRG9LZzdY?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave Reportedly Launches $4.3B Loan Sale To Finance Nvidia GPUs"
-      },
-      {
-        "outlet": "PitchBook",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ0NFbDVJc2VCU0M2cFhZRm44d3lZeVRiaGJXY29PU2lnamhWRHBFNnUzbFZkVkZYU2kzOW1MUU1ZSHF2Y1MxcVhJT0twMjZGcXJsY3AzNjBIanl6Yk04NllQaUMwWHBXVkNZa0RJU0ZwSnMtUC1tbnFZUkQ1UVRLSm9vM0hIdDlYeXJYV0IzT0hSOW1K?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave launches $4.3B leveraged loan to finance GPUs"
-      },
-      {
-        "outlet": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOR3VsLTNBMHNsMUxJT29sMlJsaVBfaFlaZ2ZsR21RWVVMUHM4NlJmd2R6UC1qWXVmYVFSWjRNa2ZJTS1GZkxfQTBqR2VCSW5SWWhkTHNYNUtHeWhqZXJJSmJvdGJyZEdWQXRMd2N1M01PaFd1ZWRxcy1LVkRPV2ZxS3laNHp5Y1NJNzlDU18tSHFLX3pOX09WVm5iRkxSZnU5R052cnBWWnhyYlEtaV93VS1QdHhsSjJpWkhHRk9fdkcxWkdMb0FSSEI1NGhnclk?oc=5",
-        "date": "2026-11-30",
-        "title": "Morgan Stanley, Mitsubishi UFJ begin syndicating $4.3B loan for CoreWeave"
-      },
-      {
-        "outlet": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHJZa3NSQW5EN1dZTERHWi1TVzU5UEg5M3kxZlV0Mkp5b25taVowUFdWUlkxQjF4NjNWcmJVbHZVSGdoYjFOVnluODNGOVE4Uk1iUUs0SWZvUWNwRXhzMnN1RG5wT09UblFveVdpNGl5LXFoZmtXLVFQWFJFOFlxYUdQdWhVaGVWZlZ6TVRaZ2NLM2tIM2l6V3g5RlBaQkpfcHdqMlNYTEs0U01iZG1hTi1ibTJVWHU5UTB2aW52MldBSTlLMWFld3VQQU92blA2QVFWTF9pM3BkY2pYTHk1ZA?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave kicks off sale of $4.3 billion chip loan tied to Meta - Bloomberg News"
-      },
-      {
-        "outlet": "Moomoo",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlhqT2VycmpkV05TTXBhbVN2UkhHUG5VQ0EzUDl4eWdEVTRZWFExOUhGN0dxMzc1dFlnX0lHZHdrMzRZeGFjRzQ5WElmeTg4U2xDekQ1ZHVYWjBUUU5BblpiVDFFSElwTDdBSGNYU0RRMkdUa3JGVHFaSFh1ckhiTW8ydWtrMHVPaE9salp2TzdqWml6TjBsS0F1WW1kYngwWkpDbQ?oc=5",
-        "date": "2026-11-30",
-        "title": "Market Chatter: CoreWeave to Raise $4.3 Billion Through Loan Backed by Meta Contract"
-      },
-      {
-        "outlet": "marketscreener.com",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMzFJRUo5aWh5ekZ4LUYyd3lDc3VERGVma3Z4RW9yUGN6SE5IZVVRckEzUGhNODdDeUlDS2RMNHNmSDlmeV9LQkJ4M254SGxFMGxxQ1g0RVp2UjZWTnlDMU94ZjJDUnRRZHpmaDM0REdSakRlM19VYThMY0o4dzlGd0hmd1dsM3pvVUV0bkloTlZEMzhiS2ROc0VqLVZzYmtKSVhTcUE4T0pzYWtmZkVPdHJENHJyMGtaNW9KcA?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave to Raise $4.3 Billion Through Loan Backed by Meta Contract"
-      },
-      {
-        "outlet": "Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWHJpMURySjgzeTV5OXFZMG1LaFBmQ3dPUUxESlRFUTY4TFl4TnpNNkc4QWNwTm9kb0tZZTI1dFp4MWFvVmF2czQ4azA2bUJ2ZFBfd3BwZ2ppdGdxSFlybW5TOVYyaG1DUW1WZXBaNnFsSmdxdjBHbDdPNnJzX2dHY2JXNEpCNHBKSllnQ2Q0YlQzQ2k0T01yMVVLMHgtMHM?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave launches $4.3B GPU financing loan, investor call set for Nov. 30"
-      },
-      {
-        "outlet": "Traders Union",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMjJsaU02VElYcjZvZlFHMnAtTU5mUGVkR0RYQmYtMGtNemwzVlEzMGVXTmpWY1FaWEFWQWZtYjJic0dydFZsVzNWS29RTnN6S01LRUhmakFTM2dFdEtwVGlRYTNwUmZJWFlacVhNak94c1VNS0lBNVBjZkI0cG44eklKVlcyZFViQi1iQjdibTJSMHFz?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave seeks $4.3 billion loan backed by Meta AI chip contract"
-      },
-      {
-        "outlet": "The Business Times",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTdqb3VnQ2E2aTZTMDJOY2tGN1VmRTJ4VjJLcFE1eW5RdUd2TV9sWk1RbXcyLWVDazlNOVUwTngwS0dlOHNXSHpaenowV1lmM0JjRXZ4X3p5d21qU2JkcDFydm9yX1N6VTQ4NGdkcURfSzZWdmFURFdpaG5VZ3ZDTWpaY1FxNElXU19pR1lZT0s5cHRXSk1CVDJoUzA?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave kicks off sale of US$4.3 billion loan tied to Meta"
-      },
-      {
-        "outlet": "MLQ.ai",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUphUjIxUURhdFJvSV9yVUxDb3VrRG8yaEl0TVo1Z24wMlV2Q3JjaGtUektEemNKQTF4NmMyWUJ0VjNsNXQ5Y3Jmcl9iMzZGYmkwRWxmcVdOR2x0dHNyS2ppUHhVazNqVFR3TjlYNWZ4eFZZQUpOVXlXeERRTlAyUTdoZUN1QzB5NGo3TkJ3?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave markets a $4.3 billion Meta-backed loan at SOFR plus 325"
-      },
-      {
-        "outlet": "FourWeekMBA",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmI0VjdLUHlTUW9KekhlaVFhTU1LcUNQZjkxY041M3dtQnVObzByRnNJb2I5U19mM1Foc0ZwSTB4a3hKQ2s3RGZJdDU3MktzdGQ0b3FCZHdIWU5veUdzNnc2X0ZXUm9ic2NRRWtqbjVQZXBnX2FpRUh6N2UyZDZjUVlnMlJaemtYNXo0?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave Launches $4.3B Meta GPU Loan at SOFR Plus 3.25%"
-      },
-      {
-        "outlet": "TIKR.com",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxON3JjMFNjU2MwV3FrWmtadzItbkNoU1E5aUdHcUhJcTc3RUw3UUc5THZnNnNvOHdWMGVlcTZzWnVtOURDZDRkMG1ZNVVKV2RzS3hheEtOcTM1MVRvaXVhNmtZcTNzQ2h2SkxzZHRGdnRUNTZvSW9ranZNTlhmeDZzTURBRVJpUnJuSjlWQ2dMZFFpNnBId2lsUk1tYWhianV6aGF6ZTdrOUZ3emdJLW9uUE00VzVNenJrZ0U2anE0ejh3UXo5NEQ2QTBmMWJhaTU0N1ZjSGdGQQ?oc=5",
-        "date": "2026-11-30",
-        "title": "CoreWeave Rises 5% on Cheaper $4.3 Billion Loan Backed by Its Meta Contract"
-      }
-    ]
-  },
-  {
-    "_tier": 2,
-    "_summary": "CoreWeave’s Bankers Reportedly Ready $4.5B GPU-Backed Loan Tied To Meta Deal Yahoo Finance",
-    "date": "2026-11-25",
-    "name": "CoreWeave’s Bankers Reportedly Ready $4.5B GPU-Backed Loan Tied To Meta Deal - Yahoo Finance",
-    "type": "To classify",
-    "amount": "-",
-    "terms": "Auto-detected; details to be completed after reading the source",
-    "status": "Auto-added - awaiting human verification",
-    "ver": "PENDING REVIEW",
-    "src": "\"\"GPU-backed\" loan OR securitization\" - Google News, 2026-11-25",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcTJVdVhsSU95T3RqUkhQeVBzV0FRUXJTYUJlNjJGSkxRWGljQlp0YTd6R2tjYUlOMjVETVNyU1VueGF0d3BPa0JidXUzZWk2WXVNZ01PVjBkR1IyRHFfM3B0LXN3RF9zbzlVMFJpYzRXVDM0Q0lMYngxbTVKeDg3ZVlPR2MtNHZERWNCTUVuV3pReERCc0VUeXRLMGJJMFNrZ1E?oc=5",
-    "outlet": "Yahoo Finance",
-    "sources": [
-      {
-        "outlet": "GuruFocus",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd2JoNUNuX3NIay1RX0dMYW15eEduUFpjblpWQXNBV2ZIbVQ2d05Yd2NXR3BXTnhEUWJTZlIzZVl6N1d3MHpBSG9Ja3NSWHFINTZsZkVscjhpQk1tbWlsT0syQS0tR1RoY0VVM3BRMC1EVjliZnNSTktCck5xbl93eUVXbWxkVlhPV3pySzNKMUZDRUEyOXowcGxCbEF4NUE?oc=5",
-        "date": "2026-11-25",
-        "title": "CoreWeave (CRWV) Plans $4.5B Chip-Backed Loan Amid Debt Concerns"
-      },
-      {
-        "outlet": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ2lDR0M3UGg2MDY5ZDk0bHQzblJqS3hXWGFBVE1BREJqamtLLVA1NWYxeERXZGJ0VHdsdGhWSnZOLWx4Q3J2WkRWSDRfUmJhT00zV0NUUjRzRHAxZkVpMVg5TVcxbUY2UWQ0ZGFySUdJVi1xR2lCMDg3RDQzSjJFblJ0SlpoNE96MGdDNTFGMG1VcUE?oc=5",
-        "date": "2026-11-25",
-        "title": "CoreWeave’s Banks to Sell $4.5 Billion Meta-Tied Loan Next Week"
-      },
-      {
-        "outlet": "Briefs Finance",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeUNKVy15amZyazN1OU9NOHlYak9wYUVzY0Y3dzQwNWhpTE5UUkIzWm90a2RBeThnTEpmV19mSzZsSE94M0UxT0pwMFNxSkdvMlJGSGx0VmhvRkFyZmVoeHZMcmNrVDByWGx2V3VWT0NuSWl0OVN4M19HMXpDQWNKWnUtYnZsNUw5cTlCNWVQSmU?oc=5",
-        "date": "2026-11-26",
-        "title": "CoreWeave Lines Up $4.5B GPU-Backed Loan"
-      },
-      {
-        "outlet": "KuCoin",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWHc1cHUzVHp6dXFWMC1IRllhS2hpazJyalpXOGZseWFtSUhyQ29jUjRyR0E5eVZwTFBpTHlPMHFoRGh1MEs0NHAzdTctOG50VlFVS2JVSXRGVUNYekNnbkIzYlZFWWNYYmtiS2tBbnV1OFlTME9RXzBxcUZzbURYSG1HOUR4VXA5OTJaNUJ4ZkJYbFBOYTdwanVLd3NVWHBZV3RBOHVwU1hZT0U0RU9pQ2ZaVDg?oc=5",
-        "date": "2026-11-26",
-        "title": "Serenity Backs CoreWeave as $4.5 Billion GPU-Backed Loan Signals AI Financing Is Far From Drying Up in November 2026"
-      },
-      {
-        "outlet": "24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVTk2YkRSbm5hcmFwQkJ3SkljTG1uRnpiR3R2V3BDUEZ4dXd6ZDI0M25hRjdocGtHcXJxeTR4dnA5eE1ma3JMV0hncVRveEIyT1h0MFZNS2EwNXowZjB1NkhIZWNNcDQxUEhzVGFkYXMtRUd6Qjg3OG5HU1E0N2xkS3pFcnlNWHI2MEliX3RONUNwZTdqT2lJMy1FS0F1OUJPTm9KdmpXcUtPOXkxTWxSMm4yQlgzaHk4QWFueF9fV3lFWUY3VTloVjhZdW51SWF1OGN6WFllTFNxYWFmOGh2a093eXVZeTNxRFZzMm5NMA?oc=5",
-        "date": "2026-11-26",
-        "title": "CoreWeave Just Fell 11% in a Week as Default Fears Mount. Can a $4.5 Billion Meta-Backed Loan Get CRWV Stock Back to $50?"
-      },
-      {
-        "outlet": "Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcVlzLU50N1I5SGZkTE9Ba0xtdDFuUzExQWVYek5XVVloNXdfUDdRYVR6UndiUUdPVnNfVkh1U2dxcy1YNkNJR216Vm9NaU9ocXlKakpZSlB4VzhMcUpuX0c5RE5oZkRvcGppZWdXVTZEeUFrVFBlVGRRRmx4ZTVhd0IzNU51NndMaURNak5PSmxqNEZLSUJ3eHBjdWtUUGRMRU1nb3dDX21SWTBpSmt4NE1VLS1zb0xKYXl5VGhMWWVCVzDSAcgBQVVfeXFMTi1XVUxhTmo0QWVwbURtSzdCUzFwb1pkZVVTNzNBOGNwc0RsNEVoUXFmMWxKVksxMHVlZk54X3lacF9PYXcySU5IQWVfNjY5anZfelFNU0o0LVNfZk9PUDBjQUdxa3V6SDN1Sk1LSmJKZV8td2NjanBabTZTRlp5cXZ5WjJkdmRoU01rTnNPZEFQNF9wdTlxeWwwYXJYTkVWaU5ydU93UnR5WDN5ZXJxRmlCQlF2MHBIRTZxMEpBUXNJWV9IbnBPS0c?oc=5",
-        "date": "2026-11-27",
-        "title": "CoreWeave (CRWV) Is Marketing A $4.5 Billion GPU Secured Loan"
-      },
-      {
-        "outlet": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMXNsVU1kTHVDQkJTaGZNTnJfek5wN3dRNFVSMTlSZjFjZVhyWGhXYl9wTEJDV2h0NVUtOEFUUzlGSE9BX2hMTk9lY1JxLVRtVXFBWnZ2TFZKSW9BakQ4TGdWeEp1LWV2YTVDcUdfc1NSbzY2TDlMMkQ2QjNNYmJidml0VjViQ0J4TXRPX2p6MWIyTWc?oc=5",
-        "date": "2026-11-27",
-        "title": "CoreWeave Eyes $4.5B Loan, but Bankruptcy Odds Rise to 21% on Prediction Markets"
-      }
-    ],
-    "_signal": "stress"
-  },
-  {
-    "_tier": 2,
-    "_summary": "A junk-rated borrower with an AA-rated customer: CoreWeave's next loan leans on Meta investingLive",
-    "date": "2026-11-25",
-    "name": "A junk-rated borrower with an AA-rated customer: CoreWeave's next loan leans on Meta - investingLive",
-    "type": "To classify",
-    "amount": "-",
-    "terms": "Auto-detected; details to be completed after reading the source",
-    "status": "Auto-added - awaiting human verification",
-    "ver": "PENDING REVIEW",
-    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-11-25",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXptTTBRT0VFNGRWNGh0NkxPdEg0azFQdzFIVTJwT015UGh3MmZTRzNkeGRJdTBxeU04VlVFRUdLNDUxaFNIWk5qM0ViT21SX3RCS2o5WUJRNFZiTmZQeExqM21HZHdvb1RmNVpQX1M0X1h4QmM4V1RHR3VodW80Yk90aVZvSERFSzBXLWpSR2xhejdsSVN0SFhSUVoxS1hCSDJTT29mUmlobzZ1enpvUDFWY2R6MDhP?oc=5",
-    "outlet": "investingLive"
-  },
-  {
-    "_tier": 2,
-    "_summary": "AI Debt Insurance Costs Hit Records as Oracle, CoreWeave Default Fears Mount BigGo Finance",
-    "date": "2026-11-25",
-    "name": "AI Debt Insurance Costs Hit Records as Oracle, CoreWeave Default Fears Mount - BigGo Finance",
-    "type": "To classify",
-    "amount": "-",
-    "terms": "Auto-detected; details to be completed after reading the source",
-    "status": "Auto-added - awaiting human verification",
-    "ver": "PENDING REVIEW",
-    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-11-25",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBZ3pFSlB4UjFqU3RQMWtMY29NdzUtSnNqRjlSY3lsVFR4Y1BMQXROeGdiaUwtOFdDYnBIQll6dnhYU3IwVFZJcXNJU0luOGtPeWRCZVB5ckI3TmQ1ZFJRbXRJd3B0bG92NWRrd25HLTNrUUtVMEE?oc=5",
-    "outlet": "BigGo Finance",
-    "_signal": "stress",
-    "sources": [
-      {
-        "outlet": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbWl6aGF3d0hHZHVYU1pFaUdUOE1KWTdwY2xHaDdLNm5EWEg0TXV5Tl94X1Vjc0c0Vk9XeHdSZmxPbmhJWDdweDR6aFRrSXRpNkdrempPeERYZGh1bTVwbGRNZ2JXRjRkR1ZTblVGUk51bXhCWlJlRUtOWEJVdEhZNl9NdkVzdVRGMjhXdHBqeUxvc2VhSldFYXJuUEVnOUphb0VLemVpb1VaMjVnekY3T1dtckw5US1sVmFwcnNmUE1hSzNPRGQ3aA?oc=5",
-        "date": "2026-11-27",
-        "title": "CoreWeave Default Insurance Costs Hit Record 15.34% Amid AI Debt Fears"
-      }
-    ]
-  },
-  {
-    "_tier": 2,
-    "_summary": "GPU-Backed Loan Cuts Slow Data Center Builds Wisevoter",
-    "date": "2026-11-26",
-    "name": "GPU-Backed Loan Cuts Slow Data Center Builds - Wisevoter",
-    "type": "To classify",
-    "amount": "-",
-    "terms": "Auto-detected; details to be completed after reading the source",
-    "status": "Auto-added - awaiting human verification",
-    "ver": "PENDING REVIEW",
-    "src": "\"\"GPU-backed\" loan OR securitization\" - Google News, 2026-11-26",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWU1JR1BscUcyamtUSUh2ZnROVWFmeHFPZmJDS05sc3JDR0xaZlZLc2s5SW9DLUlNRThOU2d6WXFkeXl2QUNldy1zc25xQjhIeFVHXzFBM0lBamhBaHFEZktCeGxfbjY1UjJqM2Z0djFTa3Z1SmJlTXZOMTcwa2pUb2hSaVdZS0hub1pjMkZn?oc=5",
-    "outlet": "Wisevoter"
-  },
-  {
-    "_tier": 2,
-    "_summary": "CoreWeave Can Now Borrow at 7% With Meta’s Name on the Loan Yahoo Finance",
-    "date": "2026-11-26",
-    "name": "CoreWeave Can Now Borrow at 7% With Meta’s Name on the Loan - Yahoo Finance",
-    "type": "To classify",
-    "amount": "-",
-    "terms": "Auto-detected; details to be completed after reading the source",
-    "status": "Auto-added - awaiting human verification",
-    "ver": "PENDING REVIEW",
-    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-11-26",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeXB4Y3IxdXpOVTltWmVmSEtQUEFOQmw5azhvalBLemg4NFgwYzk0aWRLTGxZQV9LT0lEVUVvVk9TeDlvTE42ZF8zcEtVcFA4aVgwaGFrX0g2dmx0NG5WWFNjMXJYTGw1T05Xa3UtajVFODl1TEVSaFJzVklzY2tmTWJablc4NWlMTVlOcHdHaDh6Y3lwVjVz?oc=5",
-    "outlet": "Yahoo Finance",
-    "sources": [
-      {
-        "outlet": "24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdnBic3hWR1VXamFDRngwS21ZcW1zd2tkRUlOYS1UZ3BJcWRHUnp1NnhyQ2dWcGJHM2VPZGxVZWFlLW4zVW15SHVrOE1uUmRLM3R5cExjVEVkcUx1djdwZGJ1T1Jxel9HZ1pPOVBINnhDYXd6ejNWd25oN3dMX1kyQk1VbmlsZEUzbE9IMGQzTjJIdlNJVGJSMjdFRVB0TzZMT0hZ?oc=5",
-        "date": "2026-11-26",
-        "title": "CoreWeave Can Now Borrow at 7% With Meta’s Name on the Loan"
-      }
-    ]
-  },
-  {
-    "_tier": 2,
-    "_summary": "KB Securities arranges $300 million in SpaceX GPU financing bonds Chosunbiz",
-    "date": "2026-11-28",
-    "name": "KB Securities arranges $300 million in SpaceX GPU financing bonds - Chosunbiz",
-    "type": "To classify",
-    "amount": "-",
-    "terms": "Auto-detected; details to be completed after reading the source",
-    "status": "Auto-added - awaiting human verification",
-    "ver": "PENDING REVIEW",
-    "src": "\"Nvidia SPV lease financing\" - Google News, 2026-11-28",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUViWUY1eE5kRG9GREpmZ1pzSHJFMFlCZE1zMnNaTEowd0ZxUGRHdkoxemk3aEVtQ3dZTTdJSzI0b3ZoYjlGQ0ZsS05hV2QtU0tmc29kRTNVdnlBV1JPLTM0RDRNczZIdDlNU29MY0R2ZlhHajBPcTNkWkFSTml3adIBlAFBVV95cUxPWW04d1RNVHdHNzFJVVpiR0s1RmZYOHhPZV9tOExnTk1YcWhCZDJhVkloVmNLY2JsZ3NTVDFKeVVpREExajRRSlB5Q0FtWnhnNGZiSFUzY2E2dFY2dlEtY2o0blN3UExHeWpCSEdYei0wb3BoUzVIWDNKVS16c1IwSlFYZkdPV2ZWN2NZZjRFOUZxNTlt?oc=5",
-    "outlet": "Chosunbiz"
+    "_edgar": "fulltext"
   },
   {
     "_tier": 1,
     "_summary": "EDGAR filing list",
-    "date": "2026-11-16",
-    "name": "SharonAI Holdings Inc. - 10-Q (periodic report: check the debt note) - full text matches \"GPU\" \"collateral\" + \"GPU-backed\"",
+    "date": "2026-12-01",
+    "name": "Hut 8 Corp. - 8-K (1.01 material agreement)",
     "type": "To classify",
     "amount": "-",
     "terms": "Auto-detected; details to be completed after reading the source",
     "status": "Auto-added - awaiting human verification",
     "ver": "PENDING REVIEW",
-    "src": "SEC EDGAR, 2026-11-16",
-    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/0001493152-26-052382-index.htm",
+    "src": "SEC EDGAR, 2026-12-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/0001104659-26-133026-index.htm",
     "outlet": "sec.gov",
-    "_edgar": "issuer",
-    "_carried": true
+    "_edgar": "issuer"
+  },
+  {
+    "_tier": 1,
+    "_summary": "Fitch Expects to Rate CoreWeave Financing DDTL IV-V, LLC's Senior Secured Term Loan at 'A-(EXP)' Fitch Ratings",
+    "date": "2026-12-01",
+    "name": "Fitch Expects to Rate CoreWeave Financing DDTL IV-V, LLC's Senior Secured Term Loan at 'A-(EXP)' - Fitch Ratings",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"GPU OR \"AI infrastructure\" OR \"data center\" rating site:moodys.com OR site:spglobal.com OR site:fitchratings.com OR site:kbra.com OR site:dbrsmorningstar.com\" - Google News, 2026-12-01",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbHZRVEltekJIeDlzMGU3Z2taVUFMQ3RubzdpakxxbzNXSzVWT3p3M09mQzdKSFA1SEROWUg4bXBjdjNHS1FJNFFqLTV5UERFdUl6UW8zalFmWVVmbFhSYVRsZThoaTJIRzloV19TNkw2WXVBeGY5Slo4WnNsdVVfRVI1ZlhETkwza0E5Q1Y1Q1J6OWU0Y1FSTWxIOHBhMlJVWnF0NlN3WlBqWUdxTzNsVmMzeDVmRGRKSXdXNmZpRjlNcm1XbWpWdzJmWGtDYjdKdmNSUGJMQU1kNnFYT0ZicUVtYlRlNkNndDFMSV8tNFFDM05Hc3hGUC02enQxZw?oc=5",
+    "outlet": "Fitch Ratings"
   },
   {
     "_tier": 1,
     "_summary": "EDGAR full-text match",
-    "date": "2026-11-16",
-    "name": "DUOS TECHNOLOGIES GROUP, INC. (DUOT) (CIK 0001396536) - 10-Q matching \"GPU\" \"collateral\" + \"GPU financing\"",
+    "date": "2026-12-02",
+    "name": "Vertical Data Inc. (VDTA) (CIK 0002033264) - S-1 matching \"GPU\" \"collateral\" + \"GPU-backed\"",
     "type": "To classify",
     "amount": "-",
     "terms": "Auto-detected; details to be completed after reading the source",
     "status": "Auto-added - awaiting human verification",
     "ver": "PENDING REVIEW",
-    "src": "SEC EDGAR, 2026-11-16",
-    "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/0001079973-26-001535-index.htm",
+    "src": "SEC EDGAR, 2026-12-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/0001493152-26-054904-index.htm",
     "outlet": "sec.gov",
-    "_edgar": "fulltext",
-    "_carried": true
+    "_edgar": "fulltext"
   },
   {
     "_tier": 1,
-    "_summary": "Nearby: Loan Parties hold full legal and beneficial right, title and interest in GPU Assets free and clear of all Liens (other than Permitted Liens). (c) To the knowledge of the Borrower, the",
-    "date": "2026-11-18",
-    "name": "ChronoScale Holdings Corp (CHRN) (CIK 0001549084) - 8-K/A matching \"GPU\" \"collateral\"",
+    "_summary": "EDGAR filing list",
+    "date": "2026-12-04",
+    "name": "SPACE EXPLORATION TECHNOLOGIES CORP - 8-K (2.03 new financial obligation)",
     "type": "To classify",
     "amount": "-",
     "terms": "Auto-detected; details to be completed after reading the source",
     "status": "Auto-added - awaiting human verification",
     "ver": "PENDING REVIEW",
-    "src": "SEC EDGAR, 2026-11-18",
-    "url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226053103/0001493152-26-053103-index.htm",
+    "src": "SEC EDGAR, 2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/0001628280-26-077444-index.htm",
     "outlet": "sec.gov",
-    "_edgar": "fulltext",
-    "_carried": true
+    "_edgar": "issuer"
   },
   {
     "_tier": 1,
-    "_summary": "Apollo and Goldman Sachs Announce Pricing of $44 Billion SpaceX GPU Financing GlobeNewswire",
-    "date": "2026-11-20",
-    "name": "Apollo and Goldman Sachs Announce Pricing of $44 Billion SpaceX GPU Financing - GlobeNewswire",
+    "_summary": "USD.AI Sizes The \"Compute Middle Market\": A $225 Billion AI Credit Market Lenders Are Underserving PR Newswire",
+    "date": "2026-12-07",
+    "name": "USD.AI Sizes The \"Compute Middle Market\": A $225 Billion AI Credit Market Lenders Are Underserving - PR Newswire",
     "type": "To classify",
     "amount": "-",
     "terms": "Auto-detected; details to be completed after reading the source",
     "status": "Auto-added - awaiting human verification",
     "ver": "PENDING REVIEW",
-    "src": "\"GPU financing site:prnewswire.com OR site:businesswire.com OR site:globenewswire.com\" - Google News, 2026-11-20",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZTAzRlZiUS1WTTlLQTQ5MlpLa3VUWi1BQmFsWGV5TFdLQUl6MXpPTVREc3BQRlhoMmU1MThsUTZ4NmtUX3o2ZHYxWFZlZVhPeFc4WTRFRnpPXzZSYWo1N1AxY2Vic29YWW0xYjRDMjR1S3NYcnFvN0lyblRHQUVnb3o4UlM2RUZ0VzY0eDBEU0RnWXAzZ0N6QnUwbVdXU1pwZDI1NnNGRXM5Zk9WdTE5TkM1dTRsS1JHWnRlaVh5cG5EUnNTUmF2WDQwUjN0SnprU1hJY1hHdUc5bFhpUllNY1Vn?oc=5",
-    "outlet": "GlobeNewswire",
-    "sources": [
-      {
-        "outlet": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LQnA0TWhDdElJOXQxNHh3eEZKN0wwWXV0QVliY3JTLWhZaE9wRDV0ZmtRUDFwamdqNDBXZk0zZ3VoYkdfc00xSGdHSktWSnQ3b25CQ1ZZSElWV3VKRmphTm5Qb2dELUxHMHZsSXZZbmpYZWFENFE?oc=5",
-        "date": "2026-11-20",
-        "title": "Apollo, Goldman Price $44 Billion Chip-Backed Bond Deal for SpaceX"
-      }
-    ],
-    "_carried": true
+    "src": "\"GPU financing site:prnewswire.com OR site:businesswire.com OR site:globenewswire.com\" - Google News, 2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTF9vU2ZwMW5wVGsyRzNUNkJScDM3MXlMNi1KOFIzMTk5cTZQUnJwOWh4MXRXNWpSYWZIMXp2cDFTQ1lNUWI4V3R3YWd0ZEpoQWZIOF9sa2xGOGZCaHRfX1dUYmx0Q1UzQ0RDenVXX0szYmpKaE9jUzlZNk5QSjNydkEyZDB4aER5SlhDVUI4WXljWUFUOE1tS1p4eUFJaDE2OGpkWGFjRktsRENnMXFwUGk2Q1YwdWl0TW1RbUYzTjAxQWNJWVlhMVZzb2I2V1RuLTFnWml3a1EzWGJ1aHF2SXRtYw?oc=5",
+    "outlet": "PR Newswire"
   },
   {
     "_tier": 2,
-    "_summary": "CoreWeave's $4 billion debt plan faces an Nvidia-sized risk TradingView",
-    "date": "2026-11-12",
-    "name": "CoreWeave's $4 billion debt plan faces an Nvidia-sized risk - TradingView",
+    "_summary": "SpaceX, CoreWeave Pioneer Chip-Backed Loans as AI Financing Evolves The Tech Buzz",
+    "date": "2026-12-01",
+    "name": "SpaceX, CoreWeave Pioneer Chip-Backed Loans as AI Financing Evolves - The Tech Buzz",
     "type": "To classify",
     "amount": "-",
     "terms": "Auto-detected; details to be completed after reading the source",
     "status": "Auto-added - awaiting human verification",
     "ver": "PENDING REVIEW",
-    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-11-12",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUNXcHppWFNWczFIVnVOSWxYX0tLWXg1U1UxTHM0TlhqMi1IWnV6Q2k0TXFVa0hoTnNYbU50c3NOUnlhV2VmcGgxX29HRGpKbXJicjBsaVdqcWk3R1hpRm1ienlNa0RuSGhBejBZZTVodmJPQlhoWWJzMW5vb1BLbkdXQjVOc3JrOXk3V2xFVWhFdnpaUndyTFRGVG9TQ3VIZzdsQnJtaU5sdW51djdUWnBjM1BLbHNTTEE?oc=5",
-    "outlet": "TradingView",
-    "sources": [
-      {
-        "outlet": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWs1VEw3clFyakZPYXFXeUV5Ukw2ejdaM3Q5My1zMzNpMmpfcGR4bU96d1FWekEyVUNjc1pvYTQwRjVPM2tuaUV6MjFxbGJVTTNZc25sckN6YUNaYzBXRWx1empkdjJvNjBsb2FZdV9sZDJZNm42QUoybFUyMHFwbEZCLVdNZEFHWlVCU3VJT3p4a3d6bjc5QmVn?oc=5",
-        "date": "2026-11-12",
-        "title": "CoreWeave's $4 Billion Loan Plan Comes With a Catch"
-      }
-    ],
+    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-01",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGlrMnp5aGVNbGVlTVhwZkdBZUoyR0pJb0cxNXpyUk10YjR3NWh4SC1VZVFXb2dwNk9mcG80MUlEb2E3Y1A3RExEejR0X3JvMmlWbWh0SlFiX1UzaC1KUDgwOXJOSFdnYlp0OEFzRmRnaWxzYi0wRW9wM3dyNmVZV3BwZzVTVGxEbEMtSG5Ua1ZEb3dMRzVRRUk3QWxIc0Rh?oc=5",
+    "outlet": "The Tech Buzz"
+  },
+  {
+    "_tier": 2,
+    "_summary": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds CNBC",
+    "date": "2026-12-01",
+    "name": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds - CNBC",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"Nvidia SPV lease financing\" - Google News, 2026-12-01",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1meUVOT1NFSTQ2TWhfaEdfbkkyZllnNVczLXlyNzdnOHN1eXVGOXFKNUg2Ty1PbGVCOHozdVA2R1lVV3NRT0s1ZWVOdk05dDZ0S3AwNVJWZ1FIamlVZC1rTE4tVHpIVHJKMGxLMnFnTzIzemI50gF6QVVfeXFMTWI1RWc1eklkdU03bTllZElMYmc2dWoyRXdsY3RMNUt2MDVhOXQwSlJxWjNqS2wwem5VX2hkdXV5b3l1TW9vVHk4Z09ibkg4VFlEbVVtdEpqcDdYbTdocnJVaU5RZlpma18zNlVNcGhYMDBNYnpNMUc2Rmc?oc=5",
+    "outlet": "CNBC"
+  },
+  {
+    "_tier": 2,
+    "_summary": "Space company SpaceX raises $44 billion for Nvidia chips through SPV — CNBC UA.NEWS",
+    "date": "2026-12-01",
+    "name": "Space company SpaceX raises $44 billion for Nvidia chips through SPV — CNBC - UA.NEWS",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"Nvidia SPV lease financing\" - Google News, 2026-12-01",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS2ljX2NqdGhLTnBya1oxWjkxbDY5WlAyTnFaeW96SE1rV0NDalpqcmJHU2loTFNKTmpHOERJYnhvaHZNZGgza3VzOHRFVTA2NFFZcXl6QmxqcU9JUVJoQkdJN3BCM2MtTHl3Zkk0b0JGQ085djZqNTZWZDBuMUJwTzdIR09yekM3NUlDOVpFQ2s4cERKU2ZQazJuTllDRmpUaE9WbzJGUVRPeGpMamc?oc=5",
+    "outlet": "UA.NEWS",
     "_followup_of": {
-      "date": "2026-11-11",
-      "name": "CoreWeave Launches $4 Billion Investment-Grade Syndicated Loan After Raising Full-Year Revenue Guidance - BigGo Finance",
-      "id": "dafa22f2d21"
-    },
-    "_carried": true
+      "date": "2026-11-20",
+      "name": "SpaceX $44B GPU Financing Priced Nov 20 (Vera Rubin) - explainx.ai",
+      "id": "dfb2e6c34ce"
+    }
   },
   {
     "_tier": 2,
-    "_summary": "Lenders aim to bar SpaceX from launching $40bn of chips into orbit Financial Times",
-    "date": "2026-11-20",
-    "name": "Lenders aim to bar SpaceX from launching $40bn of chips into orbit - Financial Times",
+    "_summary": "CoreWeave Speeds $4.3 Billion Loan Sale as Orders Top $8 Billion Bloomberg",
+    "date": "2026-12-02",
+    "name": "CoreWeave Speeds $4.3 Billion Loan Sale as Orders Top $8 Billion - Bloomberg",
     "type": "To classify",
     "amount": "-",
     "terms": "Auto-detected; details to be completed after reading the source",
     "status": "Auto-added - awaiting human verification",
     "ver": "PENDING REVIEW",
-    "src": "\"GPU lender default OR seized OR restructuring\" - Google News, 2026-11-20",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOXdESDhWTHF3Y0Z1ZVo2dzgtTEM2QnI1cm5pdk1nQ21zbjhpVDJONzdmcGhBU0NQUEtTSEtkVTFuUVhqRHdBa2tucUZqa1pvLXZvVkxUNUY4R1hxVFZVTEk2TWJJMHZIZ2tlbklJcXVxTzlxMFZKXzR5UTVfX0tYNGFsME0?oc=5",
-    "outlet": "Financial Times",
+    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-02",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWRybzV0QWl2ZldCZFBTWUtKTG90MGJOUjI1TklwbHNZb2NCeHhxd1BvTWUyQThucTRrLU1FV3ExVExuLWNHQ3BTT0hFXzlEZ2ZqaUg0Z1BPTnNKVlAxSVFKTS02V05wd01RMXJPdXpIaUpsQllPSEhPek04eHdUVlNfZndNWlZrU2dLQ25TOGctMFFPT29kaGV6X0d6ZzJCUXBrVnJXME5MWDRjWTgzUzlOVQ?oc=5",
+    "outlet": "Bloomberg",
     "sources": [
       {
-        "outlet": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uV0FyY1IzLTVwNVhpa1BLSGZvclVkT3lDWVNkSGdSdExvX1E0OUlKR1ZJNG1xSklPeDhmb0RnX0g0U0s0Slc0VllybDlTNjQwY0IxdEh3aHRwUWpHRzFfUW85d09ydmcxeDdXTVMxdVFaQXRObnc?oc=5",
-        "date": "2026-11-18",
-        "title": "SpaceX's $40 Billion Off-Balance-Sheet Nvidia Chip Lease Financing Hits Market This Week, Sparking Default Concerns"
+        "outlet": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORTBpNDgwYi1NMi1Bdk1zSXctTmxrTTlYeGhIY2QyVnJwS2d2bEpIdHROUlh1bGJFNW5fMTF4Uy1DYWR0N01wTTByRUVMYVNxTW1MT1NoenAya3JuZUluMjNQeEcxZzhkeXlJNUZiYjdBLWxobmpkXzNqLU5jcm5ubHhJS2VwS0IzQ0JrSUg2LVVmWjdl?oc=5",
+        "date": "2026-11-30",
+        "title": "CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta"
       },
       {
-        "outlet": "Dealroom",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeFpHTjdTaTlRdnZvOVRjR0x1LWxnaGpkWjVPLUNpNlp5LUI5RE5tQy1Vay0ydEx2bnZuX0hqZWRvbk9iRU53aVB4ZjJCVzB4Q2pWMGZvUEV2aG9MYkRhU0ZnOFpQVGpabjNkb29QektMeDBSZi0teC1zV2Mwb0JIXy14Zzkxa05WQ3c3dHdkakFKVm9iNnd5OE1nc3JDRkhVak9fUGlIZ0xxSWNNREoycVB6MjhNSHp6V2ZNNTcwM2oxNlNVRXFFQ3hRcTR1YzVpTkxYWjhkYnhPckMyVktpd012ZkhfQ0pSTXlB?oc=5",
-        "date": "2026-11-20",
-        "title": "You can't repossess a GPU in orbit: SpaceX's lenders sought to bar $40bn of collateral chips from being launched into space"
-      }
-    ],
-    "_signal": "stress",
-    "_carried": true
-  },
-  {
-    "_tier": 2,
-    "_summary": "Lenders back SpaceX's $43 billion Nvidia GPU deal but worry the collateral could end up in orbit, making them impossible to reclaim if Musk defaults — five-year 'hell-or-high-water' lease may lack a written Earth-only guarantee Tom's Hardware",
-    "date": "2026-11-22",
-    "name": "Lenders back SpaceX's $43 billion Nvidia GPU deal but worry the collateral could end up in orbit, making them impossible to reclaim if Musk defaults — five-year 'hell-or-high-water",
-    "type": "To classify",
-    "amount": "-",
-    "terms": "Auto-detected; details to be completed after reading the source",
-    "status": "Auto-added - awaiting human verification",
-    "ver": "PENDING REVIEW",
-    "src": "\"GPU collateral lending\" - Google News, 2026-11-22",
-    "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQbzd2d0p5cWMyX3ZMd19ZV0ZnYWhLSlZSMlpIbUVtM0c2UmVHS2JUNW9EeHcya3NzUEJMaVdHNkQ3VmNxeWlET3diWjBYV3Y1c1JHUkJTWjZkbVZ0ZldpSDJNYlZqVXIxSXF3c0hhb0lQOVRvWWkwSEJNWlhDODQ2R2NwTE96eHJ4dGdXd21qNHRPcjh1eXJyRTk3b2tBay1ILWlrNnFvWTdWOHV0RTNOOUpkY0ZGTHJBVXVkYUlNdGw2a1B2alNjZFZ4VWQxWk5CcWFxaXpHQU41dldOb052QTNGanhPLXVHUENXX0g1RWJLR2JFM29GV1dia2x1MDF3b213SUZzeVgzQklzZWtyUlhiRVlmeFJxV3NZbm9LQlhpVkZTN2R5dlVuT09WTjc5UUtJUFNNUk1icjU0QUZYc3Fqbmtha2VxVzNma2JBN3lxNlVpOTRFU0ZOSVhhcFVrNXFqazZ2OVJreU5CSXdWNVJHTTdJd2lnM2RsZHBvcDdkVkNrQlBVZmVZbTgtdw?oc=5",
-    "outlet": "Tom's Hardware",
-    "_signal": "stress",
-    "sources": [
+        "outlet": "Dataconomy",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeEFDSUtXeFhDTWMzY1NVLXBGRGxkUzd1STJBU0V5bm5IMm1UMEh4MHlSUENGMkM5a0lzRVl5bUVRSlI4YWtLblo3MktEUjR1eHJvZno2Z2VkbERUQnMwVjcxVk9KVlhhaGRaREN5dzFNNGtHWEpFSWl0dHU4UVNqQi05MzF6dlU?oc=5",
+        "date": "2026-12-01",
+        "title": "CoreWeave Launches $4.3 Billion GPU-backed Loan"
+      },
       {
-        "outlet": "Wisevoter",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMFBaN29iWWxQYlRicWFKcTNSNHNNVy13ZjZWMUZxVUhvczhnQ1hjbFBxd3NCTnVabm4wTFJkZzVYSEtScEFjbloxX2g4d1ZWbWpVcEt6bndsdFlMYV9Rc1FNNWxwOG1CS0x1NGl3RXBXN1FBMmRKZ3pEOW5RUG9VUDVB?oc=5",
-        "date": "2026-11-22",
-        "title": "SpaceX Borrows $43 Billion Using Nvidia Chips as Collateral"
+        "outlet": "kalkine.ca",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONnEwc09TWmYwd2hBTUVxVlVhbFdFRDc4VGxGY2RtR0ZzT3ZvS3ZoWG5EcGU0SmRGUkZra0h0X2tTWjA0RDFUenBEUWl3aW1JX0tpaHgxSVNZLXBXaHFaNWtjb1hUeGRrb09iZnUwUmFTZnNNZ1EybE9pckYtWWIyY1N0NzVNTGpyNDlVMThzcjNPa2w2dFFyaS1VZnc4a1NsMk9HdjZEM2hZNVBybHRJSWdBNVd4dm9KbUE?oc=5",
+        "date": "2026-12-01",
+        "title": "GPU-Backed Loan Marketing of USD 4.3 Billion Lifts CoreWeave (NASDAQ:CRWV) 4% Pre-Market"
+      },
+      {
+        "outlet": "scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT2tXT2ZkQW8zVkZFanNOTnRJczZIS2trd3VUY3h1RW1fc1pycHdmS2lVNFF6OGxsQjQtUTRwTlhwYUE0aEN4Rnp0My13VktHc05QV0FFRGJaTjBlWkRxbkROcUJnTjRxSUl6RkNVWU5WeWxKN1QxOW1TX1hvSlFoWTQ5eVhRT2xoY2QyeFFUbF9jaDJNZUdqY3B5QlR3a3JraE1pZVl1TXVLT1NocE9vQUxLd2NuOHdWWVN3NlpsTQ?oc=5",
+        "date": "2026-12-02",
+        "title": "CoreWeave closes $4.3 billion chip-backed loan early as orders top $8 billion"
+      },
+      {
+        "outlet": "Startup Fortune",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLVhrNWl1TjlNN1ZmYkZUWmRBbDcwYVE1Sk9GWnRlcXdYX24xSkdRdnl6Zm84MWMzRGppNzdXSTEwTXRMMVluQkZiZGM2bF9kSkNLVXhUN1hNTEhZeW41VnJUWVByMXZBemFDOG5jUllzdFZVa0xvX2l5SFFmZmlxTl9udnVpZzZvellveldOVW9PMFQwbWh4NlJZLVk2SWRxSmtTOVFRMlh3SVgz?oc=5",
+        "date": "2026-12-02",
+        "title": "CoreWeave speeds up $4.3 billion loan sale after lenders offer more than $8 billion"
+      },
+      {
+        "outlet": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcVhRRnZzMDM0N0Y0RXBTNzJxOS13NzcyY211cjZ1aXNPQkk0aHd4Tzl3enlsTlFhWEV3dmpRVWJCMjFFSGdaWXBnNjlZd1VWRllkek04cWdRQzhKNXlzQ0dyMHotbmcwdTJCMVBwX1FMcjhqR21VbHdxWDFnc1RaZTJvdkZPZUNLeE44S2Jhc1VQYUo5bTVpSzZDZTZ2MHo3OE5NelFJRDRQRXZHVGxNdGtYNms2c2dBempsU1FsRTFzcmtIdFhodFFhcFZEUVFTS3RQUWFPWWs3Unk3N3k0OA?oc=5",
+        "date": "2026-12-02",
+        "title": "CoreWeave speeds $4.3 billion loan sale as orders top $8 billion - Bloomberg News"
+      },
+      {
+        "outlet": "Briefs Finance",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTnRnUDgyWU1lbGQxQTNLRGVTVGttTGtrUTdtZUZKYnJJOElldDRNZW5fcXVYY1F5LUx1SHpmTjQ3dGFlUGJnMGFpZVJjUXFPQ1FQNVlJdEV3SGNiMzBRRmc1LUs1bXUxMk1iZDQxaXRsS0VVc1B1amxyM19valFHLWFnOFZ0QUFPdEx1VUcxVnZrQQ?oc=5",
+        "date": "2026-12-03",
+        "title": "CoreWeave Secures $4.35B GPU-Backed Loan"
+      },
+      {
+        "outlet": "StreetInsider",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeHU4SWVTRWtwSUloenhldTBhX2ZkcDBWY01sTWJUSlpmc3lRRFBoTThTYV83TEpOaXAwaEtCNzctOGo0U1NUSk1ZOGVHR2xfblZ5cldJRko4SnVwQ3dQcTFYanYxY2lIRkp3Yk44YzFITXh3QlJwS3l6UVZrbW5WYUVpaXlUSURiQWF1YzF0NFpzekx1b1NrcWplNjlRUmpONTcyOWxieERZNEMzVjZXNThQNzYxelVuRHc?oc=5",
+        "date": "2026-12-03",
+        "title": "CoreWeave stock climbs on $4.3B oversubscribed GPU-backed loan"
       },
       {
         "outlet": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXlVbGc3bkFTMUotbXd5UGtkUk0zc1B2blR0SHo4VVRLb0NGd3g3OXRMSEN4MWhBOVFrOFNFSkdWUGlLQWhwaHJ6UlRrNTBmTkU2WXBnUU1SZWFmdklucVg4eWRIb19MeXBUU0lVOXlHVUU0ZlVTWjFWTXgzZi1YWW9McEU0a1FFRXhPN01OZzNwM2oyMEN6SV9TOA?oc=5",
-        "date": "2026-11-22",
-        "title": "Lenders back SpaceX's $43 billion Nvidia GPU deal but worry the collateral could end up in orbit, making them impossible to reclaim if Musk defaults — five-year 'hell-or-high-water"
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR21kMG5FYWJVd09WajFoNVllN2tXdFFwMV9aZlFkWHkwZmlGT2lFdGFLd1lZWGJDNmYxUDRhZjM5Sm5vUFFuS2JqZVBoUXVYZi1GMi0tMDJKYmtKLVhVbldIWmhjdXVndldyTkJ0bzVLS1AyeUx3WHRLS2lNNW8tZkVWTzIxTnZyNENySS1JUWk3SGZkUkl2Zg?oc=5",
+        "date": "2026-12-03",
+        "title": "CoreWeave’s $4.3B Loan Offering Is Getting Enough Takers, Helping Reduce Its Financing Cost"
+      },
+      {
+        "outlet": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYXMzcEREN29sRlNSSFo3bDVRVExiTnlDRGp6SkkxRXQwLVFjdXVOWnlya2NVelducFFMTlJucWdzYUJhd3o2N3dTSVBPa2h0TDdjYlRiQUNxS080ZVhpVmI4QjVVUE50M09tWHpYSWtqR0xWeHlic3cwZk1xODdTRW1YV1JpRGxaZF96RU9tNEVhQ3hDTmxsSng2ODhMS2toZUZDanFzYlVpdzM4NEQwTw?oc=5",
+        "date": "2026-12-03",
+        "title": "CoreWeave Soars 7% as $4.3 Billion Meta-Backed Chip Loan Draws Over $8 Billion in Orders"
+      },
+      {
+        "outlet": "RuntimeWire",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYjVQZTAyMU1uZlBDZVg2ako3MHFoZkRtU0FWRUI5dzRNaklYRVhHUnpwTi1DLVNFdjFrYnJ2NXNNOFRhcEdvZ2EyanphMzhSOHBCZWFkZGxyVlRnWHFTUTNJRmpQbTRUQ1Q5YnlTQk1VdFBBOHdLeWNpeTFISk9nd1FSWkV2UVNsU0hsdlE3TUwyVG1x?oc=5",
+        "date": "2026-12-03",
+        "title": "CoreWeave proposes cheaper $4.3B loan as orders top $10B"
+      },
+      {
+        "outlet": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN2Q2d3VycklnM2J4NEhUSmtpdXZQZVE4X09SVEpNdlBGR0RXSGNETWd3ZEJFMXNnejlqV3BVeHVOVDMwOUVYRzRzWWNqY2lHb1NOemZvZ0FLcFI5NnRheElrUkYtNzQ3Y0NwR1h6NkoxTlM5akV6VGVpU3NmOTdZdUd4eFZKLURfMnVuTlBzbUVTWDNsb21sXy1iUm1YN3hXNXlReEdCbE5ZaDV4aUFmMy1TcHJWX0I0d0JtMlJIMERUQXRBOUdVNldLY3ZwZVdTUUpudmRB?oc=5",
+        "date": "2026-12-03",
+        "title": "CoreWeave cuts interest rate on $4.3B loan offering amid strong demand: report"
+      },
+      {
+        "outlet": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOFYzYTBOcjl0LXFJT2VEZ2tsR1lIeWszbDRZR0w2c2EzdDlLNnN6ZHJEQkpBV0hJOEN6TjZPdDJ5cjN4QVZ6Qkc5dTVtNmVCd2ZZazg2RkZMSHhJY3ZNZGNTTHE3R3QwSUllS0JQal9COXNpYTB2ZkE3T0pZWmlrVzVrMEk5MG1JTTBPVG9uSnpYblp1SXd4UGJremZJNXRwemVKdUptV2tiS05JdVhIUFlKVVo0YWhMaXZPMDFnZ3FhZjZ3blJyaWpJZFdfT0pEN0VvT1VuajN3SlhnTG5z?oc=5",
+        "date": "2026-12-03",
+        "title": "CoreWeave cuts $4.3 billion loan cost as orders top $10 billion - Bloomberg News"
+      },
+      {
+        "outlet": "Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YOXB3MHR1UVctRVhZYnZWMzMtTlNoaVBDOW9LMnVnOGlFczlKUlVpN3RlOHppY2VmbGdYWHFXV1FiQU9Oa3FSam90Vlo2UWpDTEw5SC1Vek44ZzBjLVM0amZrR25rX05zWDZYU2I4ZHNrVG5QcE5jZ1NpelgxTTg?oc=5",
+        "date": "2026-12-03",
+        "title": "CoreWeave cuts $4.3B loan cost as orders top $10B"
+      },
+      {
+        "outlet": "www.tokenpost.com",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CZWRtLXVTai1za3RaNUhIcFdMcmdERVFfUXRLX0VUMVlYaUxxZzVhS2FEWEJkalUxcVVrTHNHWlJwMG93eXotUktkSzVlcGVXYkFKYzdxbXQ?oc=5",
+        "date": "2026-12-03",
+        "title": "CoreWeave Cuts Borrowing Cost on $4.3 Billion GPU-Backed Loan"
+      },
+      {
+        "outlet": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdW0xZEgwX2pYTmdKNmlHOGdnVjlLcHVLTWk1ZllRVi15VGY5UVNqVThWTTRSY2dHam5oOHFMc3lQNV8tOHVOSGlleVcxWFdOYmxCWEszUnFjSHg5ZDM4c3BIdl9YV1Z3RGVFM3NKMGNDWGtpRkRvNWhqS2g2TFNIUHdXU1R4OVctdDNfaVljb1JMRWFj?oc=5",
+        "date": "2026-12-03",
+        "title": "CoreWeave Cuts $4.3 Billion Loan Cost as Orders Top $10 Billion"
+      },
+      {
+        "outlet": "PrimeXBT",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPenNWUzZCcWZxRG5JRWRoWGtKZVVCN2p6bEpaY3VNT1lKcU4zeEVSb3d3ZW1BUHJ2Vzc3cGZnR1ItR3hrUENGbUZjWHg3YXBHYjREOHdpSm1HeVkxQjQxUTdXZFdVT2Fta1o0TGs4b1VIV0N1QVNlX0NzRFQ2Qk5rcE5CS0QyZmEyOWp4dUx1X3F1NVdJRHBQZkVxR3RVVW03?oc=5",
+        "date": "2026-12-04",
+        "title": "CoreWeave secures $4.4 billion Nvidia GPU-backed loan despite junk rating"
+      },
+      {
+        "outlet": "Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbEZ1TXp0RUlqMFZrdmtoSDVOdTg2NDM3cDNLVUwydG5BYTd3aXFIWTc2ZVBJTUh6R2lJTHhxZDY3Sm9RcmRXWWVQSVZVY3VSMDJ0SHRzbFpyV0tUSEdhMDY5a1FNYmlyNkJsX2hQa01QclQ2M1h4R2FxWFdWTFU4VU13?oc=5",
+        "date": "2026-12-04",
+        "title": "CoreWeave’s GPU-backed loan draws over $10 billion in orders as stock slides"
+      },
+      {
+        "outlet": "富途牛牛",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZkZkZVNvZ2hkV0xXaHVlMTdXQkJ5N1VmTDJrLU5GbDJQR2ktZklWSGh3NXc2VXdZM2NzcFNJWXRET243ZXVzdFNQSUVjTmFVOEZERzdOUHRyYWJlOFJaN0tJQUpSYVJabV9CTGVFQjRUS1BlQ2ZWMHYyS1VuQ2wxUnY4V2lNWEhianRpV0ZmdWFIYXhrZzFTdVJzdUk?oc=5",
+        "date": "2026-12-04",
+        "title": "CoreWeave secures $4.3 billion GPU-backed loan to fund AI infrastructure expansion"
+      },
+      {
+        "outlet": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeEpFZWlVQXpLZDdxa3dvbTRWVmUybkxMSGJUeTdPV0czWkxjOHNhNGhYQjN1REw3SnM5LUVpV0F0MHRRV0VEVE5OclRNcnk0X1RrRjVsRXhsc2JESVdnUzBvYzNka0ltYm4wTy1qMmFsN1N4b3JQMGxHUzBEYTRsYzdDS211WVRjNlB1ZWhrRUxpSmQwb3FhdXpkX1Q5VVloTW9FUWh3Q1p1X1pnYVZkR244Mi1sZVBHbGc3aG9wdUVjRmk4MlJxMnF2eG9pSlBvclE?oc=5",
+        "date": "2026-12-04",
+        "title": "CoreWeave's $4.4 Billion Loan Shows Investor Appetite for Chip-Backed Debt"
+      },
+      {
+        "outlet": "Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2ZyelFvWEw5cV8xemYtdWJqd0V4amhiUzJZVk50VGgtNkhsdkFabDVtOUVIbDAwUkhqVmdCTkpybW96NHFfRDFOdXRKU00xV1JaYmRtbnMyUi1kNG91NERqQWV2OWpLMjFpUkdHd3RLMUlGdEx0Z1dQWVNZS0k3LWxpZUVhcTBjWDhfZ0c1Z3JnU2tsazJkb3hB?oc=5",
+        "date": "2026-12-04",
+        "title": "CoreWeave secures $4.4B Nvidia-backed loan amid credit risk concerns"
+      },
+      {
+        "outlet": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVVpsem1tRmJacGZUdnZVQkhwSDZjM0lRTm03a3RUYThsNG5lenlDNThiS1R1dEUtZ2NzTzU3Zzl6Z1ZXcHh1amxpejhxV2ZRbWtsRU1TTUdXMXNvRWNtV0ZHM0NiNVVmTXRjY2VoZE1qNEpHTUVzRUpfZzEtbzQ1OGRuZ0toeEo5Y3dwNGNJOG9qaW1aSExWS2FoUjg?oc=5",
+        "date": "2026-12-04",
+        "title": "CoreWeave's $4.3 billion financing deal reveals a surprising shift in investor demand"
+      },
+      {
+        "outlet": "digitimes",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPczJpQU9FYW1iZllaQ1RVUVNMVUdLRmVuUXBqWTVQeEJqRjBfcTF2VFZUQXZ2RkRucnFHV01Ec3M1NUtiLWFSeUhvU1JpTl90RW41SDJwTGhJVU5xWjFaR2ZjNkl4MnpsTmUySHFJUTFPd0kzdFM4bnFOWnFTWnlUNnRWOVozUm8?oc=5",
+        "date": "2026-12-04",
+        "title": "CoreWeave secures US$3.45 billion loan backed by chips under Meta contract"
+      },
+      {
+        "outlet": "AI Weekly",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUmJUcHNyb05pbzZ0UnpGVTZzcXo4aXNCeTc5aTE1YnNYZXp5dmI2RVhZOGpLV1FXRzFTVm1udG1kZlZwbEJwVEs2RHhPQ3pYQ04yMUZ1SGRSU3E0NWdBTEhTRUpGbm84SlZGZVAwbnoxZmgtWTItR1BDYTNqR1B4U2ZLLUo5UHJLNkNmRzhJVU9JT09RQjdLUnZqRU04ZUZNVmc?oc=5",
+        "date": "2026-12-04",
+        "title": "CoreWeave Trims Rate on $4.3B AI-Chip-Backed Term Loan After Orders Top $10B"
+      },
+      {
+        "outlet": "International Financing Review",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWlTczBKS1E4dDNkQkpFQUFEUGJ1bV9OTmoyUEpJbHhnd1FCT2p3Rms4VDVPNDNyOFZZTHFzaWN3MHBNZHRUdURBTUE4U0c4UWlfRF84Nk9ROGlMQVpyQXRsQVVkTWo1bnphMy1ramo0amQ3aW5wOVRWTEc5Z1EyX3h2c2VEcW9Ga0xvNjd5WmppekplT2s0ZzJtbHVVNFU?oc=5",
+        "date": "2026-12-04",
+        "title": "CoreWeave pays a premium to land US$4.35bn Meta-backed chip loan"
+      },
+      {
+        "outlet": "Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMTVXQ29wMWl3Z0pDZWZlOWQ5ODNUMkJXdWI1UlJZQ0NsNTZMaldsOEZmOUZtU3dJZ19qTHV6c0l3Mm93cmtSSUZ6YTBLX2pmQmNmTXRTeUJqeVdlTDRlbDFhdWVFMktlQ2VkMlBCOHNuZVFkLVFtdjRHN2pjWEdnQlRYaUlTRUVwV1FsTE11NVJnR202U0IxcGZMYUNOOVZ3QjBQc3FITGhONjZpb3RLYmxKMWRJQQ?oc=5",
+        "date": "2026-12-06",
+        "title": "CoreWeave prices $4.3 billion GPU-backed loan to fund AI expansion"
+      },
+      {
+        "outlet": "www.tokenpost.com",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82c1BlaXQ3RHFIZXhyQXNpNjBsaDBOTGY5dldzR2NhSkdydk5RZUUyMnZaNXF3TTFYNWxNdHd5Znk5U082VzFEbjNhMU05Nk5tU0luWWttbnA?oc=5",
+        "date": "2026-12-06",
+        "title": "CoreWeave Prices $4.3 Billion GPU-Backed Loan as Shares Fall"
+      },
+      {
+        "outlet": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRjFZNGo5RDdUWUQzaDZzRjN5c0d2d1o3WlIwb3VzeXNyaE95a3FYOS0xM0h0ZEhsczd6Vkc5X2RtLTgzLXhSRE0yVkZoTnIyc0Q4UHFhQ1M3N2cyb2IzR3FvYVdiTEVsZkhYUjRFODZUSVFNeXVjZWtGcGRjY0Exd0hOb3d2TEhSSC04M283aDFRMlQwSktMM2tuQkRaQVdmTm05UmlJVWRYZURPeFRuZ0RSbDJ1d0NXajNvZEZCNDQtdGJqcVZranVaRDdnZ0JuUl9ycGh6cXI0TmZGdWZ3MndvWG5UQ2RqT054T0Z5VDhhS3BUVVRRRjNSV1FQUXM?oc=5",
+        "date": "2026-12-07",
+        "title": "CoreWeave CFO Defends AI Cloud Financing After $4.3B Raise: ‘We’ve Spent Years Developing And Proving This Model’"
       }
-    ],
-    "_carried": true
+    ]
   },
   {
     "_tier": 2,
-    "_summary": "Bad News for CoreWeave and IREN: GPU Lenders Now Want “50 to 60 Percent” Loan-to-Value, Down From 80% TIKR.com",
-    "date": "2026-11-23",
-    "name": "Bad News for CoreWeave and IREN: GPU Lenders Now Want “50 to 60 Percent” Loan-to-Value, Down From 80% - TIKR.com",
+    "_summary": "SpaceX raises $40.2 billion using GPUs as collateral : Finance : JKN 재경일보",
+    "date": "2026-12-02",
+    "name": "SpaceX raises $40.2 billion using GPUs as collateral : Finance : JKN - 재경일보",
     "type": "To classify",
     "amount": "-",
     "terms": "Auto-detected; details to be completed after reading the source",
     "status": "Auto-added - awaiting human verification",
     "ver": "PENDING REVIEW",
-    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-11-23",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdFZKWllaX3pZekZJV3phazNTU0UyM2VSZ1ZhdVdBRl9nMjYtTk1rajhtNmFRRE4wVUlqSHVXVVMxc3dMTE5xSjhhUXNTMDB0ZGZ1QkNadkktZ05HLVZlck1JSWNwWXQyNENoMEszM2lUOFhZY2c5T3hUbkg1RHAzaS1ycHozbFRUMF9fNW1rQzVuS3VVcFA4ZGlXSXE0d2cxTlBid2hqZ1Z0YWpwdUZLWFJTVERYd29sZ3hIN0JmbWw?oc=5",
-    "outlet": "TIKR.com",
-    "_signal": "stress",
-    "_carried": true
+    "src": "\"GPU collateral lending\" - Google News, 2026-12-02",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9meV9LZkpRMmI3eE1sZWxhbnp1WVVuek0xUHAtTGZMTVVIcGhma0E0QVBuRDFGU2taanhmb1hiVm04cURONzYwOTVqNVNlUEp3OUVwS0NIOHhENktmS0FJRFZR?oc=5",
+    "outlet": "재경일보",
+    "_followup_of": {
+      "date": "2026-11-20",
+      "name": "Lenders aim to bar SpaceX from launching $40bn of chips into orbit - Financial Times",
+      "id": "dff423814fe"
+    }
+  },
+  {
+    "_tier": 2,
+    "_summary": "India's loan boom outruns deposits, squeezing bank funding - IntelliNews Lambda Intellinews",
+    "date": "2026-12-02",
+    "name": "India's loan boom outruns deposits, squeezing bank funding - IntelliNews Lambda - Intellinews",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-12-02",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWlrRUZuTV8zQzJMQ2pDOVdfSmZVbU9rel9Uc2pMdWZ4SEZZTERrSFdjWWQ4R2dpVU9xTXpaVXlzTk4xUWlSOVB4QzJXS2gxNzg0SHE3RnpSZi1VdnhsbHp1T0xVTEhDTXFWUVFQdjhYMkZLRXRUYktlaHN0ZE5fZVBYM1ZhcHlrOE9Vdm42Wlhib1JfNUd6ZTdabm1qREdleXlEa2xDRnZZU2FudVZRZ2dR?oc=5",
+    "outlet": "Intellinews"
+  },
+  {
+    "_tier": 2,
+    "_summary": "CoreWeave downgraded to Neutral as financing costs and debt repayments mount PrimeXBT",
+    "date": "2026-12-05",
+    "name": "CoreWeave downgraded to Neutral as financing costs and debt repayments mount - PrimeXBT",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-12-05",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXhBeFhwSFRqM3dQWmV6bVJrV1RqSGlWbEdKMm9JejJlV0pwVnVzM0wyX0d5c1BWM0dzVDlRYzFnclFMS2VCTFhXbnVkRlFmYWRhLWY3bE1DQ0luRHNtNHBKMS14Z0pxSlpzVUh6NkZqVWE5bWdQd0ltbW4yNVhlS2lJXzExN0h4TmEzbjdadFJaZ2s0QldOWm5zZG81Nm9scGFsTFBR?oc=5",
+    "outlet": "PrimeXBT",
+    "_signal": "stress"
+  },
+  {
+    "_tier": 2,
+    "_summary": "CoreWeave Markets New Loan Facility, Estimates Under $5B in Capital Needs TheEnergyMag",
+    "date": "2026-12-07",
+    "name": "CoreWeave Markets New Loan Facility, Estimates Under $5B in Capital Needs - TheEnergyMag",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDc2UEI3OHJpRkZCb21jX1Y2Nm1NeHF3a04zdG9VWGNVbTlmVHp4dl9JQWh6RFZ1MWtmWHpGVkJXWGRMd2tTWEdrYmVIUVgwVXJ2Rm94cVRVa0RpaEJMd2hNRUVaMTVLcFhSUEhfY1pzX3QtSGh4TklQcGQ3cS02WEFjdGI2RVN3MGhFN0FPdlBVVUtZZ3llVHZn?oc=5",
+    "outlet": "TheEnergyMag"
+  },
+  {
+    "_tier": 2,
+    "_summary": "Weekly Recap: Bridge loan secured and 590 MW leased to CoreWeave TradingView",
+    "date": "2026-12-07",
+    "name": "Weekly Recap: Bridge loan secured and 590 MW leased to CoreWeave - TradingView",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdjk3S242YXV6VkJNT21RRzFzQkVpX1ZtMTQ1NHlTUUd3SndvUENndGR1Ui1DSXEwRmxXWG9EYjBaRXFDRlpZYmUwUGkzeElJdFBNMnJFeGFNZGNGM0I0LWxjWktaVXMycGJqellya3J1QVNBX0dlZktOX3k1VWUxUWdLS2dkXzMtMk02NWpXbjZPLThNWjVLeDVMZ2ZmMTIxWGF2Nl9PZDROM3VUZFNJdmFFc1A5NHF3dkwwNTVCSllXLTA?oc=5",
+    "outlet": "TradingView"
+  },
+  {
+    "_tier": 2,
+    "_summary": "CoreWeave raises $9.5B+ via equity offering and term loan Investing.com",
+    "date": "2026-12-07",
+    "name": "CoreWeave raises $9.5B+ via equity offering and term loan - Investing.com",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVWMwM0hnVHo0eGJjYUc3SG9wT3YxQTZTUWRVWkVvWXBVaXJEa2xCbFduYml2ZW5fWkhJOC1uS3B4X2xwZTN6dm4wd0laM19zSUNlMFVVSlVRU05HV1ZHYlhPek1vc0JZOGthdWFYNFNWTkN3R3l3Y0RqbDFRMTEtM1BSSUdOc3dBRFphOGZiSXVUS3pUVG9ScU1LSjZIWnY5LUZvZkhpMFRleHA2RUhYSg?oc=5",
+    "outlet": "Investing.com",
+    "sources": [
+      {
+        "outlet": "Investing.com India",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSjJrcUFMVzhKbXpjVU1GOFZEb3NlcFVxNFBHQ1dlYUVFdWxRb00wRlByWUpjVlNONERQc213dlpRT01EQUpSaGhCSXMyemZMaldkMXZ4N2czcjlrcFEyTlUxWFJYZTZkTjd6TXlxYVliYTRQQmRhWm9tLUlmc2x0cGs2aWtEU3dBLUprNW0yRUNUODh2WUtXQVR6U1R5LU42SER0U2pERGtjT21JandKM01VY0NRdw?oc=5",
+        "date": "2026-12-07",
+        "title": "CoreWeave raises $9.5B+ via equity offering and term loan By Investing.com"
+      }
+    ]
+  },
+  {
+    "_tier": 2,
+    "_summary": "CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027 Business Wire",
+    "date": "2026-12-07",
+    "name": "CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027 - Business Wire",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTUhRUUFiNmJPQV9UVUUzaGFxWGEwejgwTmNTb04zSG1iWTRKamd2Zjc1aVZCWEpUMXoyaTVYM2NxZHp4NmlLYmtDMUhNZENfTHFrN1cxcEo2cE5QcjBCRUdwR2pVVVM0c29SUUg2bjN6UDgyWDdYcEJtMGdtcTh3OHhUZzlLUm5qeVlPM29iRS1qb0VKelhKME1NQXpGN3NBVzdlbW1mcXljN2ZvZkRXdTExa011M2ZWa0ZRcFZjUmt4M1BiWGlXbGdTeWo?oc=5",
+    "outlet": "Business Wire",
+    "sources": [
+      {
+        "outlet": "01net",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN1ZFb3hPaWhKZ0lNN0JvaDFCVndoYkFDeC1JSXRtd2Z3NXp4QmxRdGdWQW1saGx4MXU3dkRhNnR2YTVyQjBqWGdLYzBWOXNaaXp3NTRpQkpxd0pieVBKTEJLbHZoVEVyME9SUDIwTUNUS2QzOUZPbzRyR3o0UmlkWDhwdEFBam83OVhGRDE0enE3Um92dmE0VkctOEFMQQ?oc=5",
+        "date": "2026-12-07",
+        "title": "CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027"
+      }
+    ]
   }
 ]
