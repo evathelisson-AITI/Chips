@@ -1,86 +1,87 @@
-# Observatory watch digest - 2026-12-07
-18 new stories, 2 follow-up(s), 1 stress signal(s) (51 article(s)). Window: 14 days.
-
-## Stress signals (defaults, seizures, downgrades, impairments)
-
-- **2026-12-05** [CoreWeave downgraded to Neutral as financing costs and debt repayments mount - PrimeXBT](https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXhBeFhwSFRqM3dQWmV6bVJrV1RqSGlWbEdKMm9JejJlV0pwVnVzM0wyX0d5c1BWM0dzVDlRYzFnclFMS2VCTFhXbnVkRlFmYWRhLWY3bE1DQ0luRHNtNHBKMS14Z0pxSlpzVUh6NkZqVWE5bWdQd0ltbW4yNVhlS2lJXzExN0h4TmEzbjdadFJaZ2s0QldOWm5zZG81Nm9scGFsTFBR?oc=5) - PrimeXBT
+# Observatory watch digest - 2026-12-15
+24 new stories, 2 follow-up(s), 0 stress signal(s) (63 article(s)). Window: 14 days.
 
 ## Tier 1 - primary sources
 
-- **2026-12-01** [Hut 8 Corp. - 8-K \(1.01 material agreement\)](https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/0001104659-26-133026-index.htm) - sec.gov
-- **2026-12-01** [Fitch Expects to Rate CoreWeave Financing DDTL IV-V, LLC's Senior Secured Term Loan at 'A-\(EXP\)' - Fitch Ratings](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbHZRVEltekJIeDlzMGU3Z2taVUFMQ3RubzdpakxxbzNXSzVWT3p3M09mQzdKSFA1SEROWUg4bXBjdjNHS1FJNFFqLTV5UERFdUl6UW8zalFmWVVmbFhSYVRsZThoaTJIRzloV19TNkw2WXVBeGY5Slo4WnNsdVVfRVI1ZlhETkwza0E5Q1Y1Q1J6OWU0Y1FSTWxIOHBhMlJVWnF0NlN3WlBqWUdxTzNsVmMzeDVmRGRKSXdXNmZpRjlNcm1XbWpWdzJmWGtDYjdKdmNSUGJMQU1kNnFYT0ZicUVtYlRlNkNndDFMSV8tNFFDM05Hc3hGUC02enQxZw?oc=5) - Fitch Ratings
-- **2026-12-04** [SPACE EXPLORATION TECHNOLOGIES CORP - 8-K \(2.03 new financial obligation\)](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/0001628280-26-077444-index.htm) - sec.gov
-- **2026-12-07** [USD.AI Sizes The "Compute Middle Market": A $225 Billion AI Credit Market Lenders Are Underserving - PR Newswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTF9vU2ZwMW5wVGsyRzNUNkJScDM3MXlMNi1KOFIzMTk5cTZQUnJwOWh4MXRXNWpSYWZIMXp2cDFTQ1lNUWI4V3R3YWd0ZEpoQWZIOF9sa2xGOGZCaHRfX1dUYmx0Q1UzQ0RDenVXX0szYmpKaE9jUzlZNk5QSjNydkEyZDB4aER5SlhDVUI4WXljWUFUOE1tS1p4eUFJaDE2OGpkWGFjRktsRENnMXFwUGk2Q1YwdWl0TW1RbUYzTjAxQWNJWVlhMVZzb2I2V1RuLTFnWml3a1EzWGJ1aHF2SXRtYw?oc=5) - PR Newswire
-
-### EDGAR full-text search (filings the per-company scan did not list)
-
-- **2026-11-25** [SharonAI Holdings Inc. \(SHAZ, SHAZW\) \(CIK 0002068385\) - 424B3 matching "GPU" "collateral" + "GPU-backed"](https://www.sec.gov/Archives/edgar/data/2068385/000149315226054222/0001493152-26-054222-index.htm) - sec.gov
-- **2026-11-25** [SharonAI Holdings Inc. \(SHAZ, SHAZW\) \(CIK 0002068385\) - 424B3 matching "GPU" "collateral" + "GPU-backed"](https://www.sec.gov/Archives/edgar/data/2068385/000149315226054223/0001493152-26-054223-index.htm) - sec.gov
-- **2026-11-25** [SharonAI Holdings Inc. \(SHAZ, SHAZW\) \(CIK 0002068385\) - 424B3 matching "GPU" "collateral" + "GPU-backed"](https://www.sec.gov/Archives/edgar/data/2068385/000149315226054225/0001493152-26-054225-index.htm) - sec.gov
-- **2026-11-25** [SharonAI Holdings Inc. \(SHAZ, SHAZW\) \(CIK 0002068385\) - 424B3 matching "GPU" "collateral" + "GPU-backed"](https://www.sec.gov/Archives/edgar/data/2068385/000149315226054224/0001493152-26-054224-index.htm) - sec.gov
-- **2026-11-30** [Vertical Data Inc. \(VDTA\) \(CIK 0002033264\) - 8-K/A matching "GPU financing"](https://www.sec.gov/Archives/edgar/data/2033264/000149315226054657/0001493152-26-054657-index.htm) - sec.gov
-- **2026-12-02** [Vertical Data Inc. \(VDTA\) \(CIK 0002033264\) - S-1 matching "GPU" "collateral" + "GPU-backed"](https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/0001493152-26-054904-index.htm) - sec.gov
+- **2026-12-09** [NVIDIA CORP - 10-Q \(periodic report: check the debt note\) - full text matches "GPU" "collateral"](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm) - sec.gov
+- **2026-12-11** [Soluna and Applied Digital Close Dorothy 3 Joint Venture; ChronoScale Signs $1 Billion+ Lease for 52 MW+ AI Data Center - PR Newswire](https://news.google.com/rss/articles/CBMigAJBVV95cUxPSTJJczBkeXFWN015TVdUTDZQeFNvcHNRV3o5U25fYmFHZERqbE9kaGNlNFU4OHhFVE1KRjdIek5oeG96MUFobkpNcVRJb3VGcGlFRDcweFB5NXNPRkY2SzFtd1BDQlZnUS16Sk1mYk10Q1JBODE5am1SZjNCV2NwVUxYZEhjZzVMZWJPWnd6bXVIV1dZal93RG1JQ1M4RTBRVi1jN1hPcEJYbjA3OGZrdGFZUlZPWFlwOUpPQTdFVFFKRVdvMUk1bVNhNWFZTUVCODZYSGhzYXVMWFA1dmQwb2J4aVZWa284dllKSlktckxjM1BJTE56My1zNXRFdDRv?oc=5) - PR Newswire
+- **2026-12-14** [CoreWeave, Inc. - 8-K \(1.01 material agreement, 2.03 new financial obligation\) - full text matches "GPU" "collateral" + "delayed draw term loan" "GPU"](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/0001769628-26-000496-index.htm) - sec.gov
+- **2026-12-14** [Applied Digital Corp. - 8-K \(1.01 material agreement, 2.03 new financial obligation\)](https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/0001493152-26-056589-index.htm) - sec.gov
 
 ## Tier 2 - quality press
 
-- **2026-12-01** [SpaceX, CoreWeave Pioneer Chip-Backed Loans as AI Financing Evolves - The Tech Buzz](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGlrMnp5aGVNbGVlTVhwZkdBZUoyR0pJb0cxNXpyUk10YjR3NWh4SC1VZVFXb2dwNk9mcG80MUlEb2E3Y1A3RExEejR0X3JvMmlWbWh0SlFiX1UzaC1KUDgwOXJOSFdnYlp0OEFzRmRnaWxzYi0wRW9wM3dyNmVZV3BwZzVTVGxEbEMtSG5Ua1ZEb3dMRzVRRUk3QWxIc0Rh?oc=5) - The Tech Buzz
-- **2026-12-01** [SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds - CNBC](https://news.google.com/rss/articles/CBMidEFVX3lxTE1meUVOT1NFSTQ2TWhfaEdfbkkyZllnNVczLXlyNzdnOHN1eXVGOXFKNUg2Ty1PbGVCOHozdVA2R1lVV3NRT0s1ZWVOdk05dDZ0S3AwNVJWZ1FIamlVZC1rTE4tVHpIVHJKMGxLMnFnTzIzemI50gF6QVVfeXFMTWI1RWc1eklkdU03bTllZElMYmc2dWoyRXdsY3RMNUt2MDVhOXQwSlJxWjNqS2wwem5VX2hkdXV5b3l1TW9vVHk4Z09ibkg4VFlEbVVtdEpqcDdYbTdocnJVaU5RZlpma18zNlVNcGhYMDBNYnpNMUc2Rmc?oc=5) - CNBC
-- **2026-12-02** [CoreWeave Speeds $4.3 Billion Loan Sale as Orders Top $8 Billion - Bloomberg](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWRybzV0QWl2ZldCZFBTWUtKTG90MGJOUjI1TklwbHNZb2NCeHhxd1BvTWUyQThucTRrLU1FV3ExVExuLWNHQ3BTT0hFXzlEZ2ZqaUg0Z1BPTnNKVlAxSVFKTS02V05wd01RMXJPdXpIaUpsQllPSEhPek04eHdUVlNfZndNWlZrU2dLQ25TOGctMFFPT29kaGV6X0d6ZzJCUXBrVnJXME5MWDRjWTgzUzlOVQ?oc=5) - Bloomberg (+28 more: Yahoo Finance, Dataconomy, kalkine.ca, scanx.trade, Startup Fortune, TradingView …)
-- **2026-12-02** [India's loan boom outruns deposits, squeezing bank funding - IntelliNews Lambda - Intellinews](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWlrRUZuTV8zQzJMQ2pDOVdfSmZVbU9rel9Uc2pMdWZ4SEZZTERrSFdjWWQ4R2dpVU9xTXpaVXlzTk4xUWlSOVB4QzJXS2gxNzg0SHE3RnpSZi1VdnhsbHp1T0xVTEhDTXFWUVFQdjhYMkZLRXRUYktlaHN0ZE5fZVBYM1ZhcHlrOE9Vdm42Wlhib1JfNUd6ZTdabm1qREdleXlEa2xDRnZZU2FudVZRZ2dR?oc=5) - Intellinews
-- **2026-12-07** [CoreWeave Markets New Loan Facility, Estimates Under $5B in Capital Needs - TheEnergyMag](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDc2UEI3OHJpRkZCb21jX1Y2Nm1NeHF3a04zdG9VWGNVbTlmVHp4dl9JQWh6RFZ1MWtmWHpGVkJXWGRMd2tTWEdrYmVIUVgwVXJ2Rm94cVRVa0RpaEJMd2hNRUVaMTVLcFhSUEhfY1pzX3QtSGh4TklQcGQ3cS02WEFjdGI2RVN3MGhFN0FPdlBVVUtZZ3llVHZn?oc=5) - TheEnergyMag
-- **2026-12-07** [Weekly Recap: Bridge loan secured and 590 MW leased to CoreWeave - TradingView](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdjk3S242YXV6VkJNT21RRzFzQkVpX1ZtMTQ1NHlTUUd3SndvUENndGR1Ui1DSXEwRmxXWG9EYjBaRXFDRlpZYmUwUGkzeElJdFBNMnJFeGFNZGNGM0I0LWxjWktaVXMycGJqellya3J1QVNBX0dlZktOX3k1VWUxUWdLS2dkXzMtMk02NWpXbjZPLThNWjVLeDVMZ2ZmMTIxWGF2Nl9PZDROM3VUZFNJdmFFc1A5NHF3dkwwNTVCSllXLTA?oc=5) - TradingView
-- **2026-12-07** [CoreWeave raises $9.5B+ via equity offering and term loan - Investing.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxNVWMwM0hnVHo0eGJjYUc3SG9wT3YxQTZTUWRVWkVvWXBVaXJEa2xCbFduYml2ZW5fWkhJOC1uS3B4X2xwZTN6dm4wd0laM19zSUNlMFVVSlVRU05HV1ZHYlhPek1vc0JZOGthdWFYNFNWTkN3R3l3Y0RqbDFRMTEtM1BSSUdOc3dBRFphOGZiSXVUS3pUVG9ScU1LSjZIWnY5LUZvZkhpMFRleHA2RUhYSg?oc=5) - Investing.com (+1 more: Investing.com India)
-- **2026-12-07** [CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027 - Business Wire](https://news.google.com/rss/articles/CBMizAFBVV95cUxQTUhRUUFiNmJPQV9UVUUzaGFxWGEwejgwTmNTb04zSG1iWTRKamd2Zjc1aVZCWEpUMXoyaTVYM2NxZHp4NmlLYmtDMUhNZENfTHFrN1cxcEo2cE5QcjBCRUdwR2pVVVM0c29SUUg2bjN6UDgyWDdYcEJtMGdtcTh3OHhUZzlLUm5qeVlPM29iRS1qb0VKelhKME1NQXpGN3NBVzdlbW1mcXljN2ZvZkRXdTExa011M2ZWa0ZRcFZjUmt4M1BiWGlXbGdTeWo?oc=5) - Business Wire (+1 more: 01net)
+- **2026-12-06** [CoreWeave prices $4.3 billion GPU-backed loan to fund AI expansion - Investing.com Nigeria](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcVh5UHN3Z2xldzh1ZFFmbXItdU51UGo0TWVydjJLSW9rVUgwZV8yQnZ2YU13TlVkQU1qT2taeTlfYm9ZQ2Q1Zkh1TnFzSGV3QlBTRkh6dkNleVdra1hLQjlTOGR5TFlkeUtURTZLR3V5SWVCRFdlOWl5QmxpQWszc0EwS1NkRjNVTDBuZUdQcXFXNVVIR2J0YjNub0pGVkV4cnhkOTBhT3VraGg2cHF5aUxhWWk?oc=5) - Investing.com Nigeria (+27 more: Investing.com UK, Investing.com India, ROI-NJ, Yahoo Finance, Finviz, Unite.AI …)
+- **2026-12-09** [Apollo CEO says chip-backed SpaceX loans beat bonds on returns and safety - Crypto Briefing](https://news.google.com/rss/articles/CBMieEFVX3lxTFBtMzBLUVQ4TW53N1YzaTNiakh0QWNHNm12V3pYeXZsd2NyTDZlc2RCbm5YNjJ1cm5jeGpTRGxPckMtanVnckZmTnpLQUt1aF9FQUZFT1JzSEZmQ1dLUVQxcnB2bGp5Mnd1SzBIQW5LYURDUVpGOF9Ubw?oc=5) - Crypto Briefing
+- **2026-12-10** [Rate Relief \| CoreWeave’s Meta-Backed Loan and the NAV Cushion - Enverus](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSF95UFc3QTNINGxKb1BaRk5MOFJlMktTUl9DWnM0Q2JybjkyS2V4MGpOYzN4b21ZLWtMenAtRFJKRGt0S2ZmdW5oWTV3cFlBRVhFaGVnYzI2aVJacHprN1dVV3dKUlFzcGdXTVJWVWZSLUhHUXQtcllDb2Y3YlR5eFJ6S2UxVE55cWZlVkZScWJWUUk?oc=5) - Enverus
+- **2026-12-10** [GPU-backed debt faces valuation and technology obsolescence risks - Beinsure](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVXpRbDQzczA5cndsYjJCdHNnY2JMQ1E4T0dNb3J1SlVRM2VoWUhvazI2MXVxb2FMcTdSQ1hJY3N1NGVxT0JoZkh3dlRmak85dmpQa2szRmFtdHhoNlhUYVpZUkNCeGpwOEcxdmx3WGdwZzV4NXpoS1BqaUVVUGx6ajl6LUt3dW5wMHZYaDBhRFY5cFl5bzRJ?oc=5) - Beinsure
+- **2026-12-10** [Musk flags AI financing hurdles, citing Meta’s debt-raising challenges as Nscale pauses data center work - TradingView](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOd05DMU04emFzdGctV0hMb2tyM3VXZ0VhalIwRlRnbGF3UThYWkNWdXFBVmN2dTBJRUVxekVPeGxuRS13U01uejdZeEY3S0d0UERRWTBMN1cycWtfclNQaXA0OTByTzVMUHBPTk5jWXVKS2lTR2dmYUxXYlkxZ0VGWmFINGFRcGwzTERKTU9GTmgxVm1lSm4zNUFQNXhXWWplSXJLNXJVR1YySHpDaXZRSVdDSzl4WDlPb2N0LVd4YWVSRVJIOExsRFpHRHdSdG1BTGt2VTRnTVBGWXY2N1BrMzBNaFMtbmR0Unk0bGhxamUwT2FsUXNJS1NB?oc=5) - TradingView
+- **2026-12-11** [USD.AI: Compute IQ launches a 100-point model for GPU-backed loans - 11 Dec 2026 - TradingView](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUi1nblppZDNPVktrUExWTVdvbDN2eTFVOS15SDFveEJLVUN3RWRWX0JkNUttRDF0QlBNVzlFT3ZFRjZfekYwNXlOTmVIdktTcU9XY0FfRUQzM2VHT0VPNWlqU0FmVUpTTFY5WXVwX1poLTg5QktpQXBfNzNxdE1ZNFc3RmVWSThMdzAyT1UwbWFTeWFBLXRwZ1gwckRoeXZEQ2E5MUNIZ2c4OFVobUJXX0lMMkM3QnM5T1NGem5yRG1sVUt0WFRqRkg3RG9pS1RaWmxPcjUzcEg?oc=5) - TradingView
+- **2026-12-11** [Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxQelJuaTc0Z3hscFR0ckxVNWhEU3hKSElEU3J3RW02ZHBvbnBXeDMtNmVCLWlmOW9HUkZOYjludm91QWlUUW80ZWs2M01COFNwUUNiWldCb3JyQm5DWmlhM1NIWTVRNzdLVVBVc0RxQWRoOUtUcDFnNVJic01zeUpnN1Nfcm5YMGVtUEx4eVVTUERqNFVBSG0tc3JuTkY?oc=5) - Yahoo Finance
+- **2026-12-13** [Chip-backed AI debt passes $200bn as lenders bet GPUs hold their value - Startup Fortune](https://news.google.com/rss/articles/CBMingFBVV95cUxOMG0tSXR0VU1RZnJxZm5fcGY1Z3pXQUlJOFg2YjdwenUtdU8xLU41VUNBTFRtM0FjY3B3dzJpMlhpT2g5M2pReERMTHM5T21iQ1hBb2E2b2RpNzlSbXZoOHZ2QlFGWVljcnRmWDBJZVNaaHZjRjZmUWlxRk1FeVV4LWlJRTVlVGVONnZkeUlYamItTmR2ZjJMMlRab3dZUQ?oc=5) - Startup Fortune
+- **2026-12-13** [Chip-Backed AI Debt Tops $200B, FT Says; Half Since October - FourWeekMBA](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVVAxVTRlLXhPbjBoeDVSa3VJSmIya1BLaFdfTGN4S2dSR0FudEl3OU5uQXNCZGhmRjZZODRuZjZBcFhidDUwX3c3NjRVcUFLWEtYYk5qb0liV2wxT3dKeWRNdFl0Q1JFSUMwd1pwc3U0V1ZCc3JHN2JrV0lJcFhIY1RMUmIteUpNU2R4aA?oc=5) - FourWeekMBA
+- **2026-12-14** [Chip-backed AI debt deals surpass $200bn](https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1) - Financial Times (+3 more: Semafor, Moneycontrol.com, Startup Fortune)
+- **2026-12-14** [2027 Will Be the Year of the Chip-Backed Bond - WSJ](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZnNiVzBYQWREM1d6cFJqNHo3RE5DTnVEdk41UndhN3JIRjRWWDRob2d0M3Z0S1RFQ2lFZ09UWFVzN2d3OTAtbmV0d29rYzY1U0gyVy1fWFc0MzJ4VFh5eU8yWXVTVTdwZ0ZFVk1Mdk9yaWdMQ0tTSFdvaFFmQ0VySVNfUHZHX1FoWEl5T3dIQnZkZmVlem9B?oc=5) - WSJ
+- **2026-12-14** [AI chip debt reaches $232 billion as bitcoin falls below $47,000 - CoinDesk](https://news.google.com/rss/articles/CBMirwFBVV95cUxQS2JaeVItdnJ5elkzSVd2WUJBS3h2NmR2aUkwUG5Hek5oN2c4enFUd3BWYmtndDJFLUVrdUc3WkxHd2Q2Sl9JVnlMVFVLSjI1UnVGaE52TXVSM3RJU1JoRGZkSUJRWlpkdkliQUtwMU9NU3FqV0tOTjl3T1Y1am04d2dSWi11YTJZdDlPRDBKeldhQlNyczR2bnp1S0VndmhpaW1yX29OR0h5LUtmOUk0?oc=5) - CoinDesk
+- **2026-12-14** [AI chip-backed debt hits $232B, nearly all raised in 2026 - Dealroom](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTmJwN3p6Q2RScy1mMDR2NTY0XzNEUkRGZnJJcGFOTWE0Y3lpWThpYUhyTVRDVVpkNVVhdUFfNEo3YjhhZ1JlUzUtVVVVVVZwT3BYcExMV0p3ZWxGaElYNS1WQkxjM3BpUG5leURrY2tVOEFuRkZYRnhUNXYxcGVCOGNidGdiaWZpZ1JzSV83OHJlWlE?oc=5) - Dealroom
+- **2026-12-14** [TradFi News \| AI Chip-Backed Debt Reaches $232 Billion as Two Deals Make Up 61% of the Total - TradingView](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSFJXeXFXT1I3UGN3NWhrSzBKTFUwRE9hVXJySk5nQlR6ejM5QWs2UE5idXpET2tUNkZOOUdjaVRZaHZLQ0N0MEZzSWVhOTdXY1o1TEgzdW03NW1FUjZWOGJDdVROTE94NG1maUpsSFhNWnFra0Z5TmVBcDFQNmE5SnlzR2VuX19jVkJfOXFmMFlHeEs3MVFGRVoxU1FfcnZYUFZFaDFTekxKVXpTMmF1dFN2Zll3SGFEaDFrN3RJUnpHZnpvSFd5bXZwbnNpeG9FTC1EY3VjaHp5SE5iOUNHSmtWQWN0Zw?oc=5) - TradingView
+- **2026-12-14** [AI chip-backed debt reaches $232 billion as tech stocks fall - PrimeXBT](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTjYxNmRwYmJEci1DZG9YVFpad1hESjA2SGU0enlzTjlsTWNIMm9ydEk4ZkRTaXc4Zzl1RVRVaFB6cjZtSENhLU5qY0Mxc1REX2FJRnRGbFAtMi04S0hROUpsSEpVa2phUmpRMFFwYmtsVTJWVThVWHR0ZlB5NzFYNm5WQVJiNUhwSThFaXk0NA?oc=5) - PrimeXBT (+2 more: Traders Union, TOKENPOST)
+- **2026-12-14** [AI Chip Debt Hits $232 Billion as Nvidia, Anthropic and SpaceX Fuel a New Credit Market - Coinpaper](https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1NnRXgzdUQ4SUNFOW5qV1hkeDA5eFl4YWRrWDNzc3pwckROZjhqOExDeG56Qm4zS1VGbTNmM0x2SDgybUJaZmxWVXhDZG5YMVpUQklWMXQ0RXduZzVZRkdlMF9lV1d3MEhQMENUX3YxOGZfMzlQbE4zWDhXOW5QUXdHbDJxOEszNHAtSjJmMVZPeFpsUml2R1ZCYWVfNk5VbUpGM051RjRqMV9DX1dyenpMcF8?oc=5) - Coinpaper (+1 more: Pintu)
+- **2026-12-14** [AI Chip-Backed Loans Hit approximately $232 Billion; Moody's Assumes Zero Recovery Value After Three Years - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE85bnlTNlZkVjNLZzNRZFc2Smx6RG9KQndnNzhaVkdMLTFPZmZyQ284cmhzcnR3RlgtVnNMaXNsQlRJWXpTbVRhYWEtMUg1dHpKM2FrVmJ2NEZrV3htS3VnX05ZLWtOUXB3SnhPSFozTHV0Zkl2a0E?oc=5) - BigGo Finance
+- **2026-12-14** [AI Chip-Collateralized Debt Tops $232 Billion as Neoclouds Brace for Consolidation Wave in Early 2027 - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBIX1BzU1dWbjVESDlDVTB5ZC1WbEdBSVMyOGJDNEhIMkRmS0lweTV3RUY4c3QtTG1aVElWclVTR3Fmdmt4bDM4VFRlRlBNRE1tTW1fZDZYNmxUcDlrQkRlLUZ6RDM5RVJIVS0wQm11Y1BwRjFTa2c?oc=5) - BigGo Finance
+- **2026-12-14** [AI Chip-Backed Borrowing Hits 307 Trillion Won, Demand Slump Could Hit Lenders - 파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vOW0xSkJUS1NJdXpiUGZhX2VOTm5zUHdwLTNjTXp3WWdvcnpYanRIZUpjS3M2STFBczRyY1c3Rkpiak1mbjNmRHJKTjZqLTFYeURXekpFQ24?oc=5) - 파이낸셜뉴스
+- **2026-12-14** [AI Chip-Backed Debt Hits $232 Billion in FT Tally as Moody’s Sees Little Chip Value After Three Years - FinanceFeeds](https://news.google.com/rss/articles/CBMif0FVX3lxTE5zRURzSURpOUJkYUZQQ3ZlV1JhZmNiUDd0LUFGbVNlTlMyZGpFS2pNX1NpNmJaeE5hZFVteFJUMExMcW9rQ0hrRVdQUm1ING5nMjAyZHZ3NjB5VUlnX2lmalNNM2dSb3JpeDNzNEpLWno3M2lHMGROSVlzQmtGa0E?oc=5) - FinanceFeeds
 
 
 ## Follow-ups to stories from earlier runs
 
-- **2026-12-01** [Space company SpaceX raises $44 billion for Nvidia chips through SPV — CNBC - UA.NEWS](https://news.google.com/rss/articles/CBMirgFBVV95cUxPS2ljX2NqdGhLTnBya1oxWjkxbDY5WlAyTnFaeW96SE1rV0NDalpqcmJHU2loTFNKTmpHOERJYnhvaHZNZGgza3VzOHRFVTA2NFFZcXl6QmxqcU9JUVJoQkdJN3BCM2MtTHl3Zkk0b0JGQ085djZqNTZWZDBuMUJwTzdIR09yekM3NUlDOVpFQ2s4cERKU2ZQazJuTllDRmpUaE9WbzJGUVRPeGpMamc?oc=5) - UA.NEWS - continues: SpaceX $44B GPU Financing Priced Nov 20 \(Vera Rubin\) - explainx.ai
-- **2026-12-02** [SpaceX raises $40.2 billion using GPUs as collateral : Finance : JKN - 재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9meV9LZkpRMmI3eE1sZWxhbnp1WVVuek0xUHAtTGZMTVVIcGhma0E0QVBuRDFGU2taanhmb1hiVm04cURONzYwOTVqNVNlUEp3OUVwS0NIOHhENktmS0FJRFZR?oc=5) - 재경일보 - continues: Lenders aim to bar SpaceX from launching $40bn of chips into orbit - Financial Times
+- **2026-12-14** [Fitch Rates CoreWeave Financing DDTL IV-V, LLC's Senior Secured Term Loan at 'A-' ; Stable Outlook - Fitch Ratings](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVV9mSEozTk9wVVZpWVAyWldGNkhSeG96YmNXZnhFa3lfTDRsM2t6amg0eDE2alprcHVJRFRwa2s2ZkwyNVk4bVVjWkowWV94dzNvUkJkbDZ6UURzY2JkdHAwMlprX1RwZm9DLVU4Y0ViWDFnMEhYNHNram9kZHhVTnlRdjRVa0phanhpM3dFdWI5LWFyV1ZFWFB2TXBmb2RGUGFHOXFDMXpQTUZELVRia3RRc3VUb08tRFdWQS1xb2hUZkJMZ2N3YmZpVUY5UXNwVl81NzF4TDlQVmxla0J0Yi1JWWktYXZOVl9tdkRnWGpVUnc1LWJuQ2d6VjF0QXc?oc=5) - Fitch Ratings (+4 more: marketscreener.com, GuruFocus, GuruFocus, Traders Union) - continues: Fitch Expects to Rate CoreWeave Financing DDTL IV-V, LLC's Senior Secured Term Loan at 'A-
+- **2026-12-07** [CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027 - CoreWeave](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORDBqTXZ6ZWEwanNZMjhQWDlaUzFEdE1XMXE4Q2RSbXVaa0FoMWp3UWs2NE44VnJxTGpMdkZXY2YwQXptUk80X0h4ZHVSYTN2WVZETE1sQWMwYVl2U3FqQmR1c0k4ZERybmlkejNoQ0xjb1RzLW9weEluVEIxM0RWcG5DTUZuUnE1VlR3R1RSUzZFY2l0T2p4MlRYcEpGandHUF9iLWdlWmFGdw?oc=5) - CoreWeave - continues: CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027 - Business Wir
+
+_21 lead(s) from earlier runs are still awaiting review (kept in candidates.json for up to 60 days)._
 
 ## Source health (fetched / new / note)
-- EDGAR filings: CoreWeave: 0 / 0
+- EDGAR filings: CoreWeave: 1 / 1
 - EDGAR filings: Nebius: 0 / 0
 - EDGAR filings: IREN: 0 / 0
-- EDGAR filings: Applied Digital: 1 / 0
+- EDGAR filings: Applied Digital: 1 / 1
 - EDGAR filings: TeraWulf: 0 / 0
 - EDGAR filings: Cipher: 0 / 0
-- EDGAR filings: Core Scientific: 1 / 0
-- EDGAR filings: Hut 8: 1 / 1
+- EDGAR filings: Core Scientific: 0 / 0
+- EDGAR filings: Hut 8: 1 / 0
 - EDGAR filings: Galaxy Digital: 0 / 0
 - EDGAR filings: WhiteFiber: 0 / 0
 - EDGAR filings: Bit Digital: 0 / 0
-- EDGAR filings: Sharon AI: 1 / 0
-- EDGAR filings: Nvidia: 0 / 0
+- EDGAR filings: Sharon AI: 0 / 0
+- EDGAR filings: Nvidia: 1 / 1
 - EDGAR filings: Nscale: 0 / 0
-- EDGAR filings: SpaceX: 1 / 1
-- EDGAR: "GPU" "collateral": 37 / -
-- EDGAR: "GPU-backed": 5 / -
-- EDGAR: "GPU financing": 3 / -
+- EDGAR filings: SpaceX: 1 / 0
+- EDGAR: "GPU" "collateral": 34 / -
+- EDGAR: "GPU-backed": 1 / -
+- EDGAR: "GPU financing": 0 / -
 - EDGAR: "GPU loan": 0 / -
 - EDGAR: "GPU equipment financing": 0 / -
-- EDGAR: "delayed draw term loan" "GPU": 4 / -
-- EDGAR filings \(after form filter, one per filing\): 16 / 6
-- EDGAR nearby-words check \(checked / kept\): 8 / 0 / 8 dropped, 0 kept unchecked
+- EDGAR: "delayed draw term loan" "GPU": 3 / -
+- EDGAR filings \(after form filter, one per filing\): 14 / 0
+- EDGAR nearby-words check \(checked / kept\): 11 / 0 / 11 dropped, 0 kept unchecked
 - https://nvidianews.nvidia.com/releases.xml: 20 / 0
 - https://news.google.com/rss/search?q=GPU+financing+site%3Aprnewswire.com+OR+site%3Abusines: 60 / 1
 - https://news.google.com/rss/search?q=GPU-backed+OR+%22secured+by+GPUs%22+site%3Aprnewswire: 26 / 0
 - https://news.google.com/rss/search?q=GPU+OR+%22AI+infrastructure%22+OR+%22data+center%22+r: 60 / 1
 - https://www.ft.com/markets?format=rss: 25 / 0
-- https://www.ft.com/technology?format=rss: 25 / 0
-- https://news.google.com/rss/search?q=%22GPU-backed%22+loan+OR+securitization&hl=en-US&gl=U: 60 / 9
-- https://news.google.com/rss/search?q=%22chip-backed%22+debt+OR+lease&hl=en-US&gl=US&ceid=U: 48 / 5
-- https://news.google.com/rss/search?q=Nvidia+SPV+lease+financing&hl=en-US&gl=US&ceid=US%3Ae: 55 / 2
+- https://www.ft.com/technology?format=rss: 25 / 1
+- https://news.google.com/rss/search?q=%22GPU-backed%22+loan+OR+securitization&hl=en-US&gl=U: 60 / 4
+- https://news.google.com/rss/search?q=%22chip-backed%22+debt+OR+lease&hl=en-US&gl=US&ceid=U: 48 / 19
+- https://news.google.com/rss/search?q=Nvidia+SPV+lease+financing&hl=en-US&gl=US&ceid=US%3Ae: 46 / 0
 - https://news.google.com/rss/search?q=GPU+collateral+lending&hl=en-US&gl=US&ceid=US%3Aen: 60 / 1
 - https://news.google.com/rss/search?q=neocloud+debt+GPU&hl=en-US&gl=US&ceid=US%3Aen: 60 / 0
-- https://news.google.com/rss/search?q=CoreWeave+OR+Lambda+OR+Crusoe+OR+Fluidstack+OR+Nscale: 60 / 18
+- https://news.google.com/rss/search?q=CoreWeave+OR+Lambda+OR+Crusoe+OR+Fluidstack+OR+Nscale: 60 / 25
 - https://news.google.com/rss/search?q=GPU+lender+default+OR+seized+OR+restructuring&hl=en-U: 60 / 0
-- https://news.google.com/rss/search?q=%22delayed+draw+term+loan%22+GPU+OR+%22AI+infrastruct: 50 / 0
+- https://news.google.com/rss/search?q=%22delayed+draw+term+loan%22+GPU+OR+%22AI+infrastruct: 54 / 1
 - https://news.google.com/rss/search?q=%22GPU-backed%22+loan+OR+securitization&hl=en-IN&gl=I: 60 / 1
-- https://news.google.com/rss/search?q=%22chip-backed%22+debt+OR+lease&hl=en-IN&gl=IN&ceid=I: 48 / 0
-- https://news.google.com/rss/search?q=Nvidia+SPV+lease+financing&hl=en-IN&gl=IN&ceid=IN%3Ae: 48 / 0
+- https://news.google.com/rss/search?q=%22chip-backed%22+debt+OR+lease&hl=en-IN&gl=IN&ceid=I: 49 / 0
+- https://news.google.com/rss/search?q=Nvidia+SPV+lease+financing&hl=en-IN&gl=IN&ceid=IN%3Ae: 45 / 0
 - https://news.google.com/rss/search?q=GPU+collateral+lending&hl=en-IN&gl=IN&ceid=IN%3Aen: 60 / 0
 - https://news.google.com/rss/search?q=neocloud+debt+GPU&hl=en-IN&gl=IN&ceid=IN%3Aen: 60 / 0
-- https://news.google.com/rss/search?q=CoreWeave+OR+Lambda+OR+Crusoe+OR+Fluidstack+OR+Nscale: 60 / 5
+- https://news.google.com/rss/search?q=CoreWeave+OR+Lambda+OR+Crusoe+OR+Fluidstack+OR+Nscale: 60 / 6
 - https://news.google.com/rss/search?q=GPU+lender+default+OR+seized+OR+restructuring&hl=en-I: 60 / 0
-- https://news.google.com/rss/search?q=%22delayed+draw+term+loan%22+GPU+OR+%22AI+infrastruct: 50 / 0
+- https://news.google.com/rss/search?q=%22delayed+draw+term+loan%22+GPU+OR+%22AI+infrastruct: 56 / 0

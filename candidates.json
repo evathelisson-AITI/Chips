@@ -1,6 +1,615 @@
 [
   {
     "_tier": 1,
+    "_summary": "EDGAR filing list",
+    "date": "2026-12-09",
+    "name": "NVIDIA CORP - 10-Q (periodic report: check the debt note) - full text matches \"GPU\" \"collateral\"",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "SEC EDGAR, 2026-12-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+    "outlet": "sec.gov",
+    "_edgar": "issuer"
+  },
+  {
+    "_tier": 1,
+    "_summary": "Soluna and Applied Digital Close Dorothy 3 Joint Venture; ChronoScale Signs $1 Billion+ Lease for 52 MW+ AI Data Center PR Newswire",
+    "date": "2026-12-11",
+    "name": "Soluna and Applied Digital Close Dorothy 3 Joint Venture; ChronoScale Signs $1 Billion+ Lease for 52 MW+ AI Data Center - PR Newswire",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"GPU financing site:prnewswire.com OR site:businesswire.com OR site:globenewswire.com\" - Google News, 2026-12-11",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSTJJczBkeXFWN015TVdUTDZQeFNvcHNRV3o5U25fYmFHZERqbE9kaGNlNFU4OHhFVE1KRjdIek5oeG96MUFobkpNcVRJb3VGcGlFRDcweFB5NXNPRkY2SzFtd1BDQlZnUS16Sk1mYk10Q1JBODE5am1SZjNCV2NwVUxYZEhjZzVMZWJPWnd6bXVIV1dZal93RG1JQ1M4RTBRVi1jN1hPcEJYbjA3OGZrdGFZUlZPWFlwOUpPQTdFVFFKRVdvMUk1bVNhNWFZTUVCODZYSGhzYXVMWFA1dmQwb2J4aVZWa284dllKSlktckxjM1BJTE56My1zNXRFdDRv?oc=5",
+    "outlet": "PR Newswire"
+  },
+  {
+    "_tier": 1,
+    "_summary": "EDGAR filing list",
+    "date": "2026-12-14",
+    "name": "CoreWeave, Inc. - 8-K (1.01 material agreement, 2.03 new financial obligation) - full text matches \"GPU\" \"collateral\" + \"delayed draw term loan\" \"GPU\"",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "SEC EDGAR, 2026-12-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/0001769628-26-000496-index.htm",
+    "outlet": "sec.gov",
+    "_edgar": "issuer"
+  },
+  {
+    "_tier": 1,
+    "_summary": "EDGAR filing list",
+    "date": "2026-12-14",
+    "name": "Applied Digital Corp. - 8-K (1.01 material agreement, 2.03 new financial obligation)",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "SEC EDGAR, 2026-12-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/0001493152-26-056589-index.htm",
+    "outlet": "sec.gov",
+    "_edgar": "issuer"
+  },
+  {
+    "_tier": 1,
+    "_summary": "Fitch Rates CoreWeave Financing DDTL IV-V, LLC's Senior Secured Term Loan at 'A-' ; Stable Outlook Fitch Ratings",
+    "date": "2026-12-14",
+    "name": "Fitch Rates CoreWeave Financing DDTL IV-V, LLC's Senior Secured Term Loan at 'A-' ; Stable Outlook - Fitch Ratings",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"GPU OR \"AI infrastructure\" OR \"data center\" rating site:moodys.com OR site:spglobal.com OR site:fitchratings.com OR site:kbra.com OR site:dbrsmorningstar.com\" - Google News, 2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVV9mSEozTk9wVVZpWVAyWldGNkhSeG96YmNXZnhFa3lfTDRsM2t6amg0eDE2alprcHVJRFRwa2s2ZkwyNVk4bVVjWkowWV94dzNvUkJkbDZ6UURzY2JkdHAwMlprX1RwZm9DLVU4Y0ViWDFnMEhYNHNram9kZHhVTnlRdjRVa0phanhpM3dFdWI5LWFyV1ZFWFB2TXBmb2RGUGFHOXFDMXpQTUZELVRia3RRc3VUb08tRFdWQS1xb2hUZkJMZ2N3YmZpVUY5UXNwVl81NzF4TDlQVmxla0J0Yi1JWWktYXZOVl9tdkRnWGpVUnc1LWJuQ2d6VjF0QXc?oc=5",
+    "outlet": "Fitch Ratings",
+    "sources": [
+      {
+        "outlet": "marketscreener.com",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeEtTY2hMd0I2ZzdDZXQzQUN4UlpXNlcwRElPOHdwZ0xkS2RvdTFabC1Zd3FNLTE5WjY1VHFhbV94bkhiQTBQdmhxRHdIazliYnVFVkZjZFBjam9JOXMwRWlkRTlzRW9HYWNhaThEZzI0TmlBcFNrLVBXZmNuYjlRbjJCSVZwUUFIVnFtbGFKWnZjcXNpYnhnNGpsX2diTzBsY1dLVW5TeTgtV1FOZmFITzJIY3lORFJRaVpxRFlaQ3QwT0lEc25JVlF3MmNtRUw0NklyYW5qOEJBSElDUndYcVFvd1hSemM?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave closes a $4.3 billion investment-grade financing facility backed by a long-term contract with an investment-grade customer"
+      },
+      {
+        "outlet": "GuruFocus",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQajAyb3BnTWV5eXdmNS1PWlhTdlFuNVZJcERGTkt4M0dKUWhMUThJQzRNdEp6dkZGOE0xSUNpZzZzcVVVQnFiSmVTVkhROHlBTUNWaC1YMVBHMFVHUXJ5UGJfc2JtRF9oT184OXZKWjQ3djhSQVB1REx4d2tTc3MyZFlscHNzS21hVUF1UzgxYWc4bGprZGlWWlBlVmdQQ1pLaE5uYS1tdzZxaVI3?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave (CRWV) Closes $4.3B Loan at 7.4% Implied Yield, Cutting Debt Costs"
+      },
+      {
+        "outlet": "GuruFocus",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZU83UkxLLUlYQTRjdXRlc1Z6Y3h1WTc1dkZEUFF1d0h5NS04UzR3ekd6RDdjYnE5UXBRSjU1TmoxMGVTaWNrcV9XUUtLR0p0ZkdjREwxRWNub0hGSThwbmxpdjB6anVXWFdIZ1FPbElZVXM2WWRDVjhpemp1ejhVcHB4VV9qaE9nMWxtanlMVklMdnM0UVBmZG53cWJHcEFob0pVMUlqbjduUQ?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave (CRWV) Secures $4.3B Investment-Grade Loan at 7.4% Implied Yield"
+      },
+      {
+        "outlet": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRTdGTm5xUnpXNENKaTNwS04xVE5YVUdOS3FVNGY5WlZHVS1aQ1gxcEFLbmJIMGpha3BzbnlUaFkxSFB1b0V0UjJ6U015MlYyekVQY1J5V1U3Qk5zb0VuNlYzR0hYN1BDSUVrUkZWRkhqOWp0T2JPY3gtMHYxQ0RLUjhWa19EMld5S0RtWmczQQ?oc=5",
+        "date": "2026-12-15",
+        "title": "Fitch rates CoreWeave’s $4.347 billion term loan A-"
+      }
+    ],
+    "_followup_of": {
+      "date": "2026-12-01",
+      "name": "Fitch Expects to Rate CoreWeave Financing DDTL IV-V, LLC's Senior Secured Term Loan at 'A-(EXP)' - Fitch Ratings",
+      "id": "d15ce93d951"
+    }
+  },
+  {
+    "_tier": 2,
+    "_summary": "CoreWeave prices $4.3 billion GPU-backed loan to fund AI expansion Investing.com Nigeria",
+    "date": "2026-12-06",
+    "name": "CoreWeave prices $4.3 billion GPU-backed loan to fund AI expansion - Investing.com Nigeria",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"GPU-backed\" loan OR securitization\" - Google News, 2026-12-06",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcVh5UHN3Z2xldzh1ZFFmbXItdU51UGo0TWVydjJLSW9rVUgwZV8yQnZ2YU13TlVkQU1qT2taeTlfYm9ZQ2Q1Zkh1TnFzSGV3QlBTRkh6dkNleVdra1hLQjlTOGR5TFlkeUtURTZLR3V5SWVCRFdlOWl5QmxpQWszc0EwS1NkRjNVTDBuZUdQcXFXNVVIR2J0YjNub0pGVkV4cnhkOTBhT3VraGg2cHF5aUxhWWk?oc=5",
+    "outlet": "Investing.com Nigeria",
+    "sources": [
+      {
+        "outlet": "Investing.com UK",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ0ZJaldJYmFMaVoyV2piMGZTcXRNdjVJR0xWRmJYbGJrbGprVWd5ZlczVXo0U3lDNzFNU3B5SzgxNDdwX0Z2OGJiR2ktOERSNk1tc2s4eGhZQ1BnUGVBNUwwZVBSa0N2MWdWeVA5VnVOdVRMajl5cjFFRGxGeGdGSEZjWHB1OV9wZURDV2dJX29qQ3Y4bHJ1RjZsUlB4ZDIxbk1EQVpDa3c2Ymk0aHFKMnp4NG8?oc=5",
+        "date": "2026-12-06",
+        "title": "CoreWeave prices $4.3 billion GPU-backed loan to fund AI expansion"
+      },
+      {
+        "outlet": "Investing.com India",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOHNYb1VJOXBCQzdVbV9PZTBIVXczNzZ4bm1rSmpnNExrcG5oQXBGYjczRXRBS3lOZjdMdFVmZkxyeXZBMjViUnhVd2NhbTg4SDNKOWxDZDhSOEk1UGw3cnNmdVIwR2NKOGFwRFlIRU1ZdVpsUEFtZ0xodmh6ZE90Z1dMNzlBanZINDFIdkRodU94S1lVX2pMbFhkZ0Rpamt5SHE0eWF1WXNzYTBTUUQtRzNFU1g?oc=5",
+        "date": "2026-12-06",
+        "title": "CoreWeave prices $4.3 billion GPU-backed loan to fund AI expansion"
+      },
+      {
+        "outlet": "ROI-NJ",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM2cwVDhMcWVLQ3BFb1FYRjdwb0l0VzM3UTI2aXJqUGViUWZaUURubk0zWGpwVzhnMjVFbENrVXplNEZzQ0kwWkwyN084VWN2LWVoZm5RSkZndjJSUXZwZEhVWE41QzI3QmpUNFRSZGxuQVFzSkRzdnNteEYyNnE1OHdmLWU5dWpOMEZTdlBOVjkwaDQ5c3paSE5Udk92MFptZkZCajRGNmVMeUduNlY3b3E3SEQ4MFJMNmxMLQ?oc=5",
+        "date": "2026-12-14",
+        "title": "Riding customer demand, CoreWeave closes $4.3B investment-grade financing facility"
+      },
+      {
+        "outlet": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPamlyTDhUS1UzLXpVX250Q2NmUGJoS0djcEYxazhSSzhaamdibFBZSV9vaDlxWEg4b2ZaakV2cjhHb0g4aHJ5VFFlSGZsQy10OS1lcmY1REYwaVhmRXJVWWhUOU1fcG5kcjlFQTVHSUhjdG9TSkgxeFhyQ25hMWN3LUR3aUlOM2FxNHUzWF8xODFDdDM5YUljLUxHd3dnUQ?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave Secures $4.3B Investment-Grade Loan To Expand AI Infrastructure — Aims To Further Lower Debt Costs"
+      },
+      {
+        "outlet": "Finviz",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSGtvSFh4V2k0N0ZVRm00WHZ4NzVSQjN1WElNYTJsX2d1el9BX2lRS010ekU0SGhRTVF2ekEtdnBxWi1IX0RzSEM4TnMxbDU4NFVOd19Mdk1UR2ZLNWNpUWN1QnRlVkFfVXdpeHFQcXhGZUE2MXhHTEE4a1VVY2NHT2Y3bUJuOVZmanEyT2lPSzFGOF8wWkNPSHcxT0VhSUlrVkMwb1l0UjZsN1NDSXVXT3YtMS16WEU2SXpGRGVjajQ1bkNhMGNzZlN2SUtBN1NSY0tHekpsOTNQS3V3eGxkU3J2TzNhWDF2ZDNSdDRJSUxIUF9NMXJYeA?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave Closes $4.3 Billion Investment-Grade Financing Facility, Further Capitalizing on the Strength of its Contracted Customer Demand"
+      },
+      {
+        "outlet": "Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObXUxZEpnV20zeXZpeVFLWFdrQWVCaGc2VkhKTXBRMEN3VjhueUduenUzN3JKUlhwMVNaRE5abExEZk1peG9SZ0FEYVZ3RzdRWnRsWHVUZjFiUzZ3aGVkZTZyYWdsUXJCRmNWV2t6MVpmajRSV0hOLUFENmRRREt1OHdISWdhNVltVHNCcjV5WFdLZzVpVmtUaXBR?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave Closes $4.3B Delayed-Draw Term Loan to Expand AI Infrastructure"
+      },
+      {
+        "outlet": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRVVpV0FfajdkMlRSbnZKblktQ3NWcnZyZWhYM0F6Q3NIa19JdVc5S2FRX3dNWlhSQjlXeExQTnVEMDNLckw2ZVBBbFZTZTFMMU1SdUVrdnlNSzc0dnM5THRrMEphbzNwQVl5Zjdsekw1Z2xDdmg0OGh5N0xSRTc4bmpUTW9QVTcxR0d5MWRMcEJtYy1yalJjRzhRZER1blZWZklUR1U4enlxZ2RqaWlQbTg2OHZROTFNZ1BQdk9fS01RUQ?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave Rises 4% on Investment-Grade $4.3 Billion Loan: “A Clear Sign of the Confidence Lenders Have”"
+      },
+      {
+        "outlet": "citybiz",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcHlKOThRcmhGc19vVmpQOUtBVjUyalZYbFBZWTQ1Zy1Fb0R0YS1BdUVUNnBiZTVSYmRIUGJyV0E3Y0RyOEY2VWw4Ukc4T3ZNZFZNSVJiZmdubTlCelowYWVfaXhJNy04akkwQVdrR0xWQUVPUzE0Um1rNjZMZW5fUGU2LWc1ZWhSSFZrcTg5ZFJiOWJuakVLekNrVlZGeEF4bm1ubHZSWVo4dk16RndKWnJ2TzlqWGJxc2pRRVB2Q3luYnNHNlRKTm91cw?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave Closes $4.3 Billion Investment-Grade Financing Facility to Expand AI Infrastructure"
+      },
+      {
+        "outlet": "Howl.Link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBQbVJzZjd5Sklob2lEUjdkNVF3aVhtVXQ1eXlteEhoMTZGcmFkLWJhLUZ3c2JramNtMGU4?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave Closes $4.3B Loan Rated A- | 7.4% Yield On Facility Debt"
+      },
+      {
+        "outlet": "StreetInsider",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYWFPOWtCTjhrZFUxRnVnRWtuYWp3MEthZi1qdHBGZUVobmZaQlFYTlcyaDdFaTBhNTVud05xREJ5MTI3QWhyZ1g4ODZpSlhEcjNzdUFTTm9XU1U5UGhjeFRNU19uSFcyR1Z2ZW95d2ZsSE9jNlRJdFVmZHQ3X2JtLUQ5aWg2U3NSNndYZTdsR25ROVZoOXNDWS1ZZEVsS1RzWmJxZUp0VHBGdFpkLXdzdDk2bzNWTi1VSmxqc0xYYVBDTmI5?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave closes $4.3 billion investment-grade financing facility"
+      },
+      {
+        "outlet": "marketscreener.com",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWXpKcl9aWUg5RDBfMk0xVmd3REY0NUdSbmtxOVZ1RUxyUkFUX0dKSER0eHlIRXRCeHNGTDM0cUhQYlJzeU92dXUzZEMtRGMyekZRbGRNMVhGcEdQVTVHaEdHQmVPdkd2ZFFKQnR1VHpDcGgxSHZnLTBNZEFqZlV2RGZJU2ctcFJuU2Vwd1ZGT18tSWFjTDNKMXZLQWVzcm5jcWJPVV8xU04zQV9hMVhqV2hXLVA0Y08zZDBINU5peUxmZ2sxdEhZX3Z4OGpWd1RLMUY1YUlTN2VpTXNMd3FFeXR0Zw?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave, Inc. Closes $4,300 Million Investment-Grade Financing Facility, Further Capitalizing on the Strength of Its Contracted Customer Demand"
+      },
+      {
+        "outlet": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU3NNY1dnY21zX1pkcllCWlN3aDdhdzJkYmZlSFI5S1g1YjcwNGRzMnVJUnJBaXJ2Vi1XSGVvYTM3WUgtb0NEYWtxZEVKX1dhd2MwVzZYY21HazJkMTJWQmxteTZISWRfZG5Lck0zM180YUJxaGZrX29uMXlEYUZ0WWlJdG5Lc0NQOWwxM2w0MFV6YW5sNDk1V0Ftb2diSVVuM2dha2pFdVc5bHhMN0lIaXQwRENaUkN4SWJJ?oc=5",
+        "date": "2026-12-14",
+        "title": "Nebius Rises 2% as CoreWeave’s “Investment-Grade” $4.3 Billion Loan Eases Neocloud Financing Fears"
+      },
+      {
+        "outlet": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd3NiQmYwR1A5NElhV1MzX0J5TnJpMUh3Zk80WnVsTUJkNHdMWHBJMkZtZk9CeGZWTjRJZDk5cFpwc0VIUTI1NG85YVNSaXlCZEFaRjVlUmoxQUZUdGRyVUY4LTFTTlp3ZktBcTZuMUt3bHFZUVpEbmt0bHVYSUwzbHJkTk5JX2ZNcVpKM2ZyRThkZzJRWlpNcUFDZWtmOFo3VUYyLVZ6dGhDWDVfNGpJa2YzTjFXb2FjMjYySlprZ1FtMHlodnRnZnpfNGZJSGlPenlodXZIYTBnUQ?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave Secures $4.347 Billion Delayed-Draw Loan Facility for Customer Contract"
+      },
+      {
+        "outlet": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNF9Kd25kbmN2NEhURXhZejlmN1BBQk9XZERzY3d5dHdoMm5sTjhrLVVGQmdScnhqWU5Eb1p3TWFsWDAxTDAxOGh5T1pCWTZuTnZrMHFpcF9neHFRWDZYTmQxZm9LUFRDY3JBa28yTDl5bmx6blhUYXYyX01oVmJDVHQ5MVU4bUhOcWcwU1paR3NHTjNRYVdTbmw2UXJoYWtMd0hUR3k2TGRpN0Q4TmZCMXdySWZRcTZyNkdhWA?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave closes $4.3B investment-grade financing facility"
+      },
+      {
+        "outlet": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON2JMQWxCZ0hVTmdzczRXTlkxcE0tdkVPMmVmRkpNU2NzbmJvUzFKd2ZtZkUxa25wdjBWX00zS2xtRlRiQTRnWlRNalZpdktQdWdsanNGNUszT1FLTVktXzk3a0ZILTFvTU1zNXFsSGdNbXI4dnpEQ1p3R3U3Q3l5emFLMmcxUkg3SlZHVVZnMHdyWkl2dE9CWGhId0tZWVQzVW9HVGlsT3E4UUxYeVhRd0duOFhtaEdtTVE?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave (CRWV) Closes $4.3B Facility at 7.4% Implied Yield"
+      },
+      {
+        "outlet": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUFM5clUxOWxlY05yNVpZUmlkaXVaS2hCcFNMNEdYMk4yS3lLeWR2UUMtUV92ZmlPUk42TmUyRzJ6NXNqUkNScnpaT0VBYkFzYjVoakV1THdNRTRBdlNFc0F6YnVHNlZScXJDbEJwZVJCX2tiNmpqekh1M0loRTFYYnJCUHRhb0kyYktFVEpSR3pUblFlMkl2bVBMQUQ3cjRQcFliZUFOU25XOWxwVTUyRWJTaFFLVEoxT3VaOS1vaUdDMHAzMWEzQWo4RUMyX28?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave closes $4.3 billion investment-grade financing facility"
+      },
+      {
+        "outlet": "MLQ.ai",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM05JZENTSHo4YW82M3d3Uk90RVdqWHh4c3pkZlJ5M0Q1Z0ltN3JvbjdTUnhyT19XNmE0TXREWEpVSFRKS2pRRzNVNzl0WXZ5QTd2Z05tMm5DZnZBXzZFbWxLNmlwcVV4b2NxQi1kak9OZUdCYVNDY1NGanZQN0tSSlM0ZnVGMnZIcWlmTjNEaDktVWZSX21OVGpZNUwzaFRGMkt3bGNMbmxmekxxOWxIQllWWXBUTU9L?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave signs $4.35 billion credit facility to fund GPU cluster buildout"
+      },
+      {
+        "outlet": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25idUNZcDlfUENQTTFtTjAwV0Z1Q0FRUS1UcExScFlNWVRuc3U2dE54M2VsZlZkNDI1MDRoMFhzNkhRYnBGNW9WSVREd01GYS1IM1VSQS1pcEVYMmlET0lpOG9rZTlNNVVSeGRTUWxtNEhzVklvYlNRMUVsMFdDM2lGS3N6dmtiY0tDdjlUWU9GTnFpbFIxU1R5aTIzT3RqNkpWdmt2cVJEMURoNjY5VXBFN1hjLXhwMm0zM21B?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave Secures $4.3 Billion Financing Deal for AI Expansion"
+      },
+      {
+        "outlet": "Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM3djVE9UcThnbk5ma3FJeVowOGlvM2pIZ1d3UEx3WGNWaW5GdVhQOTctYWNkakFDUVhvS3BLdHI3ZHpOLVZlbndZQy13YWR6LVpZellIUk82QU9pYl9xeTNQenlXT2FFX3M1b2VRWjBPSmlVMXNMcmRGaDZULUowNVlRZFVhRWtFTzRaVmZ2R2xZX2R1VzBn?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave enters $4.4B term loan facility for capital expenditures"
+      },
+      {
+        "outlet": "www.marketscreener.com",
+        "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPVllZM1ZFaGlRZE9tQXBDMXJ2TG14azVoZUQtdnJOUFFoNlVXQmVzQjBJcHAwWktPUXNaWlNUbHY2VlRLTk5reWFwYWFTamlZUHMybXptYTNuX3N0eUEzNHp6TnpyZFhncDlrSWNBV2JqQnMxMVFlMGxXdzFzajVqVzRIOGZqNGFEUmNOSmFaeHhibTE2VFNldEFzaWh1Q25vb0xVYUNhTUVGbjVqMWxpMWhDN0FpeFoyMmFKSkZObDBLU1gxbWZET2ZLM1FWZmhJUElOa3kxTVVrVGFTRUh4a1ZQazAtWDVjOU5aQU5tOVFmWGtZUjk5SXh4bEl3dmhRenIwQ015eGcwakV3empidGgzQ183Q1ZPQ1lybHkxU0plbFFESlVYbDNUVjdRcUN5OUk0OVRhNTF4Zi1ncVRDREFiT3Y2NUkzTVJyUkhhNnpJMzVTZzJ2WURHZw?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave closes a $4.3 billion investment-grade financing facility backed by a long-term contract with an investment-grade customer"
+      },
+      {
+        "outlet": "TipRanks",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRjhxSTFqSVZFZVc1WUhJUGhBRkNUekZiUEtCUFBScTlIOU9ySEFQdjFSN2VRYVYyRFFHQllhXzFJeWlGNHNSZHBWOTgxWVB4LU1DeWtma3FvZzRCTzcxSVp1WEJPRGMyYzQyUjJuRXotSlNTU3Q5UVJzUlloUDZqc1VtSnp4SkRKbXM5YUFZS1pLdGM5WnY5aWNhejV5eUNPMEpBNXBlaWlHUzM0dkFKUlZRR05uQnhhc1Qyb2tOQndZMWdrSEpyQWVfaV9sa2JaLXQwWk1Kelp6RWZ5TnRfUHd1QkdtZWxhWHhLUkY1VQ?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave Closes $4.3 Billion Investment-Grade Financing Facility"
+      },
+      {
+        "outlet": "TipRanks",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2RyTHBNam92QnRfRzU0cWE3RS13eWQ1RnZLZ3hKOHQwQWJKeGtkczZPQTB4Z2llblEzYUpyZmNWbnpZek4xVjdXUndfX1NSd2ZselI5VDllZFVjYTRyZzFhRzlvT3N6RTRXZUp6Q3B4YU5SYVhYb2RSTlFsOGh4MVpJMG5ZTGM4MDMtb3ZFSHk0QVc3Sk5CZmtjY05qYXl6ZkJtWFkxRWVJRUxY?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave’s New $4.3B Debt Deal Shows How Much Its Borrowing Costs Have Improved"
+      },
+      {
+        "outlet": "Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb25PNWNlckJxakU2QkR1ZGJzOG5SNlI2bndsWERHOUNyZExPYW5HNkFESzB3UkI4b3ZsLUNrR2l3OVprWDd3OFFLY0Rfc0M0bm8wMnpGenhxU0JMSi1TZTRoTktuUUI4emZPWnQ4dkw5UE0wRFIxdlNBYXZXb21QMlBlY0cwSnM?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave secures $4.3B loan maturing in December 2032"
+      },
+      {
+        "outlet": "Pulse 2.0",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUhQN2tBUmZhcHFtblR4V0lYMDZ2eXpyTWdYbE1raGdIdEYzcW02WHZITzRiUE5VbDdRRGxTTVZOcjgtaU9YUVVMd2JLN0NaYk9HakRfc0N1dVdIUDJyWEx5S2pGa3E2WDlUdnF6OTY0NFBaY0MtMWNZZzBrN1BoUW9NS0JEcElkSmp6RzVLZzAzekxvb05pWjE5bVBzMF85T2g0VTNEUjNXcVJXRnhrMzh1bFVBNXpmVGc?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave Closes $4.3 Billion Investment-Grade Financing Facility To Expand AI Cloud Infrastructure"
+      },
+      {
+        "outlet": "Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWk05M28ydGV4UlkxTFlaQTVUWnJvVTFXNEFIOThUUXk2SWRTbkR5QV9paW5GLW5uZjdRdTYzX1EwYTZ3YmJwaUNtbllyZWR5amdnMnFfMDQ1QkEya3dnc0FkSGpEX2dsd2tQbndlelkzRzlwczgwMGFoY1paSFJZT01IZGZRZUJ2V3ZHQWt5bTdnRU1iSHBPTl9jUmw?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave secures $4.3B financing facility amid strong customer demand"
+      },
+      {
+        "outlet": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPa1paVmRTaUJkaElzNGhUVUhIaDhTenRTbjJ2bHVTWlVBU2ZwbS1iazN0RkJ2bXZPWlMxYzVza0Naa2Vqd0pidDFGSEJCRTgyWnFMdG9od1hzV3lJMTVJYW5Sc3JocHc2eU1IUHF5N283bmJKNUppeVZfeDhzeHQ1TE9iWF92U3hUZkdkZFh3eEpRN1hVUjluYjFvRUFnQlU3eVJ4UlRLc002bkc1Qld0UU5rN2Q5WWN0TnY4dzk4TFBfcUpmSXRRdTBQNnhqOHBOS3BoWFIzdFk3NTZWMGE1d05fMWxMdGZSVVdTTXRuTDM1MThaZEtUMnN3?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave Secures $4.3B Investment-Grade Loan To Expand AI Infrastructure — Aims To Further Lower Debt Costs"
+      },
+      {
+        "outlet": "www.tokenpost.com",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50UWU1LUdvLUJLRFlud2Qxc2lWb29MR3BIMnRlNmVSS0s2SXVrZWtBa2V3a0JIeWZ6RExpTUhlc2lrQmxGUjdSSEJwXzNQSHZWSTZiZC0wQXk?oc=5",
+        "date": "2026-12-14",
+        "title": "CoreWeave Secures $4.3 Billion Investment-Grade Financing Facility"
+      }
+    ]
+  },
+  {
+    "_tier": 2,
+    "_summary": "CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027 CoreWeave",
+    "date": "2026-12-07",
+    "name": "CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027 - CoreWeave",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORDBqTXZ6ZWEwanNZMjhQWDlaUzFEdE1XMXE4Q2RSbXVaa0FoMWp3UWs2NE44VnJxTGpMdkZXY2YwQXptUk80X0h4ZHVSYTN2WVZETE1sQWMwYVl2U3FqQmR1c0k4ZERybmlkejNoQ0xjb1RzLW9weEluVEIxM0RWcG5DTUZuUnE1VlR3R1RSUzZFY2l0T2p4MlRYcEpGandHUF9iLWdlWmFGdw?oc=5",
+    "outlet": "CoreWeave",
+    "_followup_of": {
+      "date": "2026-12-07",
+      "name": "CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027 - Business Wire",
+      "id": "d74b3390578"
+    }
+  },
+  {
+    "_tier": 2,
+    "_summary": "Apollo CEO says chip-backed SpaceX loans beat bonds on returns and safety Crypto Briefing",
+    "date": "2026-12-09",
+    "name": "Apollo CEO says chip-backed SpaceX loans beat bonds on returns and safety - Crypto Briefing",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-09",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtMzBLUVQ4TW53N1YzaTNiakh0QWNHNm12V3pYeXZsd2NyTDZlc2RCbm5YNjJ1cm5jeGpTRGxPckMtanVnckZmTnpLQUt1aF9FQUZFT1JzSEZmQ1dLUVQxcnB2bGp5Mnd1SzBIQW5LYURDUVpGOF9Ubw?oc=5",
+    "outlet": "Crypto Briefing"
+  },
+  {
+    "_tier": 2,
+    "_summary": "Rate Relief | CoreWeave’s Meta-Backed Loan and the NAV Cushion Enverus",
+    "date": "2026-12-10",
+    "name": "Rate Relief | CoreWeave’s Meta-Backed Loan and the NAV Cushion - Enverus",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"GPU-backed\" loan OR securitization\" - Google News, 2026-12-10",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSF95UFc3QTNINGxKb1BaRk5MOFJlMktTUl9DWnM0Q2JybjkyS2V4MGpOYzN4b21ZLWtMenAtRFJKRGt0S2ZmdW5oWTV3cFlBRVhFaGVnYzI2aVJacHprN1dVV3dKUlFzcGdXTVJWVWZSLUhHUXQtcllDb2Y3YlR5eFJ6S2UxVE55cWZlVkZScWJWUUk?oc=5",
+    "outlet": "Enverus"
+  },
+  {
+    "_tier": 2,
+    "_summary": "GPU-backed debt faces valuation and technology obsolescence risks Beinsure",
+    "date": "2026-12-10",
+    "name": "GPU-backed debt faces valuation and technology obsolescence risks - Beinsure",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"GPU collateral lending\" - Google News, 2026-12-10",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVXpRbDQzczA5cndsYjJCdHNnY2JMQ1E4T0dNb3J1SlVRM2VoWUhvazI2MXVxb2FMcTdSQ1hJY3N1NGVxT0JoZkh3dlRmak85dmpQa2szRmFtdHhoNlhUYVpZUkNCeGpwOEcxdmx3WGdwZzV4NXpoS1BqaUVVUGx6ajl6LUt3dW5wMHZYaDBhRFY5cFl5bzRJ?oc=5",
+    "outlet": "Beinsure"
+  },
+  {
+    "_tier": 2,
+    "_summary": "Musk flags AI financing hurdles, citing Meta’s debt-raising challenges as Nscale pauses data center work TradingView",
+    "date": "2026-12-10",
+    "name": "Musk flags AI financing hurdles, citing Meta’s debt-raising challenges as Nscale pauses data center work - TradingView",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-12-10",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOd05DMU04emFzdGctV0hMb2tyM3VXZ0VhalIwRlRnbGF3UThYWkNWdXFBVmN2dTBJRUVxekVPeGxuRS13U01uejdZeEY3S0d0UERRWTBMN1cycWtfclNQaXA0OTByTzVMUHBPTk5jWXVKS2lTR2dmYUxXYlkxZ0VGWmFINGFRcGwzTERKTU9GTmgxVm1lSm4zNUFQNXhXWWplSXJLNXJVR1YySHpDaXZRSVdDSzl4WDlPb2N0LVd4YWVSRVJIOExsRFpHRHdSdG1BTGt2VTRnTVBGWXY2N1BrMzBNaFMtbmR0Unk0bGhxamUwT2FsUXNJS1NB?oc=5",
+    "outlet": "TradingView"
+  },
+  {
+    "_tier": 2,
+    "_summary": "USD.AI: Compute IQ launches a 100-point model for GPU-backed loans - 11 Dec 2026 TradingView",
+    "date": "2026-12-11",
+    "name": "USD.AI: Compute IQ launches a 100-point model for GPU-backed loans - 11 Dec 2026 - TradingView",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"GPU-backed\" loan OR securitization\" - Google News, 2026-12-11",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUi1nblppZDNPVktrUExWTVdvbDN2eTFVOS15SDFveEJLVUN3RWRWX0JkNUttRDF0QlBNVzlFT3ZFRjZfekYwNXlOTmVIdktTcU9XY0FfRUQzM2VHT0VPNWlqU0FmVUpTTFY5WXVwX1poLTg5QktpQXBfNzNxdE1ZNFc3RmVWSThMdzAyT1UwbWFTeWFBLXRwZ1gwckRoeXZEQ2E5MUNIZ2c4OFVobUJXX0lMMkM3QnM5T1NGem5yRG1sVUt0WFRqRkg3RG9pS1RaWmxPcjUzcEg?oc=5",
+    "outlet": "TradingView"
+  },
+  {
+    "_tier": 2,
+    "_summary": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues Yahoo Finance",
+    "date": "2026-12-11",
+    "name": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues - Yahoo Finance",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-12-11",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQelJuaTc0Z3hscFR0ckxVNWhEU3hKSElEU3J3RW02ZHBvbnBXeDMtNmVCLWlmOW9HUkZOYjludm91QWlUUW80ZWs2M01COFNwUUNiWldCb3JyQm5DWmlhM1NIWTVRNzdLVVBVc0RxQWRoOUtUcDFnNVJic01zeUpnN1Nfcm5YMGVtUEx4eVVTUERqNFVBSG0tc3JuTkY?oc=5",
+    "outlet": "Yahoo Finance"
+  },
+  {
+    "_tier": 2,
+    "_summary": "Chip-backed AI debt passes $200bn as lenders bet GPUs hold their value Startup Fortune",
+    "date": "2026-12-13",
+    "name": "Chip-backed AI debt passes $200bn as lenders bet GPUs hold their value - Startup Fortune",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-13",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMG0tSXR0VU1RZnJxZm5fcGY1Z3pXQUlJOFg2YjdwenUtdU8xLU41VUNBTFRtM0FjY3B3dzJpMlhpT2g5M2pReERMTHM5T21iQ1hBb2E2b2RpNzlSbXZoOHZ2QlFGWVljcnRmWDBJZVNaaHZjRjZmUWlxRk1FeVV4LWlJRTVlVGVONnZkeUlYamItTmR2ZjJMMlRab3dZUQ?oc=5",
+    "outlet": "Startup Fortune"
+  },
+  {
+    "_tier": 2,
+    "_summary": "Chip-Backed AI Debt Tops $200B, FT Says; Half Since October FourWeekMBA",
+    "date": "2026-12-13",
+    "name": "Chip-Backed AI Debt Tops $200B, FT Says; Half Since October - FourWeekMBA",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-13",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVVAxVTRlLXhPbjBoeDVSa3VJSmIya1BLaFdfTGN4S2dSR0FudEl3OU5uQXNCZGhmRjZZODRuZjZBcFhidDUwX3c3NjRVcUFLWEtYYk5qb0liV2wxT3dKeWRNdFl0Q1JFSUMwd1pwc3U0V1ZCc3JHN2JrV0lJcFhIY1RMUmIteUpNU2R4aA?oc=5",
+    "outlet": "FourWeekMBA"
+  },
+  {
+    "_tier": 2,
+    "_summary": "New asset class to outpace data centre debt in coming years but lenders could be exposed to risk of depreciation",
+    "date": "2026-12-14",
+    "name": "Chip-backed AI debt deals surpass $200bn",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "Financial Times, 2026-12-14",
+    "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+    "outlet": "Financial Times",
+    "sources": [
+      {
+        "outlet": "Semafor",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZW8yTUk5ckxkUEpqUmdlN0dSakVENEh6dFlNYUhwUHlvcXdfV2hCVlV0azZOa1BCZUFuNmNqZWdJc0VLNGtLQ1BPX2wtNV9vUmYzR3pLUkVIRU9nbXNXam5KclR0dFcwNFdNZXpsbnVnUS1rMHV4S0VIUmtyczZwWUxZaG5zOUJX?oc=5",
+        "date": "2026-12-14",
+        "title": "Chip-backed debt deals surpass $200B: FT"
+      },
+      {
+        "outlet": "Moneycontrol.com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORzNFalpneWE0XzVXZkM0TkRDS25QaUMzMlV3ZHhYYkI5ZnJHdFdEbkh1N3pRUXA1Skw0MVNqMVZfTHdnbGpha1NvZ0tGVmtpUkxkWUp5M3p6bmpDVnFZdHA4M2NlS2YyQnNNUllfQlc5QUE0ckh5STRKNXY4LXFVblpYZDBQR1hhOHpLWmhaVzBIY2wyN3RBZlpVUTRic01zRksw0gGoAUFVX3lxTE50ZzZGQU5wLVMyWWpLSWFTZVFXdmFERlVYUzRPYnhEdVM3RHRWQ3JXaXowTUNQSUt0NE9CR1B1d0RGdFVPY2gtUWdlZzBTSXNMdkxjY0RCNGdNbm0yMkN6MEFvSVd4aTFNSWgyeTczUVdfa1RBaWVUOWlJT1JEMXlXdWtBSjZWVHBWNUpMSVNXdEVxUF9VXzZLNTVmeENhaTBQb1Jrb2U2dg?oc=5",
+        "date": "2026-12-14",
+        "title": "Chip-backed AI debt deals surpass $200 billion"
+      },
+      {
+        "outlet": "Startup Fortune",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBla1JtQmRpSG9qT2pRelgxQi15ZGFYRHRmTDZFRm0weGd4eFpVT3BRZ1pRblYxZ2N4UkctSzdJbm1oUDRVb0NQd25fcjRwQjZGMjMwSFJTRk5WSlpCeDV3VkdfVy1HLW56VU50eWNBZlJ4OVNMV0g0VGVfenRNUQ?oc=5",
+        "date": "2026-12-14",
+        "title": "AI chip-backed debt surpasses $200 billion"
+      }
+    ]
+  },
+  {
+    "_tier": 2,
+    "_summary": "2027 Will Be the Year of the Chip-Backed Bond WSJ",
+    "date": "2026-12-14",
+    "name": "2027 Will Be the Year of the Chip-Backed Bond - WSJ",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZnNiVzBYQWREM1d6cFJqNHo3RE5DTnVEdk41UndhN3JIRjRWWDRob2d0M3Z0S1RFQ2lFZ09UWFVzN2d3OTAtbmV0d29rYzY1U0gyVy1fWFc0MzJ4VFh5eU8yWXVTVTdwZ0ZFVk1Mdk9yaWdMQ0tTSFdvaFFmQ0VySVNfUHZHX1FoWEl5T3dIQnZkZmVlem9B?oc=5",
+    "outlet": "WSJ"
+  },
+  {
+    "_tier": 2,
+    "_summary": "AI chip debt reaches $232 billion as bitcoin falls below $47,000 CoinDesk",
+    "date": "2026-12-14",
+    "name": "AI chip debt reaches $232 billion as bitcoin falls below $47,000 - CoinDesk",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS2JaeVItdnJ5elkzSVd2WUJBS3h2NmR2aUkwUG5Hek5oN2c4enFUd3BWYmtndDJFLUVrdUc3WkxHd2Q2Sl9JVnlMVFVLSjI1UnVGaE52TXVSM3RJU1JoRGZkSUJRWlpkdkliQUtwMU9NU3FqV0tOTjl3T1Y1am04d2dSWi11YTJZdDlPRDBKeldhQlNyczR2bnp1S0VndmhpaW1yX29OR0h5LUtmOUk0?oc=5",
+    "outlet": "CoinDesk"
+  },
+  {
+    "_tier": 2,
+    "_summary": "AI chip-backed debt hits $232B, nearly all raised in 2026 Dealroom",
+    "date": "2026-12-14",
+    "name": "AI chip-backed debt hits $232B, nearly all raised in 2026 - Dealroom",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTmJwN3p6Q2RScy1mMDR2NTY0XzNEUkRGZnJJcGFOTWE0Y3lpWThpYUhyTVRDVVpkNVVhdUFfNEo3YjhhZ1JlUzUtVVVVVVZwT3BYcExMV0p3ZWxGaElYNS1WQkxjM3BpUG5leURrY2tVOEFuRkZYRnhUNXYxcGVCOGNidGdiaWZpZ1JzSV83OHJlWlE?oc=5",
+    "outlet": "Dealroom"
+  },
+  {
+    "_tier": 2,
+    "_summary": "TradFi News | AI Chip-Backed Debt Reaches $232 Billion as Two Deals Make Up 61% of the Total TradingView",
+    "date": "2026-12-14",
+    "name": "TradFi News | AI Chip-Backed Debt Reaches $232 Billion as Two Deals Make Up 61% of the Total - TradingView",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSFJXeXFXT1I3UGN3NWhrSzBKTFUwRE9hVXJySk5nQlR6ejM5QWs2UE5idXpET2tUNkZOOUdjaVRZaHZLQ0N0MEZzSWVhOTdXY1o1TEgzdW03NW1FUjZWOGJDdVROTE94NG1maUpsSFhNWnFra0Z5TmVBcDFQNmE5SnlzR2VuX19jVkJfOXFmMFlHeEs3MVFGRVoxU1FfcnZYUFZFaDFTekxKVXpTMmF1dFN2Zll3SGFEaDFrN3RJUnpHZnpvSFd5bXZwbnNpeG9FTC1EY3VjaHp5SE5iOUNHSmtWQWN0Zw?oc=5",
+    "outlet": "TradingView"
+  },
+  {
+    "_tier": 2,
+    "_summary": "AI chip-backed debt reaches $232 billion as tech stocks fall PrimeXBT",
+    "date": "2026-12-14",
+    "name": "AI chip-backed debt reaches $232 billion as tech stocks fall - PrimeXBT",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTjYxNmRwYmJEci1DZG9YVFpad1hESjA2SGU0enlzTjlsTWNIMm9ydEk4ZkRTaXc4Zzl1RVRVaFB6cjZtSENhLU5qY0Mxc1REX2FJRnRGbFAtMi04S0hROUpsSEpVa2phUmpRMFFwYmtsVTJWVThVWHR0ZlB5NzFYNm5WQVJiNUhwSThFaXk0NA?oc=5",
+    "outlet": "PrimeXBT",
+    "sources": [
+      {
+        "outlet": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlIzaEY1X3F4SVNLVXktVXhMZDU1N2JFZmVWMkpueHdBVk9TbFhyeURLM1FZTEZtTVdDNnZnenpiOFNJbFRySGZ5Tkw4MjREVDRUTk84aEQwR1NsTFdTd1hPYmd4YjJYTW9sQU0zWDlnV0NHWWpGNmwzZ0p6OUNwU3dmM2RZSWVweks5Mjd1YURXbmlRVzFJUVB0RHdaeEtaYTY3azhlV0lGZ19rRkdfZ3Jmbw?oc=5",
+        "date": "2026-12-14",
+        "title": "AI chip-backed debt reaches $232 billion as refinancing costs rise"
+      },
+      {
+        "outlet": "TOKENPOST",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4NkozVlpVM0VrT1RuRnd4ZlQ0ME5RQ2VjSFBsU0hEWV83cGVybnJCWlBNaWptbU5aQU9aS0VpREhSYVF3NW02dzBtbUlOdWoxS3NsYWhta2k?oc=5",
+        "date": "2026-12-14",
+        "title": "AI Chip-Backed Debt Reaches About $232 Billion in 2026"
+      }
+    ]
+  },
+  {
+    "_tier": 2,
+    "_summary": "AI Chip Debt Hits $232 Billion as Nvidia, Anthropic and SpaceX Fuel a New Credit Market Coinpaper",
+    "date": "2026-12-14",
+    "name": "AI Chip Debt Hits $232 Billion as Nvidia, Anthropic and SpaceX Fuel a New Credit Market - Coinpaper",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1NnRXgzdUQ4SUNFOW5qV1hkeDA5eFl4YWRrWDNzc3pwckROZjhqOExDeG56Qm4zS1VGbTNmM0x2SDgybUJaZmxWVXhDZG5YMVpUQklWMXQ0RXduZzVZRkdlMF9lV1d3MEhQMENUX3YxOGZfMzlQbE4zWDhXOW5QUXdHbDJxOEszNHAtSjJmMVZPeFpsUml2R1ZCYWVfNk5VbUpGM051RjRqMV9DX1dyenpMcF8?oc=5",
+    "outlet": "Coinpaper",
+    "sources": [
+      {
+        "outlet": "Pintu",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQUZONFVWZXZ6UmctbWt2aVdROXZ4eXlaRTZQUGVMNGVlTElwUnNfZWJabHZuR3NhTjFjanYxdkxJRHE1R1VsQVdtcEhGeHN4QklCdGxrYnN1bnQ3YVlLZHphVlRrSnNwVkgxZjNsY2VrQ3VMNWxnZllvSnBBb244NFZiRllsWkJqTUtDTzRsNDFpODQ4TWxCdW1zbw?oc=5",
+        "date": "2026-12-14",
+        "title": "AI Chip-Backed Debt Reaches $232 Billion, With SpaceX’s GPU Financing Among the Largest Deals"
+      }
+    ]
+  },
+  {
+    "_tier": 2,
+    "_summary": "AI Chip-Backed Loans Hit approximately $232 Billion; Moody's Assumes Zero Recovery Value After Three Years BigGo Finance",
+    "date": "2026-12-14",
+    "name": "AI Chip-Backed Loans Hit approximately $232 Billion; Moody's Assumes Zero Recovery Value After Three Years - BigGo Finance",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85bnlTNlZkVjNLZzNRZFc2Smx6RG9KQndnNzhaVkdMLTFPZmZyQ284cmhzcnR3RlgtVnNMaXNsQlRJWXpTbVRhYWEtMUg1dHpKM2FrVmJ2NEZrV3htS3VnX05ZLWtOUXB3SnhPSFozTHV0Zkl2a0E?oc=5",
+    "outlet": "BigGo Finance"
+  },
+  {
+    "_tier": 2,
+    "_summary": "AI Chip-Collateralized Debt Tops $232 Billion as Neoclouds Brace for Consolidation Wave in Early 2027 BigGo Finance",
+    "date": "2026-12-14",
+    "name": "AI Chip-Collateralized Debt Tops $232 Billion as Neoclouds Brace for Consolidation Wave in Early 2027 - BigGo Finance",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIX1BzU1dWbjVESDlDVTB5ZC1WbEdBSVMyOGJDNEhIMkRmS0lweTV3RUY4c3QtTG1aVElWclVTR3Fmdmt4bDM4VFRlRlBNRE1tTW1fZDZYNmxUcDlrQkRlLUZ6RDM5RVJIVS0wQm11Y1BwRjFTa2c?oc=5",
+    "outlet": "BigGo Finance"
+  },
+  {
+    "_tier": 2,
+    "_summary": "AI Chip-Backed Borrowing Hits 307 Trillion Won, Demand Slump Could Hit Lenders 파이낸셜뉴스",
+    "date": "2026-12-14",
+    "name": "AI Chip-Backed Borrowing Hits 307 Trillion Won, Demand Slump Could Hit Lenders - 파이낸셜뉴스",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vOW0xSkJUS1NJdXpiUGZhX2VOTm5zUHdwLTNjTXp3WWdvcnpYanRIZUpjS3M2STFBczRyY1c3Rkpiak1mbjNmRHJKTjZqLTFYeURXekpFQ24?oc=5",
+    "outlet": "파이낸셜뉴스"
+  },
+  {
+    "_tier": 2,
+    "_summary": "AI Chip-Backed Debt Hits $232 Billion in FT Tally as Moody’s Sees Little Chip Value After Three Years FinanceFeeds",
+    "date": "2026-12-14",
+    "name": "AI Chip-Backed Debt Hits $232 Billion in FT Tally as Moody’s Sees Little Chip Value After Three Years - FinanceFeeds",
+    "type": "To classify",
+    "amount": "-",
+    "terms": "Auto-detected; details to be completed after reading the source",
+    "status": "Auto-added - awaiting human verification",
+    "ver": "PENDING REVIEW",
+    "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zRURzSURpOUJkYUZQQ3ZlV1JhZmNiUDd0LUFGbVNlTlMyZGpFS2pNX1NpNmJaeE5hZFVteFJUMExMcW9rQ0hrRVdQUm1ING5nMjAyZHZ3NjB5VUlnX2lmalNNM2dSb3JpeDNzNEpLWno3M2lHMGROSVlzQmtGa0E?oc=5",
+    "outlet": "FinanceFeeds"
+  },
+  {
+    "_tier": 1,
     "_summary": "EDGAR full-text match",
     "date": "2026-11-25",
     "name": "SharonAI Holdings Inc. (SHAZ, SHAZW) (CIK 0002068385) - 424B3 matching \"GPU\" \"collateral\" + \"GPU-backed\"",
@@ -12,7 +621,8 @@
     "src": "SEC EDGAR, 2026-11-25",
     "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054222/0001493152-26-054222-index.htm",
     "outlet": "sec.gov",
-    "_edgar": "fulltext"
+    "_edgar": "fulltext",
+    "_carried": true
   },
   {
     "_tier": 1,
@@ -27,7 +637,8 @@
     "src": "SEC EDGAR, 2026-11-25",
     "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054223/0001493152-26-054223-index.htm",
     "outlet": "sec.gov",
-    "_edgar": "fulltext"
+    "_edgar": "fulltext",
+    "_carried": true
   },
   {
     "_tier": 1,
@@ -42,7 +653,8 @@
     "src": "SEC EDGAR, 2026-11-25",
     "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054225/0001493152-26-054225-index.htm",
     "outlet": "sec.gov",
-    "_edgar": "fulltext"
+    "_edgar": "fulltext",
+    "_carried": true
   },
   {
     "_tier": 1,
@@ -57,7 +669,8 @@
     "src": "SEC EDGAR, 2026-11-25",
     "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054224/0001493152-26-054224-index.htm",
     "outlet": "sec.gov",
-    "_edgar": "fulltext"
+    "_edgar": "fulltext",
+    "_carried": true
   },
   {
     "_tier": 1,
@@ -72,7 +685,8 @@
     "src": "SEC EDGAR, 2026-11-30",
     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054657/0001493152-26-054657-index.htm",
     "outlet": "sec.gov",
-    "_edgar": "fulltext"
+    "_edgar": "fulltext",
+    "_carried": true
   },
   {
     "_tier": 1,
@@ -87,7 +701,8 @@
     "src": "SEC EDGAR, 2026-12-01",
     "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/0001104659-26-133026-index.htm",
     "outlet": "sec.gov",
-    "_edgar": "issuer"
+    "_edgar": "issuer",
+    "_carried": true
   },
   {
     "_tier": 1,
@@ -101,7 +716,8 @@
     "ver": "PENDING REVIEW",
     "src": "\"GPU OR \"AI infrastructure\" OR \"data center\" rating site:moodys.com OR site:spglobal.com OR site:fitchratings.com OR site:kbra.com OR site:dbrsmorningstar.com\" - Google News, 2026-12-01",
     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbHZRVEltekJIeDlzMGU3Z2taVUFMQ3RubzdpakxxbzNXSzVWT3p3M09mQzdKSFA1SEROWUg4bXBjdjNHS1FJNFFqLTV5UERFdUl6UW8zalFmWVVmbFhSYVRsZThoaTJIRzloV19TNkw2WXVBeGY5Slo4WnNsdVVfRVI1ZlhETkwza0E5Q1Y1Q1J6OWU0Y1FSTWxIOHBhMlJVWnF0NlN3WlBqWUdxTzNsVmMzeDVmRGRKSXdXNmZpRjlNcm1XbWpWdzJmWGtDYjdKdmNSUGJMQU1kNnFYT0ZicUVtYlRlNkNndDFMSV8tNFFDM05Hc3hGUC02enQxZw?oc=5",
-    "outlet": "Fitch Ratings"
+    "outlet": "Fitch Ratings",
+    "_carried": true
   },
   {
     "_tier": 1,
@@ -116,7 +732,8 @@
     "src": "SEC EDGAR, 2026-12-02",
     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/0001493152-26-054904-index.htm",
     "outlet": "sec.gov",
-    "_edgar": "fulltext"
+    "_edgar": "fulltext",
+    "_carried": true
   },
   {
     "_tier": 1,
@@ -131,7 +748,8 @@
     "src": "SEC EDGAR, 2026-12-04",
     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/0001628280-26-077444-index.htm",
     "outlet": "sec.gov",
-    "_edgar": "issuer"
+    "_edgar": "issuer",
+    "_carried": true
   },
   {
     "_tier": 1,
@@ -145,7 +763,8 @@
     "ver": "PENDING REVIEW",
     "src": "\"GPU financing site:prnewswire.com OR site:businesswire.com OR site:globenewswire.com\" - Google News, 2026-12-07",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTF9vU2ZwMW5wVGsyRzNUNkJScDM3MXlMNi1KOFIzMTk5cTZQUnJwOWh4MXRXNWpSYWZIMXp2cDFTQ1lNUWI4V3R3YWd0ZEpoQWZIOF9sa2xGOGZCaHRfX1dUYmx0Q1UzQ0RDenVXX0szYmpKaE9jUzlZNk5QSjNydkEyZDB4aER5SlhDVUI4WXljWUFUOE1tS1p4eUFJaDE2OGpkWGFjRktsRENnMXFwUGk2Q1YwdWl0TW1RbUYzTjAxQWNJWVlhMVZzb2I2V1RuLTFnWml3a1EzWGJ1aHF2SXRtYw?oc=5",
-    "outlet": "PR Newswire"
+    "outlet": "PR Newswire",
+    "_carried": true
   },
   {
     "_tier": 2,
@@ -159,7 +778,8 @@
     "ver": "PENDING REVIEW",
     "src": "\"\"chip-backed\" debt OR lease\" - Google News, 2026-12-01",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGlrMnp5aGVNbGVlTVhwZkdBZUoyR0pJb0cxNXpyUk10YjR3NWh4SC1VZVFXb2dwNk9mcG80MUlEb2E3Y1A3RExEejR0X3JvMmlWbWh0SlFiX1UzaC1KUDgwOXJOSFdnYlp0OEFzRmRnaWxzYi0wRW9wM3dyNmVZV3BwZzVTVGxEbEMtSG5Ua1ZEb3dMRzVRRUk3QWxIc0Rh?oc=5",
-    "outlet": "The Tech Buzz"
+    "outlet": "The Tech Buzz",
+    "_carried": true
   },
   {
     "_tier": 2,
@@ -173,7 +793,8 @@
     "ver": "PENDING REVIEW",
     "src": "\"Nvidia SPV lease financing\" - Google News, 2026-12-01",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1meUVOT1NFSTQ2TWhfaEdfbkkyZllnNVczLXlyNzdnOHN1eXVGOXFKNUg2Ty1PbGVCOHozdVA2R1lVV3NRT0s1ZWVOdk05dDZ0S3AwNVJWZ1FIamlVZC1rTE4tVHpIVHJKMGxLMnFnTzIzemI50gF6QVVfeXFMTWI1RWc1eklkdU03bTllZElMYmc2dWoyRXdsY3RMNUt2MDVhOXQwSlJxWjNqS2wwem5VX2hkdXV5b3l1TW9vVHk4Z09ibkg4VFlEbVVtdEpqcDdYbTdocnJVaU5RZlpma18zNlVNcGhYMDBNYnpNMUc2Rmc?oc=5",
-    "outlet": "CNBC"
+    "outlet": "CNBC",
+    "_carried": true
   },
   {
     "_tier": 2,
@@ -192,7 +813,8 @@
       "date": "2026-11-20",
       "name": "SpaceX $44B GPU Financing Priced Nov 20 (Vera Rubin) - explainx.ai",
       "id": "dfb2e6c34ce"
-    }
+    },
+    "_carried": true
   },
   {
     "_tier": 2,
@@ -376,7 +998,8 @@
         "date": "2026-12-07",
         "title": "CoreWeave CFO Defends AI Cloud Financing After $4.3B Raise: ‘We’ve Spent Years Developing And Proving This Model’"
       }
-    ]
+    ],
+    "_carried": true
   },
   {
     "_tier": 2,
@@ -395,7 +1018,8 @@
       "date": "2026-11-20",
       "name": "Lenders aim to bar SpaceX from launching $40bn of chips into orbit - Financial Times",
       "id": "dff423814fe"
-    }
+    },
+    "_carried": true
   },
   {
     "_tier": 2,
@@ -409,7 +1033,8 @@
     "ver": "PENDING REVIEW",
     "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-12-02",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWlrRUZuTV8zQzJMQ2pDOVdfSmZVbU9rel9Uc2pMdWZ4SEZZTERrSFdjWWQ4R2dpVU9xTXpaVXlzTk4xUWlSOVB4QzJXS2gxNzg0SHE3RnpSZi1VdnhsbHp1T0xVTEhDTXFWUVFQdjhYMkZLRXRUYktlaHN0ZE5fZVBYM1ZhcHlrOE9Vdm42Wlhib1JfNUd6ZTdabm1qREdleXlEa2xDRnZZU2FudVZRZ2dR?oc=5",
-    "outlet": "Intellinews"
+    "outlet": "Intellinews",
+    "_carried": true
   },
   {
     "_tier": 2,
@@ -424,7 +1049,8 @@
     "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-12-05",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXhBeFhwSFRqM3dQWmV6bVJrV1RqSGlWbEdKMm9JejJlV0pwVnVzM0wyX0d5c1BWM0dzVDlRYzFnclFMS2VCTFhXbnVkRlFmYWRhLWY3bE1DQ0luRHNtNHBKMS14Z0pxSlpzVUh6NkZqVWE5bWdQd0ltbW4yNVhlS2lJXzExN0h4TmEzbjdadFJaZ2s0QldOWm5zZG81Nm9scGFsTFBR?oc=5",
     "outlet": "PrimeXBT",
-    "_signal": "stress"
+    "_signal": "stress",
+    "_carried": true
   },
   {
     "_tier": 2,
@@ -438,7 +1064,8 @@
     "ver": "PENDING REVIEW",
     "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-12-07",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDc2UEI3OHJpRkZCb21jX1Y2Nm1NeHF3a04zdG9VWGNVbTlmVHp4dl9JQWh6RFZ1MWtmWHpGVkJXWGRMd2tTWEdrYmVIUVgwVXJ2Rm94cVRVa0RpaEJMd2hNRUVaMTVLcFhSUEhfY1pzX3QtSGh4TklQcGQ3cS02WEFjdGI2RVN3MGhFN0FPdlBVVUtZZ3llVHZn?oc=5",
-    "outlet": "TheEnergyMag"
+    "outlet": "TheEnergyMag",
+    "_carried": true
   },
   {
     "_tier": 2,
@@ -452,7 +1079,8 @@
     "ver": "PENDING REVIEW",
     "src": "\"CoreWeave OR Lambda OR Crusoe OR Fluidstack OR Nscale debt OR loan OR facility\" - Google News, 2026-12-07",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdjk3S242YXV6VkJNT21RRzFzQkVpX1ZtMTQ1NHlTUUd3SndvUENndGR1Ui1DSXEwRmxXWG9EYjBaRXFDRlpZYmUwUGkzeElJdFBNMnJFeGFNZGNGM0I0LWxjWktaVXMycGJqellya3J1QVNBX0dlZktOX3k1VWUxUWdLS2dkXzMtMk02NWpXbjZPLThNWjVLeDVMZ2ZmMTIxWGF2Nl9PZDROM3VUZFNJdmFFc1A5NHF3dkwwNTVCSllXLTA?oc=5",
-    "outlet": "TradingView"
+    "outlet": "TradingView",
+    "_carried": true
   },
   {
     "_tier": 2,
@@ -474,7 +1102,8 @@
         "date": "2026-12-07",
         "title": "CoreWeave raises $9.5B+ via equity offering and term loan By Investing.com"
       }
-    ]
+    ],
+    "_carried": true
   },
   {
     "_tier": 2,
@@ -496,6 +1125,7 @@
         "date": "2026-12-07",
         "title": "CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027"
       }
-    ]
+    ],
+    "_carried": true
   }
 ]

@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-15",
   "note": "suggestions only; ver is never modified",
   "clusters": [
+    {
+      "entity": "Applied Digital",
+      "amount_musd": 1000,
+      "members": 1,
+      "best_tier": "primary",
+      "suggestion": "COMMENTARY-ONLY (no deal evidence; attach as context)",
+      "tags": [],
+      "possible_duplicate_of": [],
+      "known_primary": [],
+      "member_ids": [
+        "a05faca19010"
+      ],
+      "find_primary": [
+        "https://www.sec.gov/edgar/search/#/q=%22Applied%20Digital%22",
+        "https://www.google.com/search?q=Applied%20Digital%201%20billion%20GPU%20financing+site:prnewswire.com+OR+site:businesswire.com"
+      ],
+      "outlets": [
+        "PR Newswire"
+      ]
+    },
     {
       "entity": "Bullish/USD.AI",
       "amount_musd": 225000,
@@ -22,6 +42,28 @@
       ],
       "outlets": [
         "PR Newswire"
+      ]
+    },
+    {
+      "entity": "CoreWeave",
+      "amount_musd": 4300,
+      "members": 28,
+      "best_tier": "other",
+      "suggestion": "NEEDS-PRIMARY-SOURCE (press/aggregator tier only)",
+      "tags": [],
+      "possible_duplicate_of": [
+        "CoreWeave — USD 4.5bn GPU-backed loan tied to Meta contract (Morgan Stanley, MUFG)"
+      ],
+      "known_primary": [],
+      "member_ids": [
+        "404680783173"
+      ],
+      "find_primary": [
+        "https://www.sec.gov/edgar/search/#/q=%22CoreWeave%22",
+        "https://www.google.com/search?q=CoreWeave%204.3%20billion%20GPU%20financing+site:prnewswire.com+OR+site:businesswire.com"
+      ],
+      "outlets": [
+        "Investing.com Nigeria"
       ]
     },
     {
@@ -103,9 +145,315 @@
       "outlets": [
         "UA.NEWS"
       ]
+    },
+    {
+      "entity": "Nvidia",
+      "amount_musd": 232000,
+      "members": 2,
+      "best_tier": "other",
+      "suggestion": "NEEDS-PRIMARY-SOURCE (press/aggregator tier only)",
+      "tags": [],
+      "possible_duplicate_of": [],
+      "known_primary": [],
+      "member_ids": [
+        "ff4b81764681"
+      ],
+      "find_primary": [
+        "https://www.sec.gov/edgar/search/#/q=%22Nvidia%22",
+        "https://www.google.com/search?q=Nvidia%20232%20billion%20GPU%20financing+site:prnewswire.com+OR+site:businesswire.com"
+      ],
+      "outlets": [
+        "Coinpaper"
+      ]
     }
   ],
   "items": {
+    "6e64c689c423": {
+      "id": "6e64c689c423",
+      "date": "2026-12-09",
+      "name": "NVIDIA CORP - 10-Q (periodic report: check the debt note) - full text matches \"GPU\" \"collateral\"",
+      "outlet": "sec.gov",
+      "tier": "primary",
+      "entity": "Nvidia",
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "a05faca19010": {
+      "id": "a05faca19010",
+      "date": "2026-12-11",
+      "name": "Soluna and Applied Digital Close Dorothy 3 Joint Venture; ChronoScale Signs $1 Billion+ Lease for 52 MW+ AI Data Center - PR Newswire",
+      "outlet": "PR Newswire",
+      "tier": "primary",
+      "entity": "Applied Digital",
+      "amount_musd": 1000.0,
+      "kind": "other",
+      "suggestion": "SEE-CLUSTER"
+    },
+    "4c96d8bdc7d4": {
+      "id": "4c96d8bdc7d4",
+      "date": "2026-12-14",
+      "name": "CoreWeave, Inc. - 8-K (1.01 material agreement, 2.03 new financial obligation) - full text matches \"GPU\" \"collateral\" + \"delayed draw term loan\" \"GPU\"",
+      "outlet": "sec.gov",
+      "tier": "primary",
+      "entity": "CoreWeave",
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "4425613a0a6c": {
+      "id": "4425613a0a6c",
+      "date": "2026-12-14",
+      "name": "Applied Digital Corp. - 8-K (1.01 material agreement, 2.03 new financial obligation)",
+      "outlet": "sec.gov",
+      "tier": "primary",
+      "entity": "Applied Digital",
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "3321d72d4347": {
+      "id": "3321d72d4347",
+      "date": "2026-12-14",
+      "name": "Fitch Rates CoreWeave Financing DDTL IV-V, LLC's Senior Secured Term Loan at 'A-' ; Stable Outlook - Fitch Ratings",
+      "outlet": "Fitch Ratings",
+      "tier": "rating",
+      "entity": "CoreWeave",
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "404680783173": {
+      "id": "404680783173",
+      "date": "2026-12-06",
+      "name": "CoreWeave prices $4.3 billion GPU-backed loan to fund AI expansion - Investing.com Nigeria",
+      "outlet": "Investing.com Nigeria",
+      "tier": "other",
+      "entity": "CoreWeave",
+      "amount_musd": 4300.0,
+      "kind": "deal-signal",
+      "suggestion": "SEE-CLUSTER"
+    },
+    "4ec4a8fb0689": {
+      "id": "4ec4a8fb0689",
+      "date": "2026-12-07",
+      "name": "CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027 - CoreWeave",
+      "outlet": "CoreWeave",
+      "tier": "other",
+      "entity": "CoreWeave",
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "6afaac065538": {
+      "id": "6afaac065538",
+      "date": "2026-12-09",
+      "name": "Apollo CEO says chip-backed SpaceX loans beat bonds on returns and safety - Crypto Briefing",
+      "outlet": "Crypto Briefing",
+      "tier": "other",
+      "entity": "Apollo",
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "82da9c10b3c3": {
+      "id": "82da9c10b3c3",
+      "date": "2026-12-10",
+      "name": "Rate Relief | CoreWeave’s Meta-Backed Loan and the NAV Cushion - Enverus",
+      "outlet": "Enverus",
+      "tier": "other",
+      "entity": "CoreWeave",
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "605acb3196ab": {
+      "id": "605acb3196ab",
+      "date": "2026-12-10",
+      "name": "GPU-backed debt faces valuation and technology obsolescence risks - Beinsure",
+      "outlet": "Beinsure",
+      "tier": "other",
+      "entity": null,
+      "amount_musd": null,
+      "kind": "commentary",
+      "suggestion": "REVIEW-manually"
+    },
+    "193181cc561f": {
+      "id": "193181cc561f",
+      "date": "2026-12-10",
+      "name": "Musk flags AI financing hurdles, citing Meta’s debt-raising challenges as Nscale pauses data center work - TradingView",
+      "outlet": "TradingView",
+      "tier": "other",
+      "entity": null,
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "fb5845c08925": {
+      "id": "fb5845c08925",
+      "date": "2026-12-11",
+      "name": "USD.AI: Compute IQ launches a 100-point model for GPU-backed loans - 11 Dec 2026 - TradingView",
+      "outlet": "TradingView",
+      "tier": "other",
+      "entity": "Bullish/USD.AI",
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "6e63fab61f85": {
+      "id": "6e63fab61f85",
+      "date": "2026-12-11",
+      "name": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues - Yahoo Finance",
+      "outlet": "Yahoo Finance",
+      "tier": "other",
+      "entity": "Nvidia",
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "8f68f9ee8012": {
+      "id": "8f68f9ee8012",
+      "date": "2026-12-13",
+      "name": "Chip-backed AI debt passes $200bn as lenders bet GPUs hold their value - Startup Fortune",
+      "outlet": "Startup Fortune",
+      "tier": "other",
+      "entity": null,
+      "amount_musd": 200000.0,
+      "kind": "deal-signal",
+      "suggestion": "REVIEW-manually"
+    },
+    "d49ecf0b9cbe": {
+      "id": "d49ecf0b9cbe",
+      "date": "2026-12-13",
+      "name": "Chip-Backed AI Debt Tops $200B, FT Says; Half Since October - FourWeekMBA",
+      "outlet": "FourWeekMBA",
+      "tier": "other",
+      "entity": null,
+      "amount_musd": 200000.0,
+      "kind": "deal-signal",
+      "suggestion": "REVIEW-manually"
+    },
+    "830f80eb63ed": {
+      "id": "830f80eb63ed",
+      "date": "2026-12-14",
+      "name": "Chip-backed AI debt deals surpass $200bn",
+      "outlet": "Financial Times",
+      "tier": "press1",
+      "entity": null,
+      "amount_musd": 200000.0,
+      "kind": "deal-signal",
+      "suggestion": "REVIEW-manually"
+    },
+    "3b430fe1c85b": {
+      "id": "3b430fe1c85b",
+      "date": "2026-12-14",
+      "name": "2027 Will Be the Year of the Chip-Backed Bond - WSJ",
+      "outlet": "WSJ",
+      "tier": "press1",
+      "entity": null,
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "b251f54b1c18": {
+      "id": "b251f54b1c18",
+      "date": "2026-12-14",
+      "name": "AI chip debt reaches $232 billion as bitcoin falls below $47,000 - CoinDesk",
+      "outlet": "CoinDesk",
+      "tier": "other",
+      "entity": null,
+      "amount_musd": 232000.0,
+      "kind": "deal-signal",
+      "suggestion": "REVIEW-manually"
+    },
+    "79d12b245814": {
+      "id": "79d12b245814",
+      "date": "2026-12-14",
+      "name": "AI chip-backed debt hits $232B, nearly all raised in 2026 - Dealroom",
+      "outlet": "Dealroom",
+      "tier": "other",
+      "entity": null,
+      "amount_musd": 232000.0,
+      "kind": "deal-signal",
+      "suggestion": "REVIEW-manually"
+    },
+    "3147a43c33a5": {
+      "id": "3147a43c33a5",
+      "date": "2026-12-14",
+      "name": "TradFi News | AI Chip-Backed Debt Reaches $232 Billion as Two Deals Make Up 61% of the Total - TradingView",
+      "outlet": "TradingView",
+      "tier": "other",
+      "entity": null,
+      "amount_musd": 232000.0,
+      "kind": "deal-signal",
+      "suggestion": "REVIEW-manually"
+    },
+    "c83b63670c9f": {
+      "id": "c83b63670c9f",
+      "date": "2026-12-14",
+      "name": "AI chip-backed debt reaches $232 billion as tech stocks fall - PrimeXBT",
+      "outlet": "PrimeXBT",
+      "tier": "other",
+      "entity": null,
+      "amount_musd": 232000.0,
+      "kind": "deal-signal",
+      "suggestion": "REVIEW-manually"
+    },
+    "ff4b81764681": {
+      "id": "ff4b81764681",
+      "date": "2026-12-14",
+      "name": "AI Chip Debt Hits $232 Billion as Nvidia, Anthropic and SpaceX Fuel a New Credit Market - Coinpaper",
+      "outlet": "Coinpaper",
+      "tier": "other",
+      "entity": "Nvidia",
+      "amount_musd": 232000.0,
+      "kind": "deal-signal",
+      "suggestion": "SEE-CLUSTER"
+    },
+    "b43271e37263": {
+      "id": "b43271e37263",
+      "date": "2026-12-14",
+      "name": "AI Chip-Backed Loans Hit approximately $232 Billion; Moody's Assumes Zero Recovery Value After Three Years - BigGo Finance",
+      "outlet": "BigGo Finance",
+      "tier": "other",
+      "entity": null,
+      "amount_musd": 232000.0,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "59f594554807": {
+      "id": "59f594554807",
+      "date": "2026-12-14",
+      "name": "AI Chip-Collateralized Debt Tops $232 Billion as Neoclouds Brace for Consolidation Wave in Early 2027 - BigGo Finance",
+      "outlet": "BigGo Finance",
+      "tier": "other",
+      "entity": null,
+      "amount_musd": 232000.0,
+      "kind": "deal-signal",
+      "suggestion": "REVIEW-manually"
+    },
+    "a17e0fca99f6": {
+      "id": "a17e0fca99f6",
+      "date": "2026-12-14",
+      "name": "AI Chip-Backed Borrowing Hits 307 Trillion Won, Demand Slump Could Hit Lenders - 파이낸셜뉴스",
+      "outlet": "파이낸셜뉴스",
+      "tier": "other",
+      "entity": null,
+      "amount_musd": null,
+      "kind": "other",
+      "suggestion": "REVIEW-manually"
+    },
+    "9151a8b5ef60": {
+      "id": "9151a8b5ef60",
+      "date": "2026-12-14",
+      "name": "AI Chip-Backed Debt Hits $232 Billion in FT Tally as Moody’s Sees Little Chip Value After Three Years - FinanceFeeds",
+      "outlet": "FinanceFeeds",
+      "tier": "other",
+      "entity": null,
+      "amount_musd": 232000.0,
+      "kind": "deal-signal",
+      "suggestion": "REVIEW-manually"
+    },
     "d4baa39d150c": {
       "id": "d4baa39d150c",
       "date": "2026-11-25",
