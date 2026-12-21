@@ -369,7 +369,8 @@ const SEED = {
      "url": "https://thakicloud.com/tech-blog/en/news/gpu-collateral-token-repayment/",
      "date": "2026-11-16"
     }
-   ]
+   ],
+   "collateral": "spv-owned-leased"
   },
   {
    "date": "2026-11-13",
@@ -835,7 +836,8 @@ const SEED = {
    "amount_kind": "committed",
    "lenders": "Korea Development Bank (arranger), Advanced Strategic Industry Fund, private lenders",
    "announced": "2026-12-17",
-   "id": "d4802cab547"
+   "id": "d4802cab547",
+   "collateral": "spv-owned-leased"
   }
  ],
  "resale": [
