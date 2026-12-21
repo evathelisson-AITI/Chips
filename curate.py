@@ -37,6 +37,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 
 import autofill
 import stories
+import triage
 import update_seed
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -247,7 +248,34 @@ def view(d, kind, ref, items, clusters, hints=(), lenders=None):
         "sources": [{"outlet": s.get("outlet", ""), "url": s["url"], "date": s.get("date", ""),
                      "title": s.get("title", "")} for s in srcs],
         "hint": h, "draft": form, "auto": auto,
+        # Is the link that would be published a filing or company release? Only then
+        # does VERIFIED fit; the page warns otherwise.
+        "primary_source": _is_primary(form),
     }
+
+
+def _is_primary(form):
+    return "primary" in (stories.tier_of(form.get("src", "")), stories.tier_of(form.get("url", "")))
+
+
+def lead_views(open_leads, deals, items, clusters, hints, lenders):
+    """One card per story (triage.py), most important section first. `also` holds the
+    other leads of the story: deciding on the card decides on all of them."""
+    out = []
+    for s in triage.triage(open_leads, deals):
+        head = story_entry(s["lead"], s["members"])
+        v = view(head, "candidate", lead_key(s["lead"]), items, clusters, hints, lenders)
+        v.update(section=s["kind"], reason=s["reason"],
+                 also=[k for k in dict.fromkeys(map(lead_key, s["members"])) if k != v["ref"]],
+                 match={"ref": s["match"]["id"], "name": s["match"]["name"]} if s["match"] else None)
+        out.append(v)
+    return out
+
+
+def story_entry(lead, members):
+    """The lead with the other articles of its story in "sources"."""
+    others = sorted((m for m in members if m is not lead), key=stories.rank)
+    return stories.merge_group([lead] + others)[0]
 
 
 def state(store=None):
@@ -258,20 +286,28 @@ def state(store=None):
     items, clusters = suggestions(store)
     hints = _read(store, HINTS, [])
     hints = [x for x in hints if isinstance(x, dict)] if isinstance(hints, list) else []
-    lenders = autofill.known_lenders(config=_read(store, CONFIG, {}))
+    config = _read(store, CONFIG, {})
+    stories.add_entities(config.get("issuers"))
+    lenders = autofill.known_lenders(config=config)
     known_urls = {d.get("url") for d in deals if d.get("url")}
     known_urls |= {s.get("url") for d in deals for s in d.get("sources") or [] if isinstance(s, dict)}
     known_names = {(d.get("name"), d.get("date")) for d in deals}
-    leads = []
+    fresh = {}
     for c in _read(store, CANDIDATES, []):
         if not isinstance(c, dict):
             continue
         k = lead_key(c)
         if k in reviewed or c.get("url") in known_urls or (c.get("name"), c.get("date")) in known_names:
             continue
-        leads.append(view(c, "candidate", k, items, clusters, hints, lenders))
-    leads += [view(d, "pending", d["id"], items, clusters, hints, lenders) for d in deals if d.get("ver") == PENDING]
+        fresh[k] = c
+    leads = lead_views(list(fresh.values()), deals, items, clusters, hints, lenders)
+    for d in deals:
+        if d.get("ver") == PENDING:
+            kind, reason = triage.classify(d)
+            leads.append({**view(d, "pending", d["id"], items, clusters, hints, lenders),
+                          "section": kind, "reason": reason, "also": [], "match": None})
     leads.sort(key=lambda v: v["date"], reverse=True)
+    leads.sort(key=lambda v: triage.ORDER.index(v["section"]))
     published = [view(d, "published", d["id"], items, clusters, hints, lenders)
                  for d in deals if d.get("ver") in CURATED]
     published.sort(key=lambda v: v["date"], reverse=True)
@@ -280,6 +316,8 @@ def state(store=None):
     statuses = list(dict.fromkeys(DEFAULT_STATUSES + [d["status"] for d in deals
                                                       if d.get("ver") in CURATED and d.get("status")]))
     return {"leads": leads, "published": published, "types": types, "statuses": statuses,
+            "sections": [{"id": k, "label": triage.LABELS[k]} for k in triage.ORDER],
+            "n_open": len(fresh) + sum(1 for d in deals if d.get("ver") == PENDING),
             "collateral": list(COLLATERAL), "amount_kinds": list(AMOUNT_KINDS),
             "undo": store.undo_label(), "updated": db.get("updated", ""), "mode": store.mode}
 
@@ -352,6 +390,18 @@ def find(deals, ref):
     raise Invalid("That entry no longer exists. Reload the page.")
 
 
+def _leads_by_key(store):
+    return {lead_key(c): c for c in _read(store, CANDIDATES, []) if isinstance(c, dict)}
+
+
+def _keys(v):
+    if v is None:
+        return []
+    if not isinstance(v, list) or len(v) > 1000 or not all(isinstance(k, str) for k in v):
+        raise Invalid("bad request")
+    return v
+
+
 def act(action, body, store=None):
     """Runs one change. Returns {"message", "undo"} where undo is the token for Undo."""
     store = store or STORE
@@ -364,6 +414,18 @@ def act(action, body, store=None):
 
     if action == "undo":
         return {"message": f"Undone: {store.undo(body.get('token'))}"}
+
+    if action == "flag":   # one click on the Published tab: only the flag changes
+        d = find(deals, ref)
+        ver = body.get("ver")
+        if ver not in CURATED or d.get("ver") not in CURATED:
+            raise Invalid("Choose VERIFIED (primary source) or REPORTED (press only).")
+        if ver == "VERIFIED" and not stories.safe_http_url(d.get("url", "")):
+            raise Invalid("VERIFIED needs a link to the primary source. Click Edit and add the link first.")
+        d["ver"] = ver
+        label = f"marked \"{d.get('name', '')[:60]}\" as {ver}"
+        token = save(store, db, reviewed, label)
+        return {"message": label[0].upper() + label[1:], "undo": token}
 
     if action == "approve":
         form = clean(body.get("form") or {})
@@ -378,10 +440,13 @@ def act(action, body, store=None):
         elif kind in ("candidate", "new"):
             src = {}
             if kind == "candidate":
-                src = next((c for c in _read(store, CANDIDATES, []) if isinstance(c, dict) and lead_key(c) == ref), None)
-                if src is None:
+                by_key = _leads_by_key(store)
+                if ref not in by_key:
                     raise Invalid("That lead is no longer in candidates.json. Reload the page.")
-                reviewed.append(ref)
+                # The other articles on the story become sources of the deal, so they are handled too.
+                also = [k for k in _keys(body.get("also")) if k in by_key and k != ref]
+                src = story_entry(by_key[ref], [by_key[k] for k in [ref] + also])
+                reviewed += [ref] + also
             d = {k: v for k, v in src.items() if not k.startswith("_")}
             apply_form(d, form)
             d["id"] = stories.deal_id(d)
@@ -396,10 +461,16 @@ def act(action, body, store=None):
 
     if action == "reject":
         if kind == "candidate":
-            if ref not in {lead_key(c) for c in _read(store, CANDIDATES, []) if isinstance(c, dict)}:
+            by_key = _leads_by_key(store)
+            if ref not in by_key:
                 raise Invalid("That lead is no longer in candidates.json. Reload the page.")
-            reviewed.append(ref)
-            name = next(c.get("name", "") for c in _read(store, CANDIDATES, []) if isinstance(c, dict) and lead_key(c) == ref)
+            keys = [k for k in dict.fromkeys([ref] + _keys(body.get("also"))) if k in by_key]
+            reviewed += keys
+            name = by_key[ref].get("name", "")
+            if body.get("bulk"):
+                label = f"cleared {len(keys)} background leads"
+                token = save(store, db, reviewed, label)
+                return {"message": label[0].upper() + label[1:], "undo": token}
         elif kind in ("pending", "published"):
             d = find(deals, ref)
             name = d.get("name", "")

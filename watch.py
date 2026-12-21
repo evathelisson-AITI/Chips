@@ -32,6 +32,7 @@ import time
 import urllib.parse
 
 import stories
+import triage
 
 CONFIG_PATH = os.environ.get("OBS_CONFIG", "config.json")
 with open(CONFIG_PATH, encoding="utf-8") as _f:
@@ -593,33 +594,37 @@ def _line(c):
     return s
 
 
-def digest_lines(candidates):
-    stress = [c for c in candidates if c.get("_signal") == "stress"]
-    fresh = [c for c in candidates if "_followup_of" not in c and c.get("_signal") != "stress"]
-    follow = [c for c in candidates if "_followup_of" in c and c.get("_signal") != "stress"]
-    n_articles = sum(1 + len(c.get("sources") or []) for c in candidates)
+def digest_lines(candidates, carried=(), deals=()):
+    """The weekly list: likely deals first, background collapsed at the end. Carried
+    leads are included, so the newest issue always shows the whole open list."""
+    old = {stories.lead_key(c) for c in carried}
+    result = triage.triage(list(candidates) + list(carried), deals)
+    n = triage.counts(result)
     lines = [f"# Observatory watch digest - {TODAY}",
-             f"{len(fresh)} new stor{'y' if len(fresh) == 1 else 'ies'}, {len(follow)} follow-up(s), "
-             f"{len(stress)} stress signal(s) ({n_articles} article(s)). Window: {MAX_AGE.days} days.", ""]
-    if stress:
-        lines += ["## Stress signals (defaults, seizures, downgrades, impairments)", ""]
-        lines += [_line(c) for c in stress] + [""]
-    names = {1: "Tier 1 - primary sources", 2: "Tier 2 - quality press", 3: "Tier 3 - alerts"}
-    for tier, title in names.items():
-        group = [c for c in fresh if c["_tier"] == tier]
+             f"**{n['deal']} likely deal(s)**, {n['planned']} planned, {n['stress']} warning signal(s), "
+             f"{n['filing']} filing(s) to open. {len(candidates)} new lead(s), {len(old)} from earlier weeks. "
+             f"Window: {MAX_AGE.days} days.", ""]
+    for kind in triage.ORDER:
+        group = [s for s in result if s["kind"] == kind]
         if not group:
             continue
-        lines += [f"## {title}", ""]
-        lines += [_line(c) for c in group if c.get("_edgar") != "fulltext"]
-        fulltext = [c for c in group if c.get("_edgar") == "fulltext"]
-        if fulltext:
-            lines += ["", "### EDGAR full-text search (filings the per-company scan did not list)", ""]
-            lines += [_line(c) for c in fulltext]
-        lines += [""]
-    if follow:
-        lines += ["", "## Follow-ups to stories from earlier runs", ""]
-        lines += [_line(c) + f" - continues: {stories.md_safe(c['_followup_of']['name'][:90])}" for c in follow]
-    if not candidates:
+        title = f"{triage.LABELS[kind]} ({len(group)})"
+        folded = kind == "background"
+        lines += ["<details>", f"<summary>{title}</summary>", ""] if folded else [f"## {title}", ""]
+        for s in group:
+            lead = stories.merge_group([s["lead"]] + [m for m in s["members"] if m is not s["lead"]])[0]
+            line = _line(lead)
+            for f in s["filings"][:1]:
+                line += f" - [SEC filing]({stories.md_url(f.get('url'))})"
+            if s["match"]:
+                line += f" - on your site: {stories.md_safe(s['match']['name'][:90])}"
+            elif s["lead"].get("_followup_of"):
+                line += f" - continues: {stories.md_safe(s['lead']['_followup_of']['name'][:90])}"
+            if all(stories.lead_key(m) in old for m in s["members"]):
+                line += " _(from an earlier week)_"
+            lines.append(line)
+        lines += ["", "</details>", ""] if folded else [""]
+    if not result:
         lines += ["_No new candidates this run._"]
     return lines
 
@@ -722,7 +727,7 @@ def main():
     with open("candidates.json", "w", encoding="utf-8") as f:
         json.dump(candidates + carried, f, indent=2, ensure_ascii=False)
 
-    lines = digest_lines(candidates)
+    lines = digest_lines(candidates, carried, db.get("deals", []) if isinstance(db, dict) else [])
     if carried:
         lines += ["", f"_{len(carried)} lead(s) from earlier runs are still awaiting review "
                       f"(kept in candidates.json for up to {LEAD_KEEP_DAYS} days)._"]

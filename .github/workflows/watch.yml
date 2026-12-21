@@ -127,16 +127,14 @@ jobs:
           echo "candidates=$COUNT"
           if [ "$COUNT" -gt 0 ]; then
             {
-              head -c 30000 DIGEST.md
+              echo "**To decide on these, open https://chips-sigma.vercel.app/curator/** and click VERIFIED, REPORTED or Not a deal. You don't need to do anything in this issue."
               echo
-              echo "---"
-              head -c 30000 PREVALIDATION.md
+              head -c 60000 DIGEST.md
               echo
-              echo "Full files in the repository: DIGEST.md, candidates.json (includes feed excerpts), prevalidation.json."
-              echo "To review these leads, open https://chips-sigma.vercel.app/curator/ (or run python3 curate.py locally)."
+              echo "Full files in the repository: DIGEST.md, PREVALIDATION.md, candidates.json (includes feed excerpts)."
             } > "$RUNNER_TEMP/ISSUE_BODY.md"
             gh issue create \
-              --title "Observatory watch: $COUNT new candidate(s) to review ($(date -u +%F))" \
+              --title "Observatory watch: $(python3 triage.py) ($(date -u +%F))" \
               --body-file "$RUNNER_TEMP/ISSUE_BODY.md"
           fi
 

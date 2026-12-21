@@ -1,6 +1,6 @@
 # Setting up the curator page (one time, about 10 minutes)
 
-After this, reviewing deals works like this: open **https://chips-sigma.vercel.app/curator/**, type the password, and click **Approve…** or **Reject**. Every click saves right away, and the public site shows the change about a minute later. Nothing to install.
+After this, reviewing deals works like this: open **https://chips-sigma.vercel.app/curator/**, type the password, and click **VERIFIED**, **REPORTED** or **Not a deal**. Every click saves right away, and the public site shows the change about a minute later. Nothing to install.
 
 This needs the GitHub and Vercel accounts that own the site (evathelisson-AITI). It's all clicking.
 
@@ -19,7 +19,7 @@ This needs the GitHub and Vercel accounts that own the site (evathelisson-AITI).
 |---|---|
 | `GITHUB_TOKEN` | the token from step 1 |
 | `CURATOR_PASSWORD` | a passphrase you'll remember, at least 16 characters, e.g. four random words |
-| `SESSION_SECRET` | any long random text, at least 32 characters (Kirtan can generate one for you) |
+| `SESSION_SECRET` | any long random text, at least 32 characters (for example, 40 random characters from a password manager) |
 | `GITHUB_REPO` | `evathelisson-AITI/Chips` |
 
 3. Save.
@@ -30,8 +30,8 @@ Merge the pull request that adds the curator page (your merge is the one Vercel 
 If you added the settings after the last deploy: Vercel → Deployments → the top one → ⋯ → **Redeploy**.
 
 ## Everyday use
-- **To review:** new leads from the weekly watch (Mondays). Open the source, then **Approve…** (check the pre-filled form, choose VERIFIED or REPORTED, click **Publish to site**) or **Reject**.
-- **Published:** deals on the site. **Edit** fixes details, **Remove** takes a deal off.
+- **To review:** new leads from the weekly watch (Mondays). Open the source, then click **VERIFIED**, **REPORTED** or **Not a deal**. For the first two, check the summary and publish.
+- **Published:** deals on the site. Click **VERIFIED** or **REPORTED** to change the mark, **Edit** fixes details, **Remove** takes a deal off.
 - **Undo** appears in the message at the bottom after each save.
 - **Log out** at the top right, or it logs you out by itself after 12 hours.
 

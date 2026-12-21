@@ -263,7 +263,8 @@ class FeedProcessing(unittest.TestCase):
         self.assertEqual(lam["_followup_of"]["id"], "dold")
         self.assertEqual(len(memory), 2, "only the new story is remembered")
         digest = "\n".join(watch.digest_lines(grouped))
-        self.assertIn("1 new story, 1 follow-up", digest)
+        self.assertIn("2 new lead(s)", digest)
+        self.assertIn("continues: Lambda secures", digest)
         self.assertIn("(+2 more:", digest)
 
     def test_direct_publish_never_curates_and_attaches(self):
@@ -467,10 +468,21 @@ class Sources(unittest.TestCase):
         ])
         w.process_feed(feed, "https://feed.example/rss", 2)
         digest = "\n".join(watch.digest_lines(watch.group_candidates(w.candidates)))
-        self.assertIn("1 new story, 0 follow-up(s), 1 stress signal(s)", digest)
-        head, rest = digest.split("## Stress signals", 1)
-        self.assertIn("defaults on", rest.split("## Tier")[0])
-        self.assertNotIn("defaults on", rest.split("## Tier", 1)[1])
+        self.assertIn("**1 likely deal(s)**, 0 planned, 1 warning signal(s)", digest)
+        deals, stress = digest.split("## Warning signals", 1)
+        self.assertIn("defaults on", stress)
+        self.assertNotIn("defaults on", deals)
+
+    def test_digest_folds_background_and_marks_carried_leads(self):
+        rows = [{"_tier": 2, "date": days_ago(1).isoformat() if hasattr(days_ago(1), "isoformat") else days_ago(1),
+                 "name": n, "url": f"https://x.example/{i}", "outlet": "Blog"}
+                for i, n in enumerate(["Acme secures $1bn GPU-backed loan", "Chip-backed AI debt hits $232 billion"])]
+        digest = "\n".join(watch.digest_lines(rows[1:], rows[:1]))
+        self.assertIn("1 new lead(s), 1 from earlier weeks", digest)
+        self.assertRegex(digest, r"Acme.*from an earlier week")
+        folded = digest.split("<details>", 1)[1]
+        self.assertIn("232 billion", folded.split("</details>")[0])
+        self.assertNotIn("Acme", folded)
 
 
 class EdgarNearby(unittest.TestCase):
@@ -607,16 +619,15 @@ class EdgarNearby(unittest.TestCase):
         finally:
             watch.CONFIG.update(saved)
 
-    def test_digest_lists_fulltext_matches_apart(self):
+    def test_digest_lists_filings_together(self):
         w = watch.Watch(seen=[])
         w.process_issuer_filings({"name": "CoreWeave", "cik": 1769628}, IssuerFilings.data(
             None, [("0001769628-26-000001", 1, "8-K", "1.01")]))
         w.process_edgar({'"GPU-backed"': [self.hit("0000099999-26-000009", "a.htm")]})
         digest = "\n".join(watch.digest_lines(watch.group_candidates(w.candidates)))
-        tier1, fulltext = digest.split("### EDGAR full-text search", 1)
-        self.assertIn("CoreWeave", tier1)
-        self.assertNotIn("Smallco", tier1)
-        self.assertIn("Smallco", fulltext.split("## Source")[0])
+        filings = digest.split("## SEC filings to open (2)", 1)[1]
+        self.assertIn("CoreWeave", filings)
+        self.assertIn("Smallco", filings)
 
 
 class SiteData(unittest.TestCase):

@@ -37,8 +37,12 @@
     <p class="form-err" id="login-err" role="alert"></p>
     <button type="submit" class="btn primary">Log in</button>
   </form>
-  <p class="help" id="help-leads">Open the source, then <b>Approve</b> to publish it on the site (you fill in the details) or <b>Reject</b> to drop it. Nothing here edits files until you click a button, and every change can be undone.</p>
-  <p class="help hidden" id="help-published">Deals shown on the site. Edit fixes a typo or adds details; Remove takes the deal off the site.</p>
+  <ol class="steps" id="help-leads">
+    <li><b>Open the source.</b> Is it one real loan or lease backed by AI chips?</li>
+    <li><b>Click one button.</b> VERIFIED if you read the filing or the company’s own release. REPORTED if only the press says so. Otherwise, Not a deal.</li>
+    <li><b>Check the summary</b> and publish. You can undo right after.</li>
+  </ol>
+  <p class="help hidden" id="help-published">Deals shown on the site. Click VERIFIED or REPORTED to change how a deal is marked. It saves right away, and you can undo it.</p>
   <div id="list" aria-live="polite"><p class="empty">Loading…</p></div>
 </main>
 

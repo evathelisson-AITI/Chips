@@ -14,7 +14,7 @@ ENTITIES = [
     ("Nebius", r"nebius"), ("Crusoe", r"\bcrusoe\b"), ("TeraWulf", r"terawulf"),
     ("Cipher", r"\bcipher (?:mining|digital)\b"), ("Fluidstack", r"fluidstack"),
     ("Applied Digital", r"applied digital"), ("Hut 8", r"\bhut 8\b"),
-    ("WhiteFiber", r"whitefiber"), ("Sharon AI", r"sharon ai"),
+    ("WhiteFiber", r"whitefiber"), ("Sharon AI", r"\bsharon ?ai"),
     ("Bullish/USD.AI", r"usd\.ai|bullish"), ("Kamino/sUSDai", r"kamino|susdai"),
     ("Goldman/GSAM", r"gsam|goldman"), ("Blue Owl", r"blue owl"), ("Broadcom", r"broadcom"),
     ("xAI", r"\bxai\b"), ("Apollo", r"apollo"), ("Tencent/Oracle", r"tencent"),
@@ -53,16 +53,26 @@ WINDOW_DAYS = 14
 # ------------------------------------------------------------ facts in a title
 def amount_musd(text):
     """Largest USD amount in the text, in millions; None if there is none."""
+    vals = amounts_musd(text)
+    return max(vals) if vals else None
+
+
+def amounts_musd(text):
+    """Every USD amount in the text, in millions."""
     # Korean won amounts ("100 billion won") are not USD; don't guess. Only a number
     # before "won" counts, so "Won't" in a headline is not mistaken for the currency.
     if re.search(r"\d[\d,.]*\s*(?:trillion|billion|million)?\s+won\b", text, re.I):
-        return None
+        return []
     mult = {"trillion": 1e6, "t": 1e6, "billion": 1e3, "bn": 1e3, "b": 1e3,
             "million": 1, "mm": 1, "mn": 1, "m": 1}
-    vals = [float(m.group(1).replace(",", "")) * mult[m.group(2).lower()]
+    return [float(m.group(1).replace(",", "")) * mult[m.group(2).lower()]
             for m in re.finditer(r"(?:\$\s?|\busd\s?)(\d[\d,]*\.?\d*)\s?(trillion|billion|million|bn|mm|mn|b|m|t)\b",
                                  text, re.I)]
-    return max(vals) if vals else None
+
+
+def same_amount(a, b, tol=0.02):
+    """True if the two titles share a USD amount, within the tolerance."""
+    return any(abs(x - y) <= tol * max(x, y) for x in amounts_musd(a) for y in amounts_musd(b))
 
 
 def entity_of(text):
@@ -140,6 +150,33 @@ def lead_key(c):
     return hashlib.sha1((c.get("url") or c.get("name", "")).encode()).hexdigest()[:16]
 
 
+# "Chip-backed AI debt hits $232 billion": the size of the whole market, not a deal.
+_TOTAL = re.compile(r"\b(?:chip|gpu)s?\b.{0,40}\b(?:debt|loans?|borrowing|financing)\b(?:(?! as ).){0,12}"
+                    r"\b(?:hits?|tops?|topped|reach(?:es|ed)?|surpass(?:es|ed)?|pass(?:es|ed)?|exceeds?)\b", re.I)
+
+
+def market_total(title):
+    """True for a headline about the total amount of chip-backed debt outstanding."""
+    return bool(_TOTAL.search(headline(title))) and bool(re.search(r"\d", title))
+
+
+# Words nearly every headline here has. What is left (a company, a country, "20,000")
+# is what tells two stories apart when no watched company or USD amount does.
+COMMON = set("""ai chip chips gpu gpus nvidia backed loan loans debt financing finance financial deal deals billion
+million trillion bn won usd us compute data center centers cloud lender lenders lending lend credit facility term terms
+secures secured secure raises raised raise signs signed closes closed lands gets buy buys buying fund funds funding
+market markets infrastructure collateral lease leases bond bonds notes private bank banks big could may will can how why what
+their than more most over up down out first year years using use used company companies tech wall street hits
+tops risk risks growth plan plans talks early under platform amid about has have are be not but or group""".split())
+
+
+def distinctive(title):
+    text = re.sub(r"(?<=\d),(?=\d{3})", "", headline(title).lower()).replace("’", "'")
+    return {w for w in re.findall(r"[a-z0-9]+(?:\.[a-z0-9]+)*", text)
+            if len(w) > 2 and w not in STOP and w not in COMMON and not re.fullmatch(r"\d+(?:\.\d+)?(?:b|bn|m)?|20\d\d", w)
+            } | set(re.findall(r"(?<![\d$.])\d{4,6}(?![\d.])(?<!20\d\d)", text))
+
+
 def _date(s):
     m = re.match(r"(\d{4})-(\d{2})(?:-(\d{2}))?", s or "")
     if not m:
@@ -152,7 +189,10 @@ def same_story(a, b, window_days=WINDOW_DAYS):
     - same company and same USD amount (within 2%; not for the generic "Nvidia");
     - titles sharing at least half their words;
     - same named company (not the generic "Nvidia"), dated within 3 days,
-      and titles sharing at least 30% of their words (reworded headlines)."""
+      and titles sharing at least 30% of their words (reworded headlines);
+    - both report the total size of the chip-backed debt market;
+    - dated within 3 days, sharing a distinctive word (e.g. a borrower we do not
+      watch) and either the same USD amount or a second distinctive word."""
     da, db = _date(a.get("date")), _date(b.get("date"))
     if da and db and abs((da - db).days) > window_days:
         return False
@@ -161,15 +201,31 @@ def same_story(a, b, window_days=WINDOW_DAYS):
         return True
     if ka and kb and ka[0] == kb[0] and ka[0] != "Nvidia" and abs(ka[1] - kb[1]) <= 0.02 * max(ka[1], kb[1]):
         return True   # "$1 billion" and "$1.008 billion" from the same company
+    ma, mb = market_total(a.get("name", "")), market_total(b.get("name", ""))
+    if ma or mb:
+        return ma and mb
     ta, tb = tokens(a.get("name", "")), tokens(b.get("name", ""))
     if not ta or not tb:
         return False
     overlap = len(ta & tb) / len(ta | tb)
     if overlap >= 0.5:
         return True
-    ea = entity_of(a.get("name", ""))
-    return (overlap >= 0.3 and ea not in (None, "Nvidia") and ea == entity_of(b.get("name", ""))
-            and da is not None and db is not None and abs((da - db).days) <= 3)
+    if da is None or db is None or abs((da - db).days) > 3:
+        return False
+    ea, eb = entity_of(a.get("name", "")), entity_of(b.get("name", ""))
+    if overlap >= 0.3 and ea not in (None, "Nvidia") and ea == eb:
+        return True
+    if ea and eb and ea != eb and "Nvidia" not in (ea, eb):
+        if not same_amount(a.get("name", ""), b.get("name", "")):
+            return False   # two different named companies
+    shared = distinctive(a.get("name", "")) & distinctive(b.get("name", ""))
+    if not shared:
+        return False
+    if amounts_musd(a.get("name", "")) and amounts_musd(b.get("name", "")):
+        return same_amount(a.get("name", ""), b.get("name", ""))
+    # A watched company alone is not enough: it has many stories a week.
+    names = {w for n, rx in ENTITIES for w in shared if re.search(rx, w)}
+    return len(shared - names) >= 2
 
 
 def rank(d):

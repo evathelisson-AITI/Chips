@@ -8,6 +8,9 @@ let S = null;            // last state from the server
 let tab = 'leads';
 let openKey = null;      // the card whose form is open
 let adding = false;
+let confirming = null;   // {key, ver}: the lead whose publish summary is open
+let formNote = null;     // what is still missing, shown on top of the open form
+let showBackground = false;
 let toastTimer = null;
 let undoToken = null;    // token of the last save, sent back to undo it
 
@@ -43,20 +46,6 @@ function fmtDate(s) {
 
 const TIERS = { primary: 'Primary source', rating: 'Rating agency', press1: 'Reuters / Bloomberg / FT',
                 press2: 'Trade press', other: 'Other outlet', spam: 'Spam outlet' };
-
-function suggestion(text) {
-  if (!text || /^REVIEW-manually/.test(text)) return null;
-  const m = /^([A-Z-]+?)(?:-(candidate|suggested|ONLY|SOURCE))?\s*(?:\((.*)\))?\s*$/.exec(text);
-  let cls = 'neutral', label = text;
-  if (/^VERIFIED/.test(text)) { cls = 'good'; label = 'Looks VERIFIED-able'; }
-  else if (/^REPORTED/.test(text)) { cls = 'ok'; label = 'Looks REPORTED-able'; }
-  else if (/^REJECT/.test(text)) { cls = 'bad'; label = 'Suggested reject'; }
-  else if (/^NEEDS-PRIMARY/.test(text)) { cls = 'warn'; label = 'Needs a primary source'; }
-  else if (/^COMMENTARY/.test(text)) { cls = 'warn'; label = 'Commentary, no deal'; }
-  else if (/^LINK-TO/.test(text)) { cls = 'warn'; label = text.replace(/\s*\(.*/, '').replace('LINK-TO', 'Related to'); }
-  const why = m && m[3] ? m[3] : '';
-  return h('div', { class: 'sugg ' + cls }, h('b', { text: label }), why ? ' — ' + why : '');
-}
 
 // ------------------------------------------------------------ network
 const LOCAL = /^(127\.0\.0\.1|localhost)$/.test(location.hostname);
@@ -159,6 +148,7 @@ function dealForm(item) {
       ? `${auto.length} empty detail field${auto.length > 1 ? 's were' : ' was'} suggested from the stored text (highlighted). Check before saving.`
       : `Filled in automatically from the headlines and known sources (highlighted fields). Open the source, correct anything that differs, then choose VERIFIED or REPORTED.` }) : null;
   const form = h('form', { class: 'deal-form', novalidate: true },
+    formNote ? h('p', { class: 'warn-note', text: formNote }) : null,
     autoNote,
     h('div', { class: 'grid' },
       field('Deal name', inp('name', { placeholder: 'Who borrowed what from whom, e.g. "IREN $2.4bn GPU financing (Blue Owl-led)"' }), null, true),
@@ -196,7 +186,7 @@ function dealForm(item) {
     err,
     h('div', { class: 'form-actions' },
       h('button', { type: 'submit', class: 'btn primary', text: isEdit ? 'Save changes' : 'Publish to site' }),
-      h('button', { type: 'button', class: 'btn ghost', text: 'Cancel', onclick: () => { openKey = null; adding = false; render(); } })));
+      h('button', { type: 'button', class: 'btn ghost', text: 'Cancel', onclick: () => { openKey = null; adding = false; formNote = null; render(); } })));
 
   form.addEventListener('submit', async ev => {
     ev.preventDefault();
@@ -210,8 +200,8 @@ function dealForm(item) {
     const btn = form.querySelector('button[type=submit]');
     btn.disabled = true;
     try {
-      const r = await api('approve', { kind: item.kind, ref: item.ref, form: values });
-      saved(r); openKey = null; adding = false;
+      const r = await api('approve', { kind: item.kind, ref: item.ref, also: item.also || [], form: values });
+      saved(r); openKey = null; formNote = null; adding = false;
       render(); toast(r.message);
     } catch (e) {
       err.textContent = e.message;
@@ -231,26 +221,121 @@ function dealForm(item) {
 }
 
 // ------------------------------------------------------------ cards
+const REQUIRED = [['name', 'deal name'], ['date', 'date'], ['type', 'type'], ['amount', 'amount'],
+  ['status', 'status'], ['terms', 'terms'], ['src', 'source']];
+
+// VERIFIED / REPORTED on a lead: show what will be published, then one more click.
+// If something required is missing, open the form with the flag already chosen.
+function choose(item, ver) {
+  const key = item.kind + ':' + item.ref;
+  item.draft.ver = ver;
+  adding = false;
+  formNote = null;
+  const missing = REQUIRED.filter(([k]) => !item.draft[k]).map(([, label]) => label);
+  if (ver === 'VERIFIED' && !item.draft.url) missing.push('link to the source');
+  if (missing.length) {
+    formNote = 'Almost there. Read the source, then fill in: ' + missing.join(', ') + '.';
+    openKey = key; confirming = null; render(); focusForm(key);
+    return;
+  }
+  confirming = { key, ver }; openKey = null; render();
+  const el = document.querySelector(`[data-key="${CSS.escape(key)}"] .confirm .primary`);
+  if (el) { el.focus({ preventScroll: true }); el.closest('.confirm').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+}
+
+function confirmPanel(item, ver) {
+  const d = item.draft;
+  const collateral = (COLLATERAL_OPTS.find(([v]) => v === d.collateral) || [])[1];
+  const rows = [['Deal', d.name], ['Date', fmtDate(d.date)], ['Type', d.type], ['Amount', d.amount], ['Status', d.status],
+    ['Lenders', d.lenders], ['Rate', d.rate], ['Collateral', collateral || 'Not classified yet'], ['Terms', d.terms], ['Source', d.src]];
+  const warn = ver === 'VERIFIED' && !item.primary_source
+    ? 'The link below is a press article. VERIFIED means you read a filing or the company’s own release: change the link, or choose REPORTED.' : null;
+  return h('div', { class: 'confirm', role: 'group', 'aria-label': 'Check before publishing' },
+    h('h4', { text: 'Does this match the source?' }),
+    h('p', { class: 'muted', text: 'These details were guessed from the headlines. Compare them with the source before you publish.' }),
+    warn ? h('p', { class: 'warn-note', text: warn }) : null,
+    h('dl', {}, rows.filter(([, v]) => v).map(([k, v]) => h('div', {}, h('dt', { text: k }), h('dd', { text: v })))),
+    h('div', { class: 'links' }, ext(d.url, 'Open this source ↗', 'open')),
+    h('div', { class: 'form-actions' },
+      h('button', { type: 'button', class: 'btn primary', text: 'Yes, publish as ' + ver, onclick: async ev => {
+        ev.target.disabled = true;
+        const values = {};
+        for (const k of ['date', 'name', 'type', 'amount', 'terms', 'status', 'src', 'url', ...EXTRA]) values[k] = String(d[k] || '');
+        values.ver = ver;
+        const ok = await send('approve', { kind: item.kind, ref: item.ref, also: item.also, form: values }, () => { confirming = null; });
+        if (!ok) ev.target.disabled = false;
+      } }),
+      h('button', { type: 'button', class: 'btn', text: 'Change details', onclick: () => {
+        const key = item.kind + ':' + item.ref;
+        confirming = null; formNote = null; openKey = key; render(); focusForm(key);
+      } }),
+      h('button', { type: 'button', class: 'btn ghost', text: 'Cancel', onclick: () => { d.ver = ''; confirming = null; render(); } })));
+}
+
+function decideButton(cls, title, sub, onclick) {
+  return h('button', { type: 'button', class: 'decide ' + cls, onclick }, h('b', { text: title }), h('small', { text: sub }));
+}
+
+function drop(item) {
+  const key = item.kind + ':' + item.ref;
+  send('reject', { kind: item.kind, ref: item.ref, also: item.also }, () => { if (openKey === key) openKey = null; });
+}
+
+function decisions(item) {
+  const buttons = [
+    decideButton('verified', 'VERIFIED', 'I read the filing or the company’s own release', () => choose(item, 'VERIFIED')),
+    decideButton('reported', 'REPORTED', 'It is a real deal, but only the press says so', () => choose(item, 'REPORTED')),
+    decideButton('no', 'Not a deal', 'Remove it from my list', () => drop(item)),
+  ];
+  if (item.section !== 'published' || !item.match) return h('div', { class: 'decisions' }, buttons);
+  // Publishing it again would count the deal twice, so clearing it is the main choice here.
+  return h('div', {},
+    h('p', { class: 'match' }, 'Same deal as ', h('b', { text: item.match.name }), '?'),
+    h('div', { class: 'decisions two' },
+      decideButton('no', 'Yes, clear it', 'It is already on my site', () => drop(item)),
+      decideButton('', 'Show my entry', 'To correct or complete it', () => {
+        tab = 'published'; openKey = 'published:' + item.match.ref; confirming = null; formNote = null;
+        render(); focusForm(openKey);
+      })),
+    h('details', { class: 'more' }, h('summary', { text: 'No, it is a different deal' }),
+      h('div', { class: 'decisions' }, buttons)));
+}
+
+// Published tab: the current flag is pressed in; clicking the other one saves it.
+function flagSwitch(item) {
+  const btn = (ver, sub) => h('button', { type: 'button', class: 'flag ver-' + ver.toLowerCase() + (item.ver === ver ? ' on' : ''),
+    'aria-pressed': String(item.ver === ver), title: sub, text: ver, onclick: () => {
+      if (item.ver === ver) return;
+      if (ver === 'VERIFIED' && !item.url) {
+        item.draft.ver = ver;
+        formNote = 'VERIFIED needs a link to the filing or the company’s own release. Add it, then save.';
+        openKey = 'published:' + item.ref; render(); focusForm(openKey, 'url');
+        return;
+      }
+      send('flag', { ref: item.ref, ver });
+    } });
+  return h('div', { class: 'flags', role: 'group', 'aria-label': 'How was this deal checked?' },
+    btn('VERIFIED', 'You read the filing or the company’s own release'), btn('REPORTED', 'Press coverage only'));
+}
+
 function card(item) {
   const key = item.kind + ':' + item.ref;
   const open = openKey === key;
   const hint = item.hint || {};
   const pub = item.kind === 'published';
-
-  const badges = [];
-  if (pub) badges.push(h('span', { class: 'badge ver-' + item.ver.toLowerCase(), text: item.ver }));
-  else if (item.kind === 'candidate') badges.push(h('span', { class: 'badge new', text: 'New from watch' }));
-  if (item.followup) badges.push(h('span', { class: 'badge', text: 'Follow-up' }));
+  const deciding = !pub && confirming && confirming.key === key;
 
   const meta = h('div', { class: 'meta-line' },
     h('span', { text: fmtDate(item.date) }),
     item.outlet ? h('span', { text: item.outlet }) : null,
     !pub && hint.tier ? h('span', { class: 'tier tier-' + hint.tier, text: TIERS[hint.tier] || hint.tier }) : null,
-    ...badges);
+    item.followup ? h('span', { class: 'badge', text: 'Follow-up' }) : null);
 
+  const primary = new Set(hint.primary_links || []);
+  for (const s of item.sources) if (!pub && s.outlet === 'sec.gov') primary.add(s.url);
   const links = h('div', { class: 'links' },
     ext(item.url, pub ? 'Source ↗' : 'Open source ↗', 'open'),
-    ...(hint.primary_links || []).map(u => ext(u, 'Primary source ↗', 'primary-link')));
+    [...primary].filter(u => u !== item.url).map(u => ext(u, /sec\.gov/.test(u) ? 'SEC filing ↗' : 'Primary source ↗', 'primary-link')));
 
   let more = null;
   if (item.sources.length) {
@@ -262,7 +347,7 @@ function card(item) {
   }
 
   let search = null;
-  if (!pub && (hint.search_links || []).length) {
+  if (!pub && (item.section === 'deal' || item.section === 'planned') && (hint.search_links || []).length) {
     search = h('div', { class: 'search' }, h('span', { class: 'muted', text: 'Find the primary source: ' }),
       hint.search_links.map((u, i) => [i ? ' · ' : '', ext(u, /sec\.gov/.test(u) ? 'SEC EDGAR' : 'Press-release wires')]));
   }
@@ -273,26 +358,51 @@ function card(item) {
     pub ? h('p', { class: 'facts' },
       [item.type, item.amount, item.status].filter(Boolean).join(' · ')) : null,
     pub && item.terms ? h('p', { class: 'terms', text: item.terms }) : null,
-    !pub ? suggestion(hint.suggestion) : null,
-    !pub && item.excerpt ? h('p', { class: 'excerpt', title: 'Feed excerpt, for you only. Not published.', text: item.excerpt }) : null,
-    links, more, search);
+    !pub && item.section !== 'deal' && item.reason && !item.match ? h('p', { class: 'why', text: item.reason }) : null,
+    links, more, search,
+    pub ? flagSwitch(item) : null);
 
-  const actions = h('div', { class: 'card-actions' },
-    open ? null : h('button', { type: 'button', class: pub ? 'btn' : 'btn primary', text: pub ? 'Edit' : 'Approve…',
-      onclick: () => { openKey = key; adding = false; render(); focusForm(key); } }),
-    h('button', { type: 'button', class: 'btn ' + (pub ? 'ghost danger' : 'ghost'), text: pub ? 'Remove' : 'Reject',
-      onclick: () => {
-        if (pub && !confirm('Take "' + item.name + '" off the site?')) return;
-        send('reject', { kind: item.kind, ref: item.ref }, () => { if (openKey === key) openKey = null; });
-      } }));
+  const actions = !pub ? null : h('div', { class: 'card-actions' },
+    open ? null : h('button', { type: 'button', class: 'btn', text: 'Edit',
+      onclick: () => { openKey = key; adding = false; formNote = null; render(); focusForm(key); } }),
+    h('button', { type: 'button', class: 'btn ghost danger', text: 'Remove', onclick: () => {
+      if (confirm('Take "' + item.name + '" off the site?')) drop(item);
+    } }));
 
-  return h('article', { class: 'card' + (open ? ' open' : ''), 'data-key': key },
+  return h('article', { class: 'card' + (open || deciding ? ' open' : ''), 'data-key': key },
     h('div', { class: 'card-row' }, body, actions),
+    pub || open || deciding ? null : decisions(item),
+    deciding ? confirmPanel(item, confirming.ver) : null,
     open ? dealForm(item) : null);
 }
 
-function focusForm(key) {
-  const el = document.querySelector(`[data-key="${CSS.escape(key)}"] input[name=name]`);
+function clearButton(items) {
+  const n = items.reduce((sum, i) => sum + 1 + i.also.length, 0);
+  return h('button', { type: 'button', class: 'btn', text: `Clear all ${n} background leads`, onclick: () => {
+    if (!confirm(`Remove these ${n} leads from your list? You can undo it right after.`)) return;
+    const keys = items.flatMap(i => [i.ref, ...i.also]);
+    send('reject', { kind: 'candidate', ref: keys[0], also: keys.slice(1), bulk: true });
+  } });
+}
+
+function leadSections() {
+  return S.sections.map(({ id, label }) => {
+    const items = S.leads.filter(i => i.section === id);
+    if (!items.length) return null;
+    const title = [label + ' ', h('span', { class: 'count', text: items.length })];
+    if (id !== 'background') return h('section', { class: 'group' }, h('h2', {}, title), items.map(card));
+    const box = h('details', { class: 'group background', open: showBackground },
+      h('summary', {}, h('h2', {}, title)),
+      h('p', { class: 'help', text: 'Market totals, opinion and stock news. Skim the headlines, then clear them together.' }),
+      items.some(i => i.kind === 'candidate') ? clearButton(items.filter(i => i.kind === 'candidate')) : null,
+      items.map(card));
+    box.addEventListener('toggle', () => { showBackground = box.open; });
+    return box;
+  });
+}
+
+function focusForm(key, name = 'name') {
+  const el = document.querySelector(`[data-key="${CSS.escape(key)}"] input[name=${name}]`);
   if (el) { el.focus(); el.closest('.card').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
 }
 
@@ -322,7 +432,7 @@ function render() {
   $('logout').classList.toggle('hidden', !web);
   $('foot-web').classList.toggle('hidden', !web);
   $('foot-local').classList.toggle('hidden', web);
-  $('n-leads').textContent = S.leads.length;
+  $('n-leads').textContent = S.leads.filter(i => i.section !== 'background').length;
   $('n-published').textContent = S.published.length;
   $('updated').textContent = S.updated ? 'Data file: ' + S.updated : '';
   document.querySelectorAll('.tab').forEach(b => {
@@ -341,16 +451,16 @@ function render() {
       ? 'Nothing left to review. New leads appear here after the next weekly watch run (Mondays).'
       : 'No published deals yet.' }));
   }
-  kids.push(...items.map(card));
+  kids.push(...(tab === 'leads' ? leadSections() : items.map(card)).filter(Boolean));
   $('list').replaceChildren(...kids);
 }
 
 document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => {
-    tab = b.dataset.tab; openKey = null; render();
+    tab = b.dataset.tab; openKey = null; confirming = null; formNote = null; render();
   }));
   $('add').addEventListener('click', () => {
-    adding = true; openKey = null; render();
+    adding = true; openKey = null; confirming = null; formNote = null; render();
     const el = document.querySelector('.new-card input[name=name]');
     if (el) { el.focus(); el.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
   });

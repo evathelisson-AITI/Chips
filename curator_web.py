@@ -275,7 +275,7 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(200, {"ok": True}, cookie=f"{COOKIE}=; Path=/; Max-Age=0; Secure; HttpOnly; SameSite=Strict")
         if not session_ok(s, self._cookie()):
             return self._send(401, {"error": "Please log in."})
-        if action not in ("approve", "reject", "undo"):
+        if action not in ("approve", "reject", "flag", "undo"):
             return self._send(404, {"error": "not found"})
         try:
             self._send(200, run(action, body, s, self.gh))

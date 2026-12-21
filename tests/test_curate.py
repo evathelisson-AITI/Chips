@@ -85,6 +85,45 @@ class Curate(unittest.TestCase):
             seed = update_seed.current_payload(f.read())
         self.assertIn(pending["id"], [d["id"] for d in seed["deals"]])
 
+    def test_flag_is_one_click(self):
+        before = self.db()
+        with_url = next(d for d in before["deals"] if d["ver"] == "REPORTED" and d.get("url"))
+        without = next(d for d in before["deals"] if d["ver"] == "REPORTED" and not d.get("url"))
+        curate.act("flag", {"ref": with_url["id"], "ver": "VERIFIED"})
+        row = next(d for d in self.db()["deals"] if d["id"] == with_url["id"])
+        self.assertEqual(row, {**with_url, "ver": "VERIFIED"}, "only the flag changes")
+        with open(self.path(curate.APP), encoding="utf-8") as f:
+            self.assertIn(row, update_seed.current_payload(f.read())["deals"])
+        curate.act("undo", {})
+        self.assertEqual(self.db(), before)
+        with self.assertRaisesRegex(curate.Invalid, "link"):
+            curate.act("flag", {"ref": without["id"], "ver": "VERIFIED"})
+        with self.assertRaisesRegex(curate.Invalid, "Choose"):
+            curate.act("flag", {"ref": with_url["id"], "ver": "PENDING REVIEW"})
+        pending = next(d for d in before["deals"] if d["ver"] == "PENDING REVIEW")
+        with self.assertRaisesRegex(curate.Invalid, "Choose"):
+            curate.act("flag", {"ref": pending["id"], "ver": "VERIFIED"})
+
+    def test_a_decision_covers_the_whole_story(self):
+        def lead(n, name):
+            return {"_tier": 2, "_summary": "x", "date": "2026-11-11", "name": name, "url": f"https://example.com/{n}",
+                    "outlet": "Blog", "ver": "PENDING REVIEW"}
+        with open(self.path(curate.CANDIDATES), "w", encoding="utf-8") as f:
+            json.dump([lead(1, "Acme secures $1bn GPU-backed loan"), lead(2, "Acme secures $1bn GPU-backed loan from bank"),
+                       lead(3, "Chip-backed AI debt hits $232 billion"), lead(4, "AI chip debt reaches $232bn")], f)
+        deal, total = [l for l in curate.state()["leads"] if l["kind"] == "candidate"]
+        self.assertEqual((deal["section"], total["section"]), ("deal", "background"))
+        self.assertFalse(deal["draft"]["ver"], "the flag is never prefilled")
+        curate.act("approve", {"kind": "candidate", "ref": deal["ref"], "also": deal["also"], "form": FORM})
+        row = next(d for d in self.db()["deals"] if d["name"] == "Test deal")
+        self.assertEqual(len(row["sources"]), 1)
+        self.assertFalse([k for k in row if k.startswith("_")])
+        r = curate.act("reject", {"kind": "candidate", "ref": total["ref"], "also": total["also"] + ["unknown"], "bulk": True})
+        self.assertEqual(r["message"], "Cleared 2 background leads")
+        self.assertFalse([l for l in curate.state()["leads"] if l["kind"] == "candidate"])
+        with self.assertRaises(curate.Invalid):
+            curate.act("reject", {"kind": "candidate", "ref": total["ref"], "also": "all"})
+
     def test_reject_and_undo(self):
         before = self.db()
         pending = next(d for d in before["deals"] if d["ver"] == "PENDING REVIEW")

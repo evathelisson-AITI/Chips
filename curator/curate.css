@@ -65,11 +65,6 @@ main{padding-top:20px;padding-bottom:40px}
 .tier-spam{color:var(--red);border-color:var(--red)}
 .facts{font-size:13.5px;color:var(--muted)}
 .terms{font-size:14px;margin-top:4px}
-.sugg{font-size:13.5px;margin:6px 0;padding:6px 10px;border-radius:8px;background:var(--bg-2);border-left:3px solid var(--faint)}
-.sugg.good{border-left-color:var(--green)}
-.sugg.ok{border-left-color:var(--teal)}
-.sugg.warn{border-left-color:var(--amber)}
-.sugg.bad{border-left-color:var(--red)}
 .excerpt{font-size:13.5px;color:var(--muted);font-style:italic;margin:6px 0;overflow-wrap:anywhere}
 .links{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;margin-top:6px}
 .links .open{font-weight:600}
@@ -129,3 +124,42 @@ details.extra summary{cursor:pointer;font-size:13px;color:var(--muted);margin-bo
 .login{max-width:380px;margin:48px auto;display:flex;flex-direction:column;gap:12px}
 .login h2{font-size:22px;font-weight:600}
 .login input{width:100%}
+
+/* Review steps, sections and one-click decisions */
+.steps{margin:0 0 24px 20px;max-width:70ch;font-size:14.5px}
+.steps li{margin:4px 0;padding-left:4px}
+.group{margin-bottom:32px}
+.group h2{font-size:18px;font-weight:600;margin-bottom:12px}
+.group.background>summary{cursor:pointer}
+.group.background>summary h2{display:inline-block}
+.group.background>.btn{margin-bottom:16px}
+.why,.match{font-size:14px;color:var(--muted);margin:2px 0 6px}
+.match{margin-top:12px}
+.match b{color:var(--ink)}
+.decisions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.decisions.two{grid-template-columns:repeat(2,1fr);margin-top:8px}
+.decide{text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 12px;cursor:pointer}
+.decide b{display:block;font-size:14px}
+.decide small{display:block;font-size:12.5px;line-height:1.4;color:var(--muted)}
+.decide:hover{border-color:var(--faint);background:var(--bg-2)}
+.decide.verified{border-color:var(--green)}
+.decide.verified b{color:var(--green)}
+.decide.reported{border-color:var(--amber)}
+.decide.reported b{color:var(--amber)}
+.confirm{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.confirm h4{font-size:15.5px;font-weight:600}
+.confirm dl{margin:12px 0}
+.confirm dl div{display:grid;grid-template-columns:100px 1fr;gap:12px;padding:4px 0;font-size:14px}
+.confirm dt{color:var(--muted)}
+.confirm dd{overflow-wrap:anywhere}
+.confirm .form-actions{margin-top:14px;flex-wrap:wrap}
+.warn-note{font-size:14px;background:color-mix(in srgb,var(--amber) 14%,transparent);border-radius:8px;padding:10px 12px;margin:10px 0}
+.flags{display:inline-flex;margin-top:12px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.flag{border:0;background:var(--bg);color:var(--muted);padding:7px 14px;font-size:13px;font-weight:600;cursor:pointer}
+.flag+.flag{border-left:1px solid var(--line)}
+.flag:hover{background:var(--bg-2)}
+.flag.on{color:var(--bg);cursor:default}
+.flag.on.ver-verified{background:var(--green)}
+.flag.on.ver-reported{background:var(--amber)}
+.flag:focus-visible{outline-offset:-2px}
+@media (max-width:640px){.decisions,.decisions.two{grid-template-columns:1fr}}

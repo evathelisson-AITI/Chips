@@ -1,0 +1,541 @@
+{
+ "_comment": "The 84 open leads of 2026-12-21. 'story' labels the ones checked by hand; tests/test_triage.py uses them.",
+ "leads": [
+  {
+   "date": "2026-12-17",
+   "name": "Corvex, Inc. (MOVE) (CIK 0001734750) - 8-K matching \"GPU\" \"collateral\"",
+   "outlet": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026130574/0001213900-26-130574-index.htm"
+  },
+  {
+   "date": "2026-12-18",
+   "name": "SharonAI Holdings Inc. - 8-K (1.01 material agreement)",
+   "outlet": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226057289/0001493152-26-057289-index.htm",
+   "story": "sharon-ai-brookfield"
+  },
+  {
+   "date": "2026-12-18",
+   "name": "Sharon AI Secures US$400 Million GPU-Backed Debt Facility with Brookfield - PR Newswire",
+   "outlet": "PR Newswire",
+   "url": "https://lead.example/2",
+   "story": "sharon-ai-brookfield"
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Core Scientific, Inc./tx - 8-K (2.03 new financial obligation)",
+   "outlet": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000037/0001839341-26-000037-index.htm"
+  },
+  {
+   "date": "2026-12-08",
+   "name": "CoreWeave’s $1.9 Billion Disclosure Raises a Red Flag for AI Lenders - Disruption Banking",
+   "outlet": "Disruption Banking",
+   "url": "https://lead.example/4"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "AI Chip-Backed Debt Hits $232 Billion: Could Nvidia's GPU Boom Become a Credit Risk? - WEEX",
+   "outlet": "WEEX",
+   "url": "https://lead.example/5",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Chip-backed AI debt deals surpass $200bn - Financial Times",
+   "outlet": "Financial Times",
+   "url": "https://lead.example/6",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Chip-backed AI financing reaches $232 billion; JPMorgan Chase forecasts demand will be four times that of data center financing by 2031. - 富途牛牛",
+   "outlet": "富途牛牛",
+   "url": "https://lead.example/7",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Chip-backed financing for AI reaches $232 billion - 富途牛牛",
+   "outlet": "富途牛牛",
+   "url": "https://lead.example/8",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "CoreWeave Closes $4.3 Billion Investment-Grade Financing Facility, Further Capitalizing on the Strength of its Contracted Customer Demand - Business Wire",
+   "outlet": "Business Wire",
+   "url": "https://lead.example/9"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "AI Chip Debt Hits $232 Billion as Nvidia, Anthropic and SpaceX Fuel a New Credit Market - CryptoRank",
+   "outlet": "CryptoRank",
+   "url": "https://lead.example/10",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Chip-backed loans top $232b, rivaling shale revolution in credit creation - 헤럴드경제",
+   "outlet": "헤럴드경제",
+   "url": "https://lead.example/11",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-15",
+   "name": "Chip-backed AI debt hits $232 billion, Meta reportedly eyes chip leases - Crypto Briefing",
+   "outlet": "Crypto Briefing",
+   "url": "https://lead.example/12",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-16",
+   "name": "AI Chip-Backed Loans Top 309 Trillion Won as SPVs Lease Out Semiconductors - Seoul Economic Daily",
+   "outlet": "Seoul Economic Daily",
+   "url": "https://lead.example/13",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-16",
+   "name": "Goldman Sachs and Apollo reportedly weigh $17 billion chip debt deal for Anthropic - Crypto Briefing",
+   "outlet": "Crypto Briefing",
+   "url": "https://lead.example/14",
+   "story": "anthropic-17bn"
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Hyundai signs Korea's first GPU-backed loan: $1.31B for 20,000 chips - Dealroom",
+   "outlet": "Dealroom",
+   "url": "https://lead.example/15",
+   "story": "hyundai-kdb"
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Hyundai GPU Loan: $1.3B for 20,000 GPUs - shattered.io",
+   "outlet": "shattered.io",
+   "url": "https://lead.example/16",
+   "story": "hyundai-kdb"
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Hyundai Lands $1.3 Billion Loan to Buy 20,000 GPUs for Self-Driving AI - Electric Vehicles",
+   "outlet": "Electric Vehicles",
+   "url": "https://lead.example/17",
+   "story": "hyundai-kdb"
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Hyundai signs 2.2 trillion won financing for 20,000 GPUs, a Korean first - MLQ.ai",
+   "outlet": "MLQ.ai",
+   "url": "https://lead.example/18",
+   "story": "hyundai-kdb"
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Anthropic in Early Talks for $17 Billion Nvidia Chip Financing Under $500 Billion Platform - Disruption Banking",
+   "outlet": "Disruption Banking",
+   "url": "https://lead.example/19",
+   "story": "anthropic-17bn"
+  },
+  {
+   "date": "2026-12-18",
+   "name": "SharonAI Secures Up to $400 Million in GPU-Backed Term Loans From Brookfield - TradingView",
+   "outlet": "TradingView",
+   "url": "https://lead.example/20",
+   "story": "sharon-ai-brookfield"
+  },
+  {
+   "date": "2026-12-18",
+   "name": "How Is Goldman Sachs Group (GS) Using GPU Backed Loans To Fund AI Growth? - Yahoo Finance",
+   "outlet": "Yahoo Finance",
+   "url": "https://lead.example/21"
+  },
+  {
+   "date": "2026-12-18",
+   "name": "South Korea's KDB Arranges 1.76 Trillion Won GPU Financing for Hyundai Motor Group's AI Infrastructure, a First for the Country - BigGo Finance",
+   "outlet": "BigGo Finance",
+   "url": "https://lead.example/22",
+   "story": "hyundai-kdb"
+  },
+  {
+   "date": "2026-12-18",
+   "name": "CoreWeave faces financial risks from $47B debt: NYT - Crypto Briefing",
+   "outlet": "Crypto Briefing",
+   "url": "https://lead.example/23"
+  },
+  {
+   "date": "2026-12-19",
+   "name": "Most of SpaceX’s $32 billion chip-backed debt p... - Pluang",
+   "outlet": "Pluang",
+   "url": "https://lead.example/24"
+  },
+  {
+   "date": "2026-12-20",
+   "name": "OpenAI faces tighter terms on chip-backed loans - Traders Union",
+   "outlet": "Traders Union",
+   "url": "https://lead.example/25"
+  },
+  {
+   "date": "2026-12-20",
+   "name": "FT: Lenders Force OpenAI Chip-Backed Debt to Three-Year Terms From Five on $45B 2026 Cash Burn - AI Weekly",
+   "outlet": "AI Weekly",
+   "url": "https://lead.example/26"
+  },
+  {
+   "date": "2026-12-20",
+   "name": "OpenAI Financing Terms Tighten as Lenders Push Chip-Backed Loan Maturities Down to Three Years - BigGo Finance",
+   "outlet": "BigGo Finance",
+   "url": "https://lead.example/27"
+  },
+  {
+   "date": "2026-12-20",
+   "name": "Lenders Push OpenAI to Shorten Chip-Backed Loan Terms as Credit Doubts Build - TradingView",
+   "outlet": "TradingView",
+   "url": "https://lead.example/28"
+  },
+  {
+   "date": "2026-12-20",
+   "name": "OpenAI Faces Three-Year Chip Loan Terms as 2026 Burn Hits $45B - AI Weekly",
+   "outlet": "AI Weekly",
+   "url": "https://lead.example/29"
+  },
+  {
+   "date": "2026-12-21",
+   "name": "OpenAI chip-backed debt squeeze: grow or ‘sell compute capacity’ - The Next Web",
+   "outlet": "The Next Web",
+   "url": "https://lead.example/30"
+  },
+  {
+   "date": "2026-12-21",
+   "name": "'Big Short' Investor Steve Eisman Says CoreWeave Could Go Bankrupt and Sketched a $100 Million Bet Against Its Debt. CRWV Still Soared 36% Last Week - 24/7 Wall St.",
+   "outlet": "24/7 Wall St.",
+   "url": "https://lead.example/31",
+   "_signal": "stress"
+  },
+  {
+   "date": "2026-12-21",
+   "name": "CoreWeave may need a co-signer as lenders doubt OpenAI - TheStreet",
+   "outlet": "TheStreet",
+   "url": "https://lead.example/32"
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Weekly Recap: CoreWeave revenue rose 168% and announced about $9.5 billion in financing - TradingView",
+   "outlet": "TradingView",
+   "url": "https://lead.example/33"
+  },
+  {
+   "date": "2026-12-21",
+   "name": "“Close to a Trillion Dollars” of AI Debt Is Coming. Oracle and CoreWeave Will Pay Up to Get Theirs - TIKR.com",
+   "outlet": "TIKR.com",
+   "url": "https://lead.example/34"
+  },
+  {
+   "date": "2026-12-21",
+   "name": "CoreWeave Is the Real Loser in OpenAI’s Lender Squeeze. $22.4 Billion Says Why - TIKR.com",
+   "outlet": "TIKR.com",
+   "url": "https://lead.example/35"
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Weekly Recap: SPCX expands chip lease to up to $51.3 billion and reports Q3 revenue up 161% - TradingView",
+   "outlet": "TradingView",
+   "url": "https://lead.example/36"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "NVIDIA CORP - 10-Q (periodic report: check the debt note) - full text matches \"GPU\" \"collateral\"",
+   "outlet": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Soluna and Applied Digital Close Dorothy 3 Joint Venture; ChronoScale Signs $1 Billion+ Lease for 52 MW+ AI Data Center - PR Newswire",
+   "outlet": "PR Newswire",
+   "url": "https://lead.example/38"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "CoreWeave, Inc. - 8-K (1.01 material agreement, 2.03 new financial obligation) - full text matches \"GPU\" \"collateral\" + \"delayed draw term loan\" \"GPU\"",
+   "outlet": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/0001769628-26-000496-index.htm"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Applied Digital Corp. - 8-K (1.01 material agreement, 2.03 new financial obligation)",
+   "outlet": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/0001493152-26-056589-index.htm"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Fitch Rates CoreWeave Financing DDTL IV-V, LLC's Senior Secured Term Loan at 'A-' ; Stable Outlook - Fitch Ratings",
+   "outlet": "Fitch Ratings",
+   "url": "https://lead.example/41"
+  },
+  {
+   "date": "2026-12-06",
+   "name": "CoreWeave prices $4.3 billion GPU-backed loan to fund AI expansion - Investing.com Nigeria",
+   "outlet": "Investing.com Nigeria",
+   "url": "https://lead.example/42"
+  },
+  {
+   "date": "2026-12-07",
+   "name": "CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027 - CoreWeave",
+   "outlet": "CoreWeave",
+   "url": "https://lead.example/43"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Apollo CEO says chip-backed SpaceX loans beat bonds on returns and safety - Crypto Briefing",
+   "outlet": "Crypto Briefing",
+   "url": "https://lead.example/44"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Rate Relief | CoreWeave’s Meta-Backed Loan and the NAV Cushion - Enverus",
+   "outlet": "Enverus",
+   "url": "https://lead.example/45"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "GPU-backed debt faces valuation and technology obsolescence risks - Beinsure",
+   "outlet": "Beinsure",
+   "url": "https://lead.example/46"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Musk flags AI financing hurdles, citing Meta’s debt-raising challenges as Nscale pauses data center work - TradingView",
+   "outlet": "TradingView",
+   "url": "https://lead.example/47"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "USD.AI: Compute IQ launches a 100-point model for GPU-backed loans - 11 Dec 2026 - TradingView",
+   "outlet": "TradingView",
+   "url": "https://lead.example/48"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues - Yahoo Finance",
+   "outlet": "Yahoo Finance",
+   "url": "https://lead.example/49"
+  },
+  {
+   "date": "2026-12-13",
+   "name": "Chip-backed AI debt passes $200bn as lenders bet GPUs hold their value - Startup Fortune",
+   "outlet": "Startup Fortune",
+   "url": "https://lead.example/50",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-13",
+   "name": "Chip-Backed AI Debt Tops $200B, FT Says; Half Since October - FourWeekMBA",
+   "outlet": "FourWeekMBA",
+   "url": "https://lead.example/51",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Chip-backed AI debt deals surpass $200bn",
+   "outlet": "Financial Times",
+   "url": "https://lead.example/52",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "2027 Will Be the Year of the Chip-Backed Bond - WSJ",
+   "outlet": "WSJ",
+   "url": "https://lead.example/53"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "AI chip debt reaches $232 billion as bitcoin falls below $47,000 - CoinDesk",
+   "outlet": "CoinDesk",
+   "url": "https://lead.example/54",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "AI chip-backed debt hits $232B, nearly all raised in 2026 - Dealroom",
+   "outlet": "Dealroom",
+   "url": "https://lead.example/55",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "TradFi News | AI Chip-Backed Debt Reaches $232 Billion as Two Deals Make Up 61% of the Total - TradingView",
+   "outlet": "TradingView",
+   "url": "https://lead.example/56",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "AI chip-backed debt reaches $232 billion as tech stocks fall - PrimeXBT",
+   "outlet": "PrimeXBT",
+   "url": "https://lead.example/57",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "AI Chip Debt Hits $232 Billion as Nvidia, Anthropic and SpaceX Fuel a New Credit Market - Coinpaper",
+   "outlet": "Coinpaper",
+   "url": "https://lead.example/58",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "AI Chip-Backed Loans Hit approximately $232 Billion; Moody's Assumes Zero Recovery Value After Three Years - BigGo Finance",
+   "outlet": "BigGo Finance",
+   "url": "https://lead.example/59",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "AI Chip-Collateralized Debt Tops $232 Billion as Neoclouds Brace for Consolidation Wave in Early 2027 - BigGo Finance",
+   "outlet": "BigGo Finance",
+   "url": "https://lead.example/60",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "AI Chip-Backed Borrowing Hits 307 Trillion Won, Demand Slump Could Hit Lenders - 파이낸셜뉴스",
+   "outlet": "파이낸셜뉴스",
+   "url": "https://lead.example/61",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-12-14",
+   "name": "AI Chip-Backed Debt Hits $232 Billion in FT Tally as Moody’s Sees Little Chip Value After Three Years - FinanceFeeds",
+   "outlet": "FinanceFeeds",
+   "url": "https://lead.example/62",
+   "story": "market-total-232bn"
+  },
+  {
+   "date": "2026-11-25",
+   "name": "SharonAI Holdings Inc. (SHAZ, SHAZW) (CIK 0002068385) - 424B3 matching \"GPU\" \"collateral\" + \"GPU-backed\"",
+   "outlet": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054222/0001493152-26-054222-index.htm"
+  },
+  {
+   "date": "2026-11-25",
+   "name": "SharonAI Holdings Inc. (SHAZ, SHAZW) (CIK 0002068385) - 424B3 matching \"GPU\" \"collateral\" + \"GPU-backed\"",
+   "outlet": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054223/0001493152-26-054223-index.htm"
+  },
+  {
+   "date": "2026-11-25",
+   "name": "SharonAI Holdings Inc. (SHAZ, SHAZW) (CIK 0002068385) - 424B3 matching \"GPU\" \"collateral\" + \"GPU-backed\"",
+   "outlet": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054225/0001493152-26-054225-index.htm"
+  },
+  {
+   "date": "2026-11-25",
+   "name": "SharonAI Holdings Inc. (SHAZ, SHAZW) (CIK 0002068385) - 424B3 matching \"GPU\" \"collateral\" + \"GPU-backed\"",
+   "outlet": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054224/0001493152-26-054224-index.htm"
+  },
+  {
+   "date": "2026-11-30",
+   "name": "Vertical Data Inc. (VDTA) (CIK 0002033264) - 8-K/A matching \"GPU financing\"",
+   "outlet": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054657/0001493152-26-054657-index.htm"
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Hut 8 Corp. - 8-K (1.01 material agreement)",
+   "outlet": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/0001104659-26-133026-index.htm"
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Fitch Expects to Rate CoreWeave Financing DDTL IV-V, LLC's Senior Secured Term Loan at 'A-(EXP)' - Fitch Ratings",
+   "outlet": "Fitch Ratings",
+   "url": "https://lead.example/69"
+  },
+  {
+   "date": "2026-12-02",
+   "name": "Vertical Data Inc. (VDTA) (CIK 0002033264) - S-1 matching \"GPU\" \"collateral\" + \"GPU-backed\"",
+   "outlet": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/0001493152-26-054904-index.htm"
+  },
+  {
+   "date": "2026-12-04",
+   "name": "SPACE EXPLORATION TECHNOLOGIES CORP - 8-K (2.03 new financial obligation)",
+   "outlet": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/0001628280-26-077444-index.htm"
+  },
+  {
+   "date": "2026-12-07",
+   "name": "USD.AI Sizes The \"Compute Middle Market\": A $225 Billion AI Credit Market Lenders Are Underserving - PR Newswire",
+   "outlet": "PR Newswire",
+   "url": "https://lead.example/72"
+  },
+  {
+   "date": "2026-12-01",
+   "name": "SpaceX, CoreWeave Pioneer Chip-Backed Loans as AI Financing Evolves - The Tech Buzz",
+   "outlet": "The Tech Buzz",
+   "url": "https://lead.example/73"
+  },
+  {
+   "date": "2026-12-01",
+   "name": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds - CNBC",
+   "outlet": "CNBC",
+   "url": "https://lead.example/74"
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Space company SpaceX raises $44 billion for Nvidia chips through SPV — CNBC - UA.NEWS",
+   "outlet": "UA.NEWS",
+   "url": "https://lead.example/75"
+  },
+  {
+   "date": "2026-12-02",
+   "name": "CoreWeave Speeds $4.3 Billion Loan Sale as Orders Top $8 Billion - Bloomberg",
+   "outlet": "Bloomberg",
+   "url": "https://lead.example/76"
+  },
+  {
+   "date": "2026-12-02",
+   "name": "SpaceX raises $40.2 billion using GPUs as collateral : Finance : JKN - 재경일보",
+   "outlet": "재경일보",
+   "url": "https://lead.example/77"
+  },
+  {
+   "date": "2026-12-02",
+   "name": "India's loan boom outruns deposits, squeezing bank funding - IntelliNews Lambda - Intellinews",
+   "outlet": "Intellinews",
+   "url": "https://lead.example/78"
+  },
+  {
+   "date": "2026-12-05",
+   "name": "CoreWeave downgraded to Neutral as financing costs and debt repayments mount - PrimeXBT",
+   "outlet": "PrimeXBT",
+   "url": "https://lead.example/79",
+   "_signal": "stress"
+  },
+  {
+   "date": "2026-12-07",
+   "name": "CoreWeave Markets New Loan Facility, Estimates Under $5B in Capital Needs - TheEnergyMag",
+   "outlet": "TheEnergyMag",
+   "url": "https://lead.example/80"
+  },
+  {
+   "date": "2026-12-07",
+   "name": "Weekly Recap: Bridge loan secured and 590 MW leased to CoreWeave - TradingView",
+   "outlet": "TradingView",
+   "url": "https://lead.example/81"
+  },
+  {
+   "date": "2026-12-07",
+   "name": "CoreWeave raises $9.5B+ via equity offering and term loan - Investing.com",
+   "outlet": "Investing.com",
+   "url": "https://lead.example/82"
+  },
+  {
+   "date": "2026-12-07",
+   "name": "CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027 - Business Wire",
+   "outlet": "Business Wire",
+   "url": "https://lead.example/83"
+  }
+ ]
+}

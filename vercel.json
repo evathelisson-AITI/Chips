@@ -1,7 +1,7 @@
 {
   "functions": {
     "api/curator.py": {
-      "includeFiles": "{curate,curator_web,autofill,stories,update_seed}.py",
+      "includeFiles": "{curate,curator_web,autofill,stories,triage,update_seed}.py",
       "maxDuration": 30
     }
   },
