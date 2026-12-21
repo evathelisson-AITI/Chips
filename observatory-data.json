@@ -13,6 +13,26 @@
       "id": "d211406c9c5"
     },
     {
+      "date": "2023-10",
+      "name": "Crusoe — USD 200m loan backed by Nvidia H100 GPUs (Upper90)",
+      "type": "GPU-backed loan",
+      "amount": "200 M",
+      "terms": "Early GPU-collateralised loan to buy Nvidia H100 GPUs for Crusoe's cloud; the chips are reported to be the collateral, with repayment over three and a half years.",
+      "status": "Reported",
+      "src": "DatacenterDynamics, 10/2023",
+      "ver": "REPORTED",
+      "collateral": "gpu-lien",
+      "amount_musd": 200,
+      "amount_kind": "committed",
+      "lenders": "Upper90",
+      "maturity": "3.5 years",
+      "gpu_generation": "Nvidia H100",
+      "announced": "2023-10",
+      "url": "https://www.datacenterdynamics.com/en/news/gas-burner-crusoe-borrows-200-million-to-buy-nvidia-gpus/",
+      "outlet": "datacenterdynamics.com",
+      "id": "dca870eb7bf"
+    },
+    {
       "date": "2024-06",
       "name": "Lambda Labs GPU-backed ABS (via Macquarie)",
       "type": "Securitization",
@@ -112,6 +132,28 @@
       "id": "d7bf455308e"
     },
     {
+      "date": "2026-06-01",
+      "name": "IREN — USD 3.65bn investment-grade GPU financing for Microsoft contract (Goldman Sachs, JPMorgan)",
+      "type": "GPU-backed loan",
+      "amount": "3,650 M",
+      "terms": "USD 2.10bn private placement notes and USD 1.55bn delayed draw term loan, borrowed by subsidiary IE US Hardware 3 LLC under agreements dated 29/05/2026. Secured on the GPUs and the contracted cash flows of IREN's AI cloud contract with Microsoft; funds 96% of USD 5.81bn of GPU spending together with customer prepayments.",
+      "status": "Closed",
+      "src": "IREN press release, 01/06/2026",
+      "ver": "VERIFIED",
+      "collateral": "gpu-lien",
+      "amount_musd": 3650,
+      "amount_kind": "committed",
+      "lenders": "Goldman Sachs, JPMorgan (joint lead arrangers of the term loan)",
+      "rate": "6.00% blended; term loan SOFR + 2.25%",
+      "maturity": "Notes due 31/12/2031",
+      "rating": "A (Fitch) / A (low) (DBRS)",
+      "announced": "2026-06-01",
+      "closed": "2026-06-01",
+      "url": "https://www.globenewswire.com/news-release/2026/06/01/3304211/0/en/iren-closes-3-65bn-investment-grade-gpu-financing.html",
+      "outlet": "globenewswire.com",
+      "id": "d04bbcf3790"
+    },
+    {
       "date": "2026-08",
       "name": "CoreWeave DDTL 5.5 — GPU loan with renewal risk underwritten by lenders",
       "type": "GPU-backed loan",
@@ -149,6 +191,28 @@
       "amount_musd": 6600,
       "lenders": "Goldman Sachs",
       "announced": "2026-08-25"
+    },
+    {
+      "date": "2026-08-27",
+      "name": "Lambda — USD 926m GPU-backed term loan B (Morgan Stanley)",
+      "type": "GPU-backed loan",
+      "amount": "926 M",
+      "terms": "Senior secured first-lien term loan B through a special purpose vehicle, priced 12/08/2026 and closed 27/08/2026, issued at 99.5%. Secured on the GPU servers it funds and their cash flows, for a committed deployment with an investment-grade customer. Separate from Lambda's USD 1bn debt financing reported on 28/08/2026.",
+      "status": "Closed",
+      "src": "Lambda press release (Business Wire), 27/08/2026",
+      "ver": "VERIFIED",
+      "collateral": "gpu-lien",
+      "amount_musd": 926,
+      "amount_kind": "committed",
+      "lenders": "Morgan Stanley (lead arranger)",
+      "rate": "SOFR + 3.00%",
+      "maturity": "31/12/2030",
+      "rating": "Baa2 (Moody's)",
+      "announced": "2026-08-12",
+      "closed": "2026-08-27",
+      "url": "https://finance.yahoo.com/technology/ai/articles/lambda-closes-926-million-senior-200000756.html",
+      "outlet": "finance.yahoo.com",
+      "id": "d80da2fb725"
     },
     {
       "date": "2026-08-28",
@@ -419,8 +483,8 @@
       "name": "SpaceX — USD 44bn GPU lease financing (Apollo, Goldman Sachs)",
       "type": "Chip-lease SPV",
       "amount": "44,000 M",
-      "terms": "Apollo-managed lessor buys Nvidia Vera Rubin GPU pods and related equipment and leases them to SpaceX under a master finance lease (schedules of about 5 years, starting on delivery in H1 2027). About USD 44bn of senior and subordinated notes priced, upsized from the USD 40bn commitment SpaceX disclosed on 26/10/2026; Goldman Sachs sole structuring agent. Press reports the largest tranche (A3 notes due 2033) at about 8.26%. The lease itself had not closed at pricing.",
-      "status": "Priced, not closed",
+      "terms": "Apollo-managed lessor buys Nvidia Vera Rubin GPU pods and related equipment and leases them to SpaceX under a master finance lease (schedules of about 5 years, starting on delivery in H1 2027). About USD 44bn of senior and subordinated notes priced, upsized from the USD 40bn commitment SpaceX disclosed on 26/10/2026; Goldman Sachs sole structuring agent. Press reports the largest tranche (A3 notes due 2033) at about 8.26%. The definitive master lease was signed on 01/12/2026: up to about USD 51.3bn of equipment, 15% of it prepaid by SpaceX, at an average rate of about 8.28% (8-K, 04/12/2026).",
+      "status": "Lease signed",
       "ver": "VERIFIED",
       "src": "Apollo / Goldman Sachs press release, 20/11/2026; SpaceX 8-K, 26/10/2026",
       "url": "https://www.apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671",
@@ -431,6 +495,12 @@
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LQnA0TWhDdElJOXQxNHh3eEZKN0wwWXV0QVliY3JTLWhZaE9wRDV0ZmtRUDFwamdqNDBXZk0zZ3VoYkdfc00xSGdHSktWSnQ3b25CQ1ZZSElWV3VKRmphTm5Qb2dELUxHMHZsSXZZbmpYZWFENFE?oc=5",
           "date": "2026-11-20",
           "title": "Apollo, Goldman Price $44 Billion Chip-Backed Bond Deal for SpaceX"
+        },
+        {
+          "outlet": "sec.gov",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026077444/spcx-20261201.htm",
+          "date": "2026-12-04",
+          "title": "SpaceX 8-K: definitive Master Equipment Lease Agreement"
         }
       ],
       "collateral": "spv-owned-leased",
