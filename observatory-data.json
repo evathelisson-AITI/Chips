@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 - reviewed by curator",
+  "updated": "2026-12-21 - reviewed by curator",
   "deals": [
     {
       "date": "2023-08",
@@ -409,6 +409,26 @@
       "id": "d7a066cfefa"
     },
     {
+      "date": "2026-11-30",
+      "name": "Core Scientific — USD 1.125bn delayed-draw bridge credit facility",
+      "type": "Bond / Loan",
+      "amount": "1,125 M",
+      "terms": "Delayed-draw bridge credit agreement for data-centre development (equipment, power deposits, real estate); USD 925m drawn on 23/11/2026; SOFR + 350 bp. Secured by data-centre assets generally, not a GPU-specific financing. Morgan Stanley Senior Funding agent; Morgan Stanley, Goldman Sachs and TD Securities joint lead arrangers.",
+      "status": "Closed",
+      "ver": "VERIFIED",
+      "src": "Core Scientific 8-K, 30/11/2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/novemberfinancingfacilit.htm",
+      "outlet": "sec.gov",
+      "collateral": "none-or-unclear",
+      "amount_musd": 1125,
+      "amount_kind": "committed",
+      "lenders": "Morgan Stanley, Goldman Sachs, TD Securities",
+      "rate": "SOFR + 3.50%",
+      "announced": "2026-11-30",
+      "closed": "2026-11-30",
+      "id": "d74590cdb09"
+    },
+    {
       "date": "2026-12-11",
       "name": "CoreWeave DDTL 4.5 — USD 4.3bn GPU-backed loan tied to Meta contract (Morgan Stanley, MUFG)",
       "type": "GPU-backed loan",
@@ -666,24 +686,50 @@
       "closed": "2026-12-11"
     },
     {
-      "date": "2026-11-30",
-      "name": "Core Scientific — USD 1.125bn delayed-draw bridge credit facility",
-      "type": "Bond / Loan",
-      "amount": "1,125 M",
-      "terms": "Delayed-draw bridge credit agreement for data-centre development (equipment, power deposits, real estate); USD 925m drawn on 23/11/2026; SOFR + 350 bp. Secured by data-centre assets generally, not a GPU-specific financing. Morgan Stanley Senior Funding agent; Morgan Stanley, Goldman Sachs and TD Securities joint lead arrangers.",
-      "status": "Closed",
+      "date": "2026-12-17",
+      "name": "Sharon AI — USD 400m GPU-backed loan (Brookfield)",
+      "type": "GPU-backed loan",
+      "amount": "up to 400 M",
+      "terms": "Second GPU-backed facility, signed 17/12/2026 by an Australian subsidiary (SAI AU No. 2 Pty Ltd): Facility A up to USD 150m, Facility B up to USD 250m. Senior secured on substantially all assets of the borrower and its holding company, including the GPUs and customer contract cash flows. Net loan-to-value capped at 50%; monthly amortisation from January 2027; parent guarantee, released once conditions are met.",
+      "status": "Signed",
       "ver": "VERIFIED",
-      "src": "Core Scientific 8-K, 30/11/2026",
-      "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/novemberfinancingfacilit.htm",
+      "src": "SharonAI 8-K, 18/12/2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226057289/0001493152-26-057289-index.htm",
       "outlet": "sec.gov",
-      "collateral": "none-or-unclear",
-      "amount_musd": 1125,
-      "amount_kind": "committed",
-      "lenders": "Morgan Stanley, Goldman Sachs, TD Securities",
-      "rate": "SOFR + 3.50%",
-      "announced": "2026-11-30",
-      "closed": "2026-11-30",
-      "id": "d74590cdb09"
+      "sources": [
+        {
+          "outlet": "sec.gov",
+          "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226057289/0001493152-26-057289-index.htm",
+          "date": "2026-12-18",
+          "title": "SharonAI Holdings Inc."
+        },
+        {
+          "outlet": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUjdFZEJZekE2aE5Fb29ZaUs4NzFnTUUxcGdmbWV5TDNaY0NXMTM0YnFJZC1kNHNITkwwb3Rxd2x3eXFEQjVSVmhsQjVjNWRjNHJ0T2Jfejh0X3hHR2ZoN0thZ1lGWDdQNlVxMkpQSXdsSnVsN1dSUFFZQl9ZZjFEQk51WTdQMUdLOW9Bd0FjWnp0bV82SkdZRWJxcUwzTlVPQURabHBReU9SNUk3QjFMTDAzSnJMOGVmek50WjFhTHZKandMX2tnOHhrMHQ4bWI2YU5F?oc=5",
+          "date": "2026-12-18",
+          "title": "SharonAI Secures Up to $400 Million in GPU-Backed Term Loans From Brookfield"
+        },
+        {
+          "outlet": "AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT2RWYVdaMWZtTFU5VWVRcjZfOTNkNk81enc1dlhJVlNaZzNrVDczbmtvSXJTVTlMeEVqSjktYXBaNGxxdVpUVHZRU1hQbjctdU1yYnVEemVWNjNjaUVLbDFMN01RU1RQZFl1LVJEUWhOMGs3Yk5IMUxXdndOV0ZDM0RDRVhVa1gyY2JDd2VpT3BpR284Sk5JbXdTam9Ha19zVGl1blZR?oc=5",
+          "date": "2026-12-19",
+          "title": "Sharon AI Raises $400M GPU-Backed Loan From Brookfield at 12.67%, Up From 9.95% in October"
+        },
+        {
+          "outlet": "Pulse 2.0",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDZNZzRVeXBibFdyV0JRbzZLZkVEM2p0RU93WDhsNTdJSzFic21BLTF1TlBIai0wVDFwMmdjLVVoNi05eTdPaXljenJXNnMyOEpmbHg5ZmI5Z21sQmF2YWdZU0dVMnAxZ19DejM0WDIwNFozWkVMcWF5c3RJUUpReTBkZUJ1S3IzZDBIZnhxQzJVTXJt?oc=5",
+          "date": "2026-12-21",
+          "title": "Sharon AI Secures $400 Million GPU-Backed Debt Facility From Brookfield"
+        }
+      ],
+      "collateral": "gpu-lien",
+      "amount_musd": 400,
+      "amount_kind": "up-to",
+      "lenders": "Brookfield",
+      "rate": "12.67% fixed",
+      "maturity": "36 months from financial close",
+      "announced": "2026-12-18",
+      "id": "d5c7e4012d4"
     }
   ],
   "resale": [
