@@ -409,17 +409,22 @@
       "id": "d7a066cfefa"
     },
     {
-      "date": "2026-11-25",
-      "name": "CoreWeave — USD 4.5bn GPU-backed loan tied to Meta contract (Morgan Stanley, MUFG)",
+      "date": "2026-12-11",
+      "name": "CoreWeave DDTL 4.5 — USD 4.3bn GPU-backed loan tied to Meta contract (Morgan Stanley, MUFG)",
       "type": "GPU-backed loan",
-      "amount": "4,500 M",
-      "terms": "Loan secured by CoreWeave GPUs and its Meta capacity contract, arranged by Morgan Stanley and MUFG; expected investment-grade rating on the strength of the Meta contract; early yield talk about 7–7.5%. Reported as being prepared for syndication, not closed (upsized from the at least USD 4bn plan reported on 11/11/2026).",
-      "status": "In preparation",
+      "amount": "4,300 M",
+      "terms": "Delayed draw term loan, non-recourse apart from a limited parent guarantee; USD 4.347bn commitment per the 8-K, drawable until 30/09/2027. Secured by substantially all assets of the borrower, CoreWeave Financing DDTL IV-V, LLC, and a pledge of its equity; mainly funds GPU servers and related infrastructure for a customer contract (Meta, per press reports; not named in the filing). Marketed in November 2026 at up to USD 4.5bn.",
+      "status": "Closed",
       "ver": "REPORTED",
-      "src": "Bloomberg, 25/11/2026",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVTE2Qkx1bFd4MU1Nb3V6eFF5d25nUWptVmRibEtzZmZ0aFY3UmZreXphYldydGdRYmZrWU00VmpmeFdRa2lJOFdEeXoyZjlBQmNEUkNmdC1KNktRUVN3TEVJVkdnZkpJRno2MEloemppM0FMX0UtVlNHUEhzTHQzSlg1VEZ0VFJuMENhdy1iTVViYThJTGEzNWVpdzM5WTFVUm9NMUQ0elBtY0pDbl9XTGQySQ?oc=5",
-      "outlet": "Bloomberg",
+      "src": "CoreWeave 8-K, 14/12/2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001769628/000176962826000496/crwv-20261211.htm",
+      "outlet": "sec.gov",
       "sources": [
+        {
+          "outlet": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVTE2Qkx1bFd4MU1Nb3V6eFF5d25nUWptVmRibEtzZmZ0aFY3UmZreXphYldydGdRYmZrWU00VmpmeFdRa2lJOFdEeXoyZjlBQmNEUkNmdC1KNktRUVN3TEVJVkdnZkpJRno2MEloemppM0FMX0UtVlNHUEhzTHQzSlg1VEZ0VFJuMENhdy1iTVViYThJTGEzNWVpdzM5WTFVUm9NMUQ0elBtY0pDbl9XTGQySQ?oc=5",
+          "date": "2026-11-25"
+        },
         {
           "outlet": "The Defiant",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ29nLTliMEszVTRuU1JiWkpMa3dUc0RiNXhvbHRncTJqb1ZjWHJKSjBoVzRIbDhVTFhybFZ5Y2M3R3k3enRjRjB2a0ZldmFyV2NoVjYyUE4wanVCb3BMeHlmTVRkNTdhV19PNnJrdnRIelB5RUlBN3hfYkhVU0NCSFo4Y1ZTZ2FnV2l6emwzdFpIOUdlU3c?oc=5",
@@ -650,13 +655,15 @@
         }
       ],
       "collateral": "gpu-lien",
-      "amount_musd": 4500,
+      "amount_musd": 4300,
       "amount_kind": "committed",
       "lenders": "Morgan Stanley, MUFG",
-      "rate": "about 7–7.5% (early talk)",
-      "rating": "investment grade expected (reported)",
+      "rate": "SOFR + 3.00%",
+      "rating": "A- (Fitch) / Baa1 (Moody's) / A (low) (DBRS)",
       "announced": "2026-11-25",
-      "id": "d35d0430eb0"
+      "id": "d35d0430eb0",
+      "maturity": "11/12/2032",
+      "closed": "2026-12-11"
     },
     {
       "date": "2026-11-30",
