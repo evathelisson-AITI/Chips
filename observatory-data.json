@@ -703,7 +703,8 @@
       "rate": "15.0%",
       "maturity": "3 years",
       "announced": "2026-12-17",
-      "id": "d116885a714"
+      "id": "d116885a714",
+      "gpu_generation": "Nvidia B200 (per company announcement)"
     },
     {
       "date": "2026-12-17",
