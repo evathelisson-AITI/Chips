@@ -686,6 +686,26 @@
       "closed": "2026-12-11"
     },
     {
+      "date": "2026-12-11",
+      "name": "Corvex — USD 38.25m GPU-backed loan, Series A (GPU Finance Ltd / USD.AI)",
+      "type": "GPU-backed loan",
+      "amount": "38.25 M",
+      "terms": "First draw (Series A) under a Loan and Security Agreement dated 11/12/2026, funded into escrow on 14/12/2026; further series need the consent of the lenders and the borrower. Borrower: Corvex Duo LLC. Secured by substantially all of its assets, including GPU servers, related equipment and its customer contract, with a limited guaranty from Corvex Legacy Holdings, Inc. Mortgage-style amortisation; debt service coverage of at least 1.2x. Funds GPU servers for Corvex data centres.",
+      "status": "Signed",
+      "ver": "VERIFIED",
+      "src": "Corvex 8-K, 17/12/2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001734750/000121390026130574/ea0315771-8k_corvex.htm",
+      "outlet": "sec.gov",
+      "collateral": "gpu-lien",
+      "amount_musd": 38.25,
+      "amount_kind": "committed",
+      "lenders": "GPU Finance Ltd (subsidiary of the USD.AI Foundation), other lenders",
+      "rate": "15.0%",
+      "maturity": "3 years",
+      "announced": "2026-12-17",
+      "id": "d116885a714"
+    },
+    {
       "date": "2026-12-17",
       "name": "Sharon AI — USD 400m GPU-backed loan (Brookfield)",
       "type": "GPU-backed loan",
