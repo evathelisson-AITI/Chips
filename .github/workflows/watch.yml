@@ -133,9 +133,23 @@ jobs:
               echo
               echo "Full files in the repository: DIGEST.md, PREVALIDATION.md, candidates.json (includes feed excerpts)."
             } > "$RUNNER_TEMP/ISSUE_BODY.md"
-            gh issue create \
+            URL=$(gh issue create \
               --title "Observatory watch: $(python3 triage.py) ($(date -u +%F))" \
-              --body-file "$RUNNER_TEMP/ISSUE_BODY.md"
+              --body-file "$RUNNER_TEMP/ISSUE_BODY.md")
+            NEW="${URL##*/}"
+            echo "opened #$NEW"
+            [[ "$NEW" =~ ^[0-9]+$ ]] || { echo "::warning::unexpected issue URL, older issues left open"; exit 0; }
+            # The new issue lists every lead still open, so older weekly issues are closed.
+            # Only issues this workflow opened: never one written by a person, never a pull
+            # request. A failure here is only a warning, so the results are still committed.
+            OLD=$(gh api "repos/$GITHUB_REPOSITORY/issues?state=open&creator=github-actions%5Bbot%5D&per_page=100" \
+              --jq ".[] | select(.pull_request | not) | select(.user.login == \"github-actions[bot]\")
+                    | select(.title | startswith(\"Observatory watch:\")) | select(.number < $NEW) | .number") \
+              || { echo "::warning::could not list older issues"; OLD=""; }
+            for n in $OLD; do
+              gh issue close "$n" --reason completed --comment "Replaced by #$NEW, which lists every lead still open." \
+                || echo "::warning::could not close #$n"
+            done
           fi
 
       - name: Commit results

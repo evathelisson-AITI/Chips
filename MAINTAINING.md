@@ -12,7 +12,7 @@ How the pipeline, the weekly review and the data file work. For what the project
 
 - **Site**: `index.html` + `app.js`, static, no build step. Vercel deploys from `main`. The page loads `observatory-data.json` at every visit. If that fails, it shows an embedded snapshot with a notice.
 - **Registry**: only entries a curator marked `VERIFIED` (primary source) or `REPORTED` (press only) are counted and shown in the deal table. Older machine-collected `PENDING REVIEW` leads are listed apart, uncounted, until the curator reviews them.
-- **Source watch**: `.github/workflows/watch.yml` runs every Monday at 07:00 UTC, or by hand from the Actions tab. It does not change the site data (`auto_publish_mode: "off"` in `config.json`). It opens an issue that lists every open lead, one line per story, with likely deals first and background folded.
+- **Source watch**: `.github/workflows/watch.yml` runs every Monday at 07:00 UTC, or by hand from the Actions tab. It does not change the site data (`auto_publish_mode: "off"` in `config.json`). It opens an issue that lists every open lead, one line per story, with likely deals first and background folded. Opening it closes the previous weekly issue, so at most one is open; issues opened by people are never touched.
 
 ## Curation routine
 **On the website (no install):** open https://chips-sigma.vercel.app/curator/ and log in with the curator password. It is the same page as the local tool below, but every button saves straight to `main` as one commit (`Curator: …`), and the site updates about a minute later. Undo reverts the last save as long as nothing was committed after it. One-time setup: see `CURATOR_SETUP.md`.
