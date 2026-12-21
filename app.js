@@ -338,6 +338,40 @@ const SEED = {
    "id": "d7dfcaebdc7"
   },
   {
+   "date": "2026-11-01",
+   "name": "Brookfield / Naver Cloud — USD 8bn GPU project loan (KB Kookmin Bank)",
+   "type": "GPU-backed loan",
+   "amount": "~8,000 M",
+   "terms": "Planned syndicated loan of about KRW 10.7tn for a KRW 12.6tn AI computing project. A special purpose company set up by Brookfield is to own the GPUs and related infrastructure and supply computing to Naver Cloud under a long-term contract, whose cash flows repay the loan. KB Kookmin Bank won the arranging mandate (announced 01/11/2026); banks had reportedly submitted commitment letters by mid-December. No signing reported yet.",
+   "status": "In preparation",
+   "src": "Digital Today, 11/2026",
+   "ver": "REPORTED",
+   "amount_musd": 8000,
+   "amount_kind": "up-to",
+   "lenders": "KB Kookmin Bank (lead arranger); Shinhan, Hana, Woori, NH Investment & Securities reported as participants",
+   "announced": "2026-11-01",
+   "url": "https://www.digitaltoday.co.kr/en/view/122261/kb-kookmin-bank-arranges-south-koreas-first-gpu-financing-107-trillion-won-loan",
+   "outlet": "digitaltoday.co.kr",
+   "id": "d5d231f9f3b",
+   "sources": [
+    {
+     "outlet": "Seoul Economic Daily",
+     "url": "https://m.sedaily.com/article/20128120",
+     "date": "2026-12-17"
+    },
+    {
+     "outlet": "Dealroom",
+     "url": "https://app.dealroom.co/news/note/brookfield-lands-korea-s-first-gpu-loan-at-8-02b-led-by-kb-kookmin-bank",
+     "date": "2026-11"
+    },
+    {
+     "outlet": "ThakiCloud blog",
+     "url": "https://thakicloud.com/tech-blog/en/news/gpu-collateral-token-repayment/",
+     "date": "2026-11-16"
+    }
+   ]
+  },
+  {
    "date": "2026-11-13",
    "name": "Nvidia — USD 5.5bn debt financing",
    "type": "Bond / Loan",
