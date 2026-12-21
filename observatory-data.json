@@ -101,7 +101,8 @@
       "status": "Announced (LOI)",
       "ver": "VERIFIED",
       "src": "Nvidia announcement, 22/09/2025",
-      "id": "dd464c70856"
+      "id": "dd464c70856",
+      "collateral": "none-or-unclear"
     },
     {
       "date": "2026-01",
@@ -235,7 +236,8 @@
       "status": "Reported",
       "ver": "REPORTED",
       "src": "Press reports, 08/2026",
-      "id": "d28fc43191d"
+      "id": "d28fc43191d",
+      "collateral": "none-or-unclear"
     },
     {
       "date": "2026-08-25",
@@ -594,6 +596,24 @@
       "announced": "2026-11-30",
       "closed": "2026-11-30",
       "id": "d74590cdb09"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Nvidia — up to USD 118bn of guarantees for partners’ data-centre projects",
+      "type": "Vendor commitment",
+      "amount": "up to 118,000 M",
+      "terms": "Maximum gross exposure at 25/10/2026: USD 105.0bn for SB Energy (site for OpenAI; each guarantee takes effect when its lease starts), USD 9.5bn for power and GPU systems leased through two special-purpose entities, and USD 3.5bn for neocloud land, power and buildings. Triggered if a partner defaults; exposure falls as partners pay. No payments made to date. Vendor support, not a chip-backed loan.",
+      "status": "Outstanding",
+      "ver": "VERIFIED",
+      "src": "Nvidia 10-Q, 09/12/2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+      "outlet": "sec.gov",
+      "collateral": "none-or-unclear",
+      "amount_musd": 118000,
+      "amount_kind": "up-to",
+      "vendor_role": "Nvidia guarantor",
+      "announced": "2026-12-09",
+      "id": "d23ac89e292"
     },
     {
       "date": "2026-12-11",
