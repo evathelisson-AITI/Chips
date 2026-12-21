@@ -228,16 +228,27 @@
       "outlet": "sec.gov"
     },
     {
-      "date": "2026-08",
-      "name": "Nvidia — reported support for up to USD 500bn of AI data-centre financing",
+      "date": "2026-08-10",
+      "name": "Nvidia — plan with six financial firms to mobilise over USD 500bn for AI compute financing",
       "type": "Vendor commitment",
-      "amount": "up to 500,000 M",
-      "terms": "Press-reported vendor backing of GPU collateral in large-scale AI infrastructure financing; unconfirmed by primary source",
-      "status": "Reported",
-      "ver": "REPORTED",
-      "src": "Press reports, 08/2026",
+      "amount": "over 500,000 M",
+      "terms": "Memoranda of understanding with Apollo, BlackRock, Blackstone, Brookfield, Goldman Sachs and KKR to set up independent financing platforms for Nvidia customers, using third-party capital over time and subject to definitive agreements. Nvidia's CEO said on X that it has the option to backstop up to USD 125bn, or 25% of potential deals (Reuters, 10/08/2026). A framework, not a loan.",
+      "status": "Announced (MoUs)",
+      "ver": "VERIFIED",
+      "src": "Nvidia press release, 10/08/2026",
       "id": "d28fc43191d",
-      "collateral": "none-or-unclear"
+      "collateral": "none-or-unclear",
+      "announced": "2026-08-10",
+      "outlet": "nvidianews.nvidia.com",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital",
+      "vendor_role": "Nvidia organiser; optional backstop (CEO statement)",
+      "sources": [
+        {
+          "outlet": "Yahoo Finance (Reuters)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/wall-street-giants-partner-nvidia-163441421.html",
+          "date": "2026-08-10"
+        }
+      ]
     },
     {
       "date": "2026-08-25",

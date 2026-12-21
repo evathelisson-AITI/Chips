@@ -81,6 +81,26 @@ class OneWeek(unittest.TestCase):
         self.assertEqual(same["Space company SpaceX raises $44 billion "], "d2")
 
 
+class HandledLeads(unittest.TestCase):
+    def test_report_leaves_out_decided_leads(self):
+        import subprocess
+        import tempfile
+        rows = [{"date": "2026-12-01", "name": f"{n} secures $1bn GPU-backed loan - Blog", "url": f"https://x.example/{n}",
+                 "outlet": "Blog", "sources": []} for n in ("Rejected", "Published", "Open")]
+        with tempfile.TemporaryDirectory() as d:
+            def put(name, obj):
+                with open(os.path.join(d, name), "w", encoding="utf-8") as f:
+                    json.dump(obj, f)
+            put("c.json", rows)
+            put("r.json", [stories.lead_key(rows[0])])
+            put("db.json", {"deals": [{"name": "A deal", "date": "2026-12", "ver": "REPORTED", "url": rows[1]["url"]}]})
+            subprocess.run([sys.executable, os.path.join(ROOT, "prevalidate.py"), "--db", "db.json", "--candidates", "c.json",
+                            "--reviewed", "r.json", "--out", "o.json", "--md", "o.md"], cwd=d, check=True, capture_output=True)
+            with open(os.path.join(d, "o.json"), encoding="utf-8") as f:
+                names = [i["name"] for i in json.load(f)["items"].values()]
+        self.assertEqual(names, [rows[2]["name"]])
+
+
 class OnSite(unittest.TestCase):
     def check(self, name, date, deals=(DDTL,)):
         m = triage.on_site({"name": name, "date": date, "url": "https://x.example/1"}, deals)

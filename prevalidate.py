@@ -15,6 +15,7 @@ Usage: python prevalidate.py [--db observatory-data.json] [--hints primary_hints
 """
 import json, re, hashlib, argparse, datetime, urllib.parse, sys
 
+import triage
 from stories import (ENTITIES, ENTITY_RX, RANK, amount_musd, entity_of,  # noqa: F401
                      outlet_of, tier_of, url_of, md_safe, safe_http_url)
 
@@ -69,6 +70,7 @@ def main():
     ap.add_argument("--db", default="observatory-data.json")
     ap.add_argument("--hints", default="primary_hints.json")
     ap.add_argument("--candidates", default="candidates.json", help="this run's new finds (optional)")
+    ap.add_argument("--reviewed", default="state/reviewed.json", help="leads the curator already handled (left out)")
     ap.add_argument("--out", default="prevalidation.json")
     ap.add_argument("--md", default="PREVALIDATION.md")
     ap.add_argument("--online", action="store_true", help="try fetching non-Google URLs to confirm outlet/amount")
@@ -84,6 +86,11 @@ def main():
         extra = json.load(open(a.candidates, encoding="utf-8"))
     except Exception:
         extra = []
+    try:
+        reviewed = json.load(open(a.reviewed, encoding="utf-8"))
+    except Exception:
+        reviewed = []
+    extra = triage.open_leads(extra, reviewed, deals)   # skip leads the curator has already decided on
     seen_ids = {uid(d) for d in deals}
     pend_src = [d for d in deals if d.get("ver") == "PENDING REVIEW"] + \
                [dict(c, ver="PENDING REVIEW") for c in extra if uid(c) not in seen_ids]
