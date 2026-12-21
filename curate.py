@@ -59,7 +59,7 @@ API = "/api/curator"
 PENDING = "PENDING REVIEW"
 CURATED = ("VERIFIED", "REPORTED")
 FIELDS = ("date", "name", "type", "amount", "terms", "status", "src")
-# Optional structured fields (empty = not stored). See README "Deal fields".
+# Optional structured fields (empty = not stored). See MAINTAINING.md "Deal fields".
 EXTRA = ("collateral", "amount_musd", "amount_kind", "lenders", "rate", "maturity", "rating",
          "gpu_generation", "vendor_role", "announced", "closed", "parent_id")
 COLLATERAL = ("gpu-lien", "spv-owned-leased", "contract-cashflows", "none-or-unclear")
